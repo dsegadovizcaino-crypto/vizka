@@ -1,0 +1,272 @@
+{
+ "minijuegos": [
+  {
+   "id": "z2-hibridos",
+   "tipo": "memoria",
+   "titulo": "Kit de hibridación",
+   "quien": "oscar",
+   "intro": "Empareja cada híbrido o enlace con su dato.",
+   "fin": "¡Kit montado!",
+   "parejas": [
+    {
+     "a": "sp³",
+     "b": "109,5°"
+    },
+    {
+     "a": "sp²",
+     "b": "120°"
+    },
+    {
+     "a": "sp",
+     "b": "180°"
+    },
+    {
+     "a": "Doble C=C",
+     "b": "σ + π"
+    },
+    {
+     "a": "Triple C≡C",
+     "b": "σ + 2π"
+    },
+    {
+     "a": "C en reposo",
+     "b": "2s² 2p²"
+    }
+   ]
+  },
+  {
+   "id": "z2-raices",
+   "tipo": "memoria",
+   "titulo": "Raíces de la IUPAC",
+   "quien": "oscar",
+   "intro": "Cada raíz con su número de carbonos.",
+   "fin": "¡Raíces aprendidas!",
+   "parejas": [
+    {
+     "a": "met-",
+     "b": "1 C"
+    },
+    {
+     "a": "et-",
+     "b": "2 C"
+    },
+    {
+     "a": "prop-",
+     "b": "3 C"
+    },
+    {
+     "a": "but-",
+     "b": "4 C"
+    },
+    {
+     "a": "pent-",
+     "b": "5 C"
+    },
+    {
+     "a": "hex-",
+     "b": "6 C"
+    }
+   ]
+  },
+  {
+   "id": "z2-prioridad",
+   "tipo": "ordenar",
+   "titulo": "¿Quién manda en el nombre?",
+   "quien": "oscar",
+   "intro": "Ordena de más a menos prioridad al nombrar.",
+   "fin": "¡Jerarquía clavada!",
+   "pasos": [
+    {
+     "texto": "Ácido carboxílico (–COOH)",
+     "porque": "El ácido manda sobre todos."
+    },
+    {
+     "texto": "Éster (–COO–)",
+     "porque": "Tras el ácido va el éster."
+    },
+    {
+     "texto": "Amida (–CONH–)",
+     "porque": "La amida va después del éster."
+    },
+    {
+     "texto": "Aldehído (–CHO)",
+     "porque": "El aldehído, antes que la cetona."
+    },
+    {
+     "texto": "Cetona (–CO–)",
+     "porque": "La cetona, antes que el alcohol."
+    },
+    {
+     "texto": "Alcohol (–OH)",
+     "porque": "El alcohol va detrás (luego amina y éter)."
+    }
+   ]
+  },
+  {
+   "id": "z2-energias",
+   "tipo": "ordenar",
+   "titulo": "Enlaces de más a menos fuertes",
+   "quien": "oscar",
+   "intro": "Ordena de MÁS a MENOS energía de enlace.",
+   "fin": "¡Energías en orden!",
+   "pasos": [
+    {
+     "texto": "Triple C≡C",
+     "porque": "El triple es el más fuerte: 835 kJ/mol."
+    },
+    {
+     "texto": "Doble C=C",
+     "porque": "El doble: unos 602 kJ/mol."
+    },
+    {
+     "texto": "Enlace C–F",
+     "porque": "C–F: 485 kJ/mol, muy fuerte."
+    },
+    {
+     "texto": "Simple C–C",
+     "porque": "El simple: unos 346 kJ/mol."
+    },
+    {
+     "texto": "Solo el π de un C=C",
+     "porque": "El π solo aporta unos 256 kJ/mol."
+    }
+   ]
+  },
+  {
+   "id": "z2-ir",
+   "tipo": "memoria",
+   "titulo": "Bandas de infrarrojo",
+   "quien": "oscar",
+   "intro": "Empareja cada grupo con su banda de IR (cm⁻¹).",
+   "fin": "¡Espectros leídos!",
+   "parejas": [
+    {
+     "a": "O–H alcohol",
+     "b": "3200–3600"
+    },
+    {
+     "a": "C=O",
+     "b": "1650–1750"
+    },
+    {
+     "a": "Éster",
+     "b": "1735 + C–O"
+    },
+    {
+     "a": "O–H ácido",
+     "b": "2500–3300"
+    },
+    {
+     "a": "N–H amina",
+     "b": "3300–3500"
+    }
+   ]
+  },
+  {
+   "id": "z2-impurezas",
+   "tipo": "elegir",
+   "titulo": "Las impurezas del lote",
+   "quien": "oscar",
+   "intro": "¿Qué grupo funcional delata cada resultado?",
+   "fin": "¡Impurezas identificadas!",
+   "opciones": [
+    "Alcohol",
+    "Aldehído",
+    "Cetona",
+    "Ácido",
+    "Éster",
+    "Amina"
+   ],
+   "casos": [
+    {
+     "texto": "Fehling: rojo ladrillo",
+     "icono": "tubo",
+     "correcta": "Aldehído",
+     "porque": "Precipitado de Cu₂O: aldehído."
+    },
+    {
+     "texto": "Huele a vinagre y el tornasol vira a rojo",
+     "icono": "tubo",
+     "correcta": "Ácido",
+     "porque": "Ácido acético, de la hidrólisis."
+    },
+    {
+     "texto": "Lucas: turbio al calentar",
+     "icono": "tubo",
+     "correcta": "Alcohol",
+     "porque": "Lucas lento, al calentar: alcohol 2.º."
+    },
+    {
+     "texto": "Ninhidrina: violeta",
+     "icono": "tubo",
+     "correcta": "Amina",
+     "porque": "Violeta: hay un grupo amino libre."
+    },
+    {
+     "texto": "IR: 1735 y 1300–1000 cm⁻¹",
+     "icono": "lupa",
+     "correcta": "Éster",
+     "porque": "Es el propio acetato de etilo."
+    },
+    {
+     "texto": "C=O que no da Fehling",
+     "icono": "lupa",
+     "correcta": "Cetona",
+     "porque": "C=O sin poder reductor: cetona."
+    }
+   ]
+  },
+  {
+   "id": "z2-arena",
+   "tipo": "elegir",
+   "titulo": "La arena de mecanismos",
+   "quien": "oscar",
+   "intro": "¿Qué mecanismo gana en cada caso?",
+   "fin": "¡Arena dominada!",
+   "opciones": [
+    "SN1",
+    "SN2",
+    "E1",
+    "E2"
+   ],
+   "casos": [
+    {
+     "texto": "C primario, Nu⁻ fuerte y DMSO",
+     "icono": "molecula",
+     "correcta": "SN2",
+     "porque": "Poco estorbo y aprótico: SN2."
+    },
+    {
+     "texto": "C terciario en agua, sin base",
+     "icono": "molecula",
+     "correcta": "SN1",
+     "porque": "Carbocatión estable y prótico: SN1."
+    },
+    {
+     "texto": "Base fuerte y H anti al Br",
+     "icono": "molecula",
+     "correcta": "E2",
+     "porque": "Concertada y antiperiplanar: E2."
+    },
+    {
+     "texto": "C terciario, calor y base débil",
+     "icono": "llama",
+     "correcta": "E1",
+     "porque": "Carbocatión y calor: eliminación E1."
+    },
+    {
+     "texto": "Sale con la configuración invertida",
+     "icono": "molecula",
+     "correcta": "SN2",
+     "porque": "Ataque por detrás: SN2."
+    },
+    {
+     "texto": "Sale una mezcla racémica",
+     "icono": "molecula",
+     "correcta": "SN1",
+     "porque": "Carbocatión plano: SN1."
+    }
+   ]
+  }
+ ]
+}

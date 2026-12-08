@@ -1,0 +1,180 @@
+{
+  "minijuegos": [
+    {
+      "id": "mj-itc-a",
+      "tipo": "memoria",
+      "titulo": "Cartas de las ITC (I)",
+      "quien": "aurelio",
+      "intro": "Mi archivo está revuelto. Une cada ITC con lo que regula.",
+      "fin": "¡Mejor! Esas ITC ya están en su carpeta.",
+      "parejas": [
+        { "a": "APQ-1", "b": "Líquidos inflamables" },
+        { "a": "APQ-0", "b": "Conceptos comunes" },
+        { "a": "APQ-2", "b": "Óxido de etileno" },
+        { "a": "APQ-3", "b": "Cloro" },
+        { "a": "APQ-4", "b": "Amoníaco anhidro" },
+        { "a": "APQ-5", "b": "Gases a presión" }
+      ]
+    },
+    {
+      "id": "mj-itc-b",
+      "tipo": "memoria",
+      "titulo": "Cartas de las ITC (II)",
+      "quien": "aurelio",
+      "intro": "Ahora el resto de las ITC, de la APQ-6 a la APQ-10.",
+      "fin": "El archivo de las ITC está completo. ¡Bien hecho!",
+      "parejas": [
+        { "a": "APQ-6", "b": "Líquidos corrosivos" },
+        { "a": "APQ-7", "b": "Líquidos tóxicos" },
+        { "a": "APQ-8", "b": "Nitrato amónico" },
+        { "a": "APQ-9", "b": "Peróxidos orgánicos" },
+        { "a": "APQ-10", "b": "Recipientes móviles" }
+      ]
+    },
+    {
+      "id": "mj-normas",
+      "tipo": "memoria",
+      "titulo": "Cartas de normas",
+      "quien": "aurelio",
+      "intro": "Último cajón: reglamentos de la UE y de transporte.",
+      "fin": "Archivo ordenado. Puedes pasar, joven.",
+      "parejas": [
+        { "a": "REACH", "b": "Registrar y evaluar" },
+        { "a": "CLP", "b": "Clasificar y etiquetar" },
+        { "a": "ADR", "b": "Carretera" },
+        { "a": "RID", "b": "Ferrocarril" },
+        { "a": "IMDG", "b": "Marítimo" },
+        { "a": "IATA", "b": "Aéreo" }
+      ]
+    },
+    {
+      "id": "mj-pas",
+      "tipo": "ordenar",
+      "titulo": "Emergencia: el PAS",
+      "quien": "marta",
+      "intro": "¡Un compañero se ha manchado con un derrame! Aplica el PAS.",
+      "fin": "Proteger, Avisar, Socorrer. Así se hace.",
+      "pasos": [
+        { "texto": "Proteger a la persona y la zona", "porque": "Lo primero es Proteger: que nadie más corra peligro." },
+        { "texto": "Avisar a emergencias y responsable", "porque": "Avisar va después de proteger: P-A-S." },
+        { "texto": "Socorrer con el equipo adecuado", "porque": "Socorrer es lo último: Proteger, Avisar y Socorrer." }
+      ]
+    },
+    {
+      "id": "mj-revisiones",
+      "tipo": "elegir",
+      "titulo": "El calendario de revisiones",
+      "quien": "marta",
+      "intro": "Apunta cada cuánto se revisa cada equipo de seguridad.",
+      "fin": "Calendario listo.",
+      "opciones": ["Cada semana", "Cada año", "Cada 5 años", "Cada mes"],
+      "casos": [
+        { "texto": "Duchas de emergencia", "icono": "ducha", "correcta": "Cada semana", "porque": "Las duchas se prueban al menos una vez por semana." },
+        { "texto": "Lavaojos", "icono": "lavaojos", "correcta": "Cada semana", "porque": "El lavaojos, como la ducha: al menos cada semana." },
+        { "texto": "Revisión técnica del extintor", "icono": "extintor", "correcta": "Cada año", "porque": "La revisión técnica del extintor es anual." },
+        { "texto": "Prueba de presión del extintor", "icono": "extintor", "correcta": "Cada 5 años", "porque": "La prueba de presión del extintor, cada 5 años." }
+      ]
+    },
+    {
+      "id": "mj-donde-va",
+      "tipo": "elegir",
+      "titulo": "¿Dónde va?",
+      "quien": "ruiz",
+      "intro": "Estas sustancias necesitan un sitio especial. ¿Dónde van?",
+      "fin": "Todas guardadas sin riesgos.",
+      "opciones": ["En disolvente inerte", "Bajo una capa de agua", "Inhibidor + fecha apertura", "Envase opaco o vidrio oscuro", "Metálico y hermético", "Sintético o metálico", "Seco; no apagar con agua"],
+      "casos": [
+        { "texto": "Sodio metálico", "icono": "bote", "correcta": "En disolvente inerte", "porque": "Sodio y potasio: sumergidos en un disolvente inerte." },
+        { "texto": "Fósforo blanco", "icono": "bote", "correcta": "Bajo una capa de agua", "porque": "El fósforo blanco se guarda bajo una capa de agua." },
+        { "texto": "Éter (forma peróxidos)", "icono": "frasco", "correcta": "Inhibidor + fecha apertura", "porque": "Los peroxidables: con inhibidor y la fecha de apertura." },
+        { "texto": "Reactivo sensible a la luz", "icono": "bombilla", "correcta": "Envase opaco o vidrio oscuro", "porque": "Lo fotosensible va en envase opaco o de vidrio oscuro." },
+        { "texto": "5 kg de mercurio", "icono": "balanza", "correcta": "Metálico y hermético", "porque": "Más de 3 kg de mercurio: recipiente metálico hermético." },
+        { "texto": "Fluoruros (atacan el vidrio)", "icono": "frasco", "correcta": "Sintético o metálico", "porque": "Los fluoruros atacan el vidrio: envase sintético o metálico." },
+        { "texto": "Producto que reacciona con agua", "icono": "gota", "correcta": "Seco; no apagar con agua", "porque": "Sensible al agua: lugar seco y nunca apagarlo con agua." }
+      ]
+    },
+    {
+      "id": "mj-obra",
+      "tipo": "elegir",
+      "titulo": "Modo Obra",
+      "quien": "ruiz",
+      "intro": "Vamos a reformar el almacén. Elige bien cada material.",
+      "fin": "Obra terminada.",
+      "casos": [
+        { "texto": "Instalación eléctrica en zona de riesgo", "icono": "bombilla", "correcta": "Antiexplosiva", "opciones": ["Antiexplosiva", "Doméstica", "De bajo consumo", "Sin toma de tierra"], "porque": "En zona de riesgo, la instalación es antiexplosiva." },
+        { "texto": "Ventilación forzada", "icono": "deposito", "correcta": "Con alarma de fallo", "opciones": ["Con alarma de fallo", "Sin alarma", "Solo de día", "Solo una ventana"], "porque": "Ventilación forzada: alarma de fallo obligatoria." },
+        { "texto": "Límite de velocidad en el recinto", "icono": "camion", "correcta": "10 km/h", "opciones": ["10 km/h", "20 km/h", "30 km/h", "50 km/h"], "porque": "Dentro del recinto se señaliza un máximo de 10 km/h." },
+        { "texto": "Sector de inflamables sin pared", "icono": "llama", "correcta": "Separar 10 m", "opciones": ["Separar 10 m", "Separar 3 m", "Separar 1 m", "Nada"], "porque": "Sin pared EI-90, el sector de inflamables se separa 10 m." },
+        { "texto": "Temperatura del almacén (UD1)", "icono": "termometro", "correcta": "17-27 °C", "opciones": ["17-27 °C", "5-15 °C", "25-35 °C", "0-10 °C"], "porque": "Según la UD1, el almacén interior va entre 17 y 27 °C." },
+        { "texto": "Humedad relativa (UD1)", "icono": "gota", "correcta": "30-70 %", "opciones": ["30-70 %", "5-20 %", "75-95 %", "Lo más alta"], "porque": "Según la UD1, la humedad relativa va del 30 al 70 %." }
+      ]
+    },
+    {
+      "id": "mj-flujo",
+      "tipo": "elegir",
+      "titulo": "El flujo del almacén",
+      "quien": "ruiz",
+      "intro": "Llega de todo. Manda cada cosa a su área del almacén.",
+      "fin": "El flujo va sin cruces.",
+      "opciones": ["Recepción y cuarentena", "Preparación y mezcla", "Almacén temporal", "Conservación", "Archivo y trazabilidad"],
+      "casos": [
+        { "texto": "Lote recién llegado, sin revisar", "icono": "camion", "correcta": "Recepción y cuarentena", "porque": "Todo lo que llega se verifica y registra antes de liberarlo." },
+        { "texto": "Una devolución de un cliente", "icono": "caja", "correcta": "Recepción y cuarentena", "porque": "Las devoluciones también pasan por la cuarentena." },
+        { "texto": "Trasvasar y etiquetar sin alterar", "icono": "frasco", "correcta": "Preparación y mezcla", "porque": "Trasvasar y etiquetar sin alterar: área de preparación." },
+        { "texto": "Producto de paso, en tránsito", "icono": "bidon", "correcta": "Almacén temporal", "porque": "Lo provisional y en tránsito va al almacenamiento temporal." },
+        { "texto": "Muestras de retención del lote", "icono": "bote", "correcta": "Conservación", "porque": "Las muestras de retención se guardan en conservación." },
+        { "texto": "Registro fechado y firmado", "icono": "libro", "correcta": "Archivo y trazabilidad", "porque": "Los registros fechados y firmados van al archivo." }
+      ]
+    },
+    {
+      "id": "mj-estanterias",
+      "tipo": "elegir",
+      "titulo": "¿Se hace o no se hace?",
+      "quien": "marta",
+      "intro": "Antes de reorganizar: ¿qué se recomienda y qué no?",
+      "fin": "Lo tienes claro.",
+      "opciones": ["Recomendado", "Desaconsejado"],
+      "casos": [
+        { "texto": "Sistema de islas", "icono": "caja", "correcta": "Recomendado", "porque": "Las islas (zona propia para cada familia) se recomiendan." },
+        { "texto": "Sistema de península", "icono": "caja", "correcta": "Desaconsejado", "porque": "El sistema de península está desaconsejado." },
+        { "texto": "Intercalar inertes entre incompatibles", "icono": "bote", "correcta": "Recomendado", "porque": "Inertes entre incompatibles evitan reacciones: sí." },
+        { "texto": "Productos en el suelo o en pasillos", "icono": "prohibido", "correcta": "Desaconsejado", "porque": "Nunca se dejan productos en el suelo, campanas ni pasillos." },
+        { "texto": "Líquidos por encima de los ojos", "icono": "frasco", "correcta": "Desaconsejado", "porque": "Los líquidos nunca por encima de la altura de los ojos." },
+        { "texto": "Lo pesado en las baldas de abajo", "icono": "balanza", "correcta": "Recomendado", "porque": "Lo más pesado se coloca abajo." }
+      ]
+    },
+    {
+      "id": "mj-derrame",
+      "tipo": "ordenar",
+      "titulo": "Derrame de ácido",
+      "quien": "marta",
+      "intro": "¡Se ha roto un bidón de ácido! Ordena los pasos del protocolo.",
+      "fin": "Derrame controlado y sin heridos.",
+      "pasos": [
+        { "texto": "Activar la alarma", "porque": "Lo primero es dar la alarma para que nadie se acerque." },
+        { "texto": "Ponerse el EPI", "porque": "Antes de acercarte al ácido, protégete con tu EPI." },
+        { "texto": "Señalizar la zona del derrame", "porque": "Con el EPI puesto, se señaliza la zona para que nadie pise." },
+        { "texto": "Neutralizar con el kit absorbente", "porque": "Se neutraliza ya protegido y con la zona señalizada." },
+        { "texto": "Recoger el residuo al contenedor", "porque": "Solo se recoge lo neutralizado, al contenedor de residuos." },
+        { "texto": "Parte de incidente y aviso", "porque": "El parte de incidente se hace al final, ya controlado." }
+      ]
+    },
+    {
+      "id": "mj-armarios",
+      "tipo": "elegir",
+      "titulo": "La tienda de armarios",
+      "quien": "ruiz",
+      "intro": "Tienes 6 encargos. Compra el armario adecuado para cada uno.",
+      "fin": "Encargos servidos.",
+      "opciones": ["Ignífugo tipo 90", "Ventilado", "Con cerradura", "Para botellas de gas", "Fitosanitario", "Polietileno"],
+      "casos": [
+        { "texto": "Acetona y etanol (inflamables)", "icono": "llama", "correcta": "Ignífugo tipo 90", "porque": "Los inflamables van en el armario ignífugo tipo 90." },
+        { "texto": "Ácidos y bases no inflamables", "icono": "frasco", "correcta": "Polietileno", "porque": "Corrosivos no inflamables: polietileno, sin metal." },
+        { "texto": "Producto de uso restringido", "icono": "candado", "correcta": "Con cerradura", "porque": "Lo restringido va bajo cerradura y control de acceso." },
+        { "texto": "Botellas de gas a presión", "icono": "gas", "correcta": "Para botellas de gas", "porque": "Las botellas van sujetas en su armario para gases." },
+        { "texto": "Pesticidas y herbicidas", "icono": "bidon", "correcta": "Fitosanitario", "porque": "Pesticidas y herbicidas: armario de fitosanitarios." },
+        { "texto": "Vapores que se acumulan", "icono": "mascarilla", "correcta": "Ventilado", "porque": "Para que no se acumulen vapores: armario ventilado." }
+      ]
+    }
+  ]
+}

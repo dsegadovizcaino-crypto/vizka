@@ -1,0 +1,1393 @@
+{
+ "zonas": [
+  {
+   "id": "B1",
+   "nombre": "Banco 1 · Orden en el laboratorio",
+   "unidad": 1,
+   "misiones": [
+    "M1.1",
+    "M1.2",
+    "M1.3",
+    "M1.4",
+    "M1.5",
+    "M1.6",
+    "M1.7",
+    "M1.8",
+    "M1.9",
+    "P1"
+   ]
+  },
+  {
+   "id": "B2",
+   "nombre": "Banco 2 · Materiales para el satélite",
+   "unidad": 2,
+   "misiones": [
+    "M2.1",
+    "M2.2",
+    "M2.3",
+    "M2.4",
+    "M2.5",
+    "M2.6",
+    "M2.7",
+    "M2.8",
+    "M2.9",
+    "P2"
+   ]
+  },
+  {
+   "id": "B3",
+   "nombre": "Banco 3 · Sublimar sin quemar",
+   "unidad": 3,
+   "misiones": [
+    "M3.1",
+    "M3.2",
+    "M3.3",
+    "M3.4",
+    "P3"
+   ]
+  },
+  {
+   "id": "B4",
+   "nombre": "Banco 4 · El soluto misterioso",
+   "unidad": 4,
+   "misiones": [
+    "M4.1",
+    "M4.2",
+    "M4.3",
+    "M4.4",
+    "M4.5",
+    "P4"
+   ]
+  },
+  {
+   "id": "B5",
+   "nombre": "Banco 5 · El detergente retenido",
+   "unidad": 5,
+   "misiones": [
+    "M5.1",
+    "M5.2",
+    "M5.3",
+    "M5.4",
+    "M5.5",
+    "P5"
+   ]
+  },
+  {
+   "id": "B6",
+   "nombre": "Banco 6 · El jarabe turbio",
+   "unidad": 6,
+   "misiones": [
+    "M6.1",
+    "M6.2",
+    "M6.3",
+    "M6.4",
+    "M6.5",
+    "P6"
+   ]
+  }
+ ],
+ "misiones": [
+  {
+   "id": "M1.1",
+   "nombre": "Instalaciones y equipos",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "1",
+     "1.1",
+     "1.2",
+     "1.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b1-zonas",
+    "b1-equipos",
+    "b1-reactivos"
+   ],
+   "minijuegos": [
+    "b1-equipos-mj",
+    "b1-almacen-mj"
+   ]
+  },
+  {
+   "id": "M1.2",
+   "nombre": "Mantenimiento",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "2",
+     "2.1",
+     "2.2",
+     "2.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b1-mant",
+    "b1-calib",
+    "b1-averias"
+   ],
+   "minijuegos": [
+    "b1-averia-mj",
+    "b1-calib-mj"
+   ]
+  },
+  {
+   "id": "M1.3",
+   "nombre": "PRL y residuos",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "3",
+     "3.1",
+     "3.2",
+     "3.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b1-jerarquia",
+    "b1-verde",
+    "b1-residuos"
+   ],
+   "minijuegos": [
+    "b1-jerarquia-mj",
+    "b1-intruso-mj"
+   ]
+  },
+  {
+   "id": "M1.4",
+   "nombre": "Estructura y estados",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "4",
+     "4.1",
+     "4.2",
+     "4.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b1-hibrid",
+    "b1-ionico",
+    "b1-estados",
+    "b1-fuerzas"
+   ],
+   "minijuegos": [
+    "b1-fuerzas-mj",
+    "b1-estados-mj"
+   ]
+  },
+  {
+   "id": "M1.5",
+   "nombre": "Propiedades físicas",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "5",
+     "5.1",
+     "5.2",
+     "5.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b1-densmet",
+    "b1-calcdens",
+    "b1-termicas",
+    "b1-calccalor",
+    "b1-conduct",
+    "b1-magnet"
+   ],
+   "minijuegos": [
+    "b1-prop-mj",
+    "b1-formulas-mj"
+   ]
+  },
+  {
+   "id": "M1.6",
+   "nombre": "Diagramas de fase",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "6",
+     "6.1",
+     "6.2",
+     "6.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b1-equil",
+    "b1-puntos",
+    "b1-liofil"
+   ],
+   "minijuegos": [
+    "b1-fases-mj",
+    "b1-fases2-mj"
+   ]
+  },
+  {
+   "id": "M1.7",
+   "nombre": "Coligativas",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "7",
+     "7.1",
+     "7.2",
+     "7.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b1-raoult",
+    "b1-calccrio",
+    "b1-crio",
+    "b1-calcpi",
+    "b1-osmosis"
+   ],
+   "minijuegos": [
+    "b1-coli-mj",
+    "b1-coliform-mj"
+   ]
+  },
+  {
+   "id": "M1.8",
+   "nombre": "Líquidos",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "8",
+     "8.1",
+     "8.2",
+     "8.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b1-fluidos",
+    "b1-visc",
+    "b1-tension",
+    "b1-tempcomp"
+   ],
+   "minijuegos": [
+    "b1-dunoy-mj",
+    "b1-visctens-mj"
+   ]
+  },
+  {
+   "id": "M1.9",
+   "nombre": "Óptica e isomería",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "9",
+     "9.1",
+     "9.2",
+     "9.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b1-refrac",
+    "b1-notac",
+    "b1-calcalfa",
+    "b1-quiral"
+   ],
+   "minijuegos": [
+    "b1-giro-mj",
+    "b1-optica-mj"
+   ]
+  },
+  {
+   "id": "P1",
+   "nombre": "Pre-auditoría 1",
+   "preguntas": {
+    "unidad": 1,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_1"
+  },
+  {
+   "id": "M2.1",
+   "nombre": "Densidad de líquidos y sólidos",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "1",
+     "1.1",
+     "1.2",
+     "1.3",
+     "1.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b2-dens",
+    "b2-calcrel",
+    "b2-metliq",
+    "b2-calcdens2",
+    "b2-auxiliar",
+    "b2-calcarq",
+    "b2-registro"
+   ],
+   "minijuegos": [
+    "b2-dens-mj",
+    "b2-metodo-mj"
+   ]
+  },
+  {
+   "id": "M2.2",
+   "nombre": "Temperatura y densidad",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "2",
+     "2.1",
+     "2.2",
+     "2.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b2-tdens",
+    "b2-calcdil",
+    "b2-metod2",
+    "b2-calcpuntos",
+    "b2-normaliz",
+    "b2-calcnorm"
+   ],
+   "minijuegos": [
+    "b2-temp-mj",
+    "b2-normaliz-mj"
+   ]
+  },
+  {
+   "id": "M2.3",
+   "nombre": "Densidad de gases",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "3",
+     "3.1",
+     "3.2",
+     "3.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b2-gleyes",
+    "b2-calcgas",
+    "b2-calcboyle",
+    "b2-calccharles",
+    "b2-calcgl",
+    "b2-gasreal",
+    "b2-metgas",
+    "b2-cnt",
+    "b2-corrgas"
+   ],
+   "minijuegos": [
+    "b2-gas-mj",
+    "b2-gasform-mj"
+   ]
+  },
+  {
+   "id": "M2.4",
+   "nombre": "Propiedades térmicas",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "4",
+     "4.1",
+     "4.2",
+     "4.3",
+     "4.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b2-transf",
+    "b2-capcal",
+    "b2-calcq",
+    "b2-calorim",
+    "b2-calcmezcla",
+    "b2-condterm",
+    "b2-normas",
+    "b2-unidterm"
+   ],
+   "minijuegos": [
+    "b2-term-mj",
+    "b2-unidterm-mj"
+   ]
+  },
+  {
+   "id": "M2.5",
+   "nombre": "Electricidad básica",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "5",
+     "5.1",
+     "5.2",
+     "5.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b2-elec",
+    "b2-calcohm",
+    "b2-calcohmv",
+    "b2-clasifc",
+    "b2-unidsi",
+    "b2-calcsig"
+   ],
+   "minijuegos": [
+    "b2-elec-mj",
+    "b2-ohm-mj"
+   ]
+  },
+  {
+   "id": "M2.6",
+   "nombre": "Medir conductividad",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "6",
+     "6.1",
+     "6.2",
+     "6.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b2-cuatro",
+    "b2-calcmuestra",
+    "b2-conductim",
+    "b2-calccomp",
+    "b2-calccelda",
+    "b2-registro6"
+   ],
+   "minijuegos": [
+    "b2-cond-mj",
+    "b2-celda-mj"
+   ]
+  },
+  {
+   "id": "M2.7",
+   "nombre": "Magnetismo",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "7",
+     "7.1",
+     "7.2",
+     "7.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b2-magn",
+    "b2-tipos",
+    "b2-tipos2",
+    "b2-clasmag"
+   ],
+   "minijuegos": [
+    "b2-magn-mj",
+    "b2-mag2-mj"
+   ]
+  },
+  {
+   "id": "M2.8",
+   "nombre": "Ensayos magnéticos",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "8",
+     "8.1",
+     "8.2",
+     "8.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b2-gouy",
+    "b2-gouyref",
+    "b2-muestra8",
+    "b2-norm8"
+   ],
+   "minijuegos": [
+    "b2-gouy-mj",
+    "b2-patron-mj"
+   ]
+  },
+  {
+   "id": "M2.9",
+   "nombre": "Equipos y seguridad",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "9",
+     "9.1",
+     "9.2",
+     "9.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b2-equipos2",
+    "b2-mant2",
+    "b2-epi",
+    "b2-seg2"
+   ],
+   "minijuegos": [
+    "b2-seg-mj",
+    "b2-seg2-mj"
+   ]
+  },
+  {
+   "id": "P2",
+   "nombre": "Pre-auditoría 2",
+   "preguntas": {
+    "unidad": 2,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_2"
+  },
+  {
+   "id": "M3.1",
+   "nombre": "Equilibrios L-V, S-L y S-V",
+   "preguntas": {
+    "unidad": 3,
+    "apartados": [
+     "1",
+     "1.1",
+     "1.2",
+     "1.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b3-eq3",
+    "b3-lv",
+    "b3-calcpend",
+    "b3-calcclap",
+    "b3-sl",
+    "b3-imp",
+    "b3-calcdtf",
+    "b3-medfus",
+    "b3-sv"
+   ],
+   "minijuegos": [
+    "b3-fases-mj",
+    "b3-clap-mj"
+   ]
+  },
+  {
+   "id": "M3.2",
+   "nombre": "Diagrama del agua",
+   "preguntas": {
+    "unidad": 3,
+    "apartados": [
+     "2",
+     "2.1",
+     "2.2",
+     "2.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b3-medatm",
+    "b3-medebu",
+    "b3-aparatos",
+    "b3-reg22",
+    "b3-calcabs",
+    "b3-trazarpt",
+    "b3-ptcol"
+   ],
+   "minijuegos": [
+    "b3-pt-mj",
+    "b3-presion-mj"
+   ]
+  },
+  {
+   "id": "M3.3",
+   "nombre": "Sublimación",
+   "preguntas": {
+    "unidad": 3,
+    "apartados": [
+     "3",
+     "3.1",
+     "3.2",
+     "3.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b3-subl",
+    "b3-cuatro",
+    "b3-cond32",
+    "b3-pureza",
+    "b3-termica",
+    "b3-calcrend",
+    "b3-calcres"
+   ],
+   "minijuegos": [
+    "b3-subl-mj",
+    "b3-pureza-mj"
+   ]
+  },
+  {
+   "id": "M3.4",
+   "nombre": "Equipos de temperatura y presión",
+   "preguntas": {
+    "unidad": 3,
+    "apartados": [
+     "4",
+     "4.1",
+     "4.2",
+     "4.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b3-banos",
+    "b3-sensores",
+    "b3-bombas",
+    "b3-manom",
+    "b3-calend",
+    "b3-seg43",
+    "b3-calcprueba"
+   ],
+   "minijuegos": [
+    "b3-equipos-mj",
+    "b3-bombas-mj"
+   ]
+  },
+  {
+   "id": "P3",
+   "nombre": "Pre-auditoría 3",
+   "preguntas": {
+    "unidad": 3,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_3"
+  },
+  {
+   "id": "M4.1",
+   "nombre": "Conceptos de coligativas",
+   "preguntas": {
+    "unidad": 4,
+    "apartados": [
+     "1",
+     "1.1",
+     "1.2",
+     "1.3",
+     "1.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b4-coli",
+    "b4-raoult",
+    "b4-calcrao",
+    "b4-e5",
+    "b4-pvmet",
+    "b4-ebcr",
+    "b4-calcdte",
+    "b4-calcmol",
+    "b4-osm13",
+    "b4-calcpi",
+    "b4-param14",
+    "b4-buenas14",
+    "b4-calcinc"
+   ],
+   "minijuegos": [
+    "b4-coli-mj",
+    "b4-rangos-mj"
+   ]
+  },
+  {
+   "id": "M4.2",
+   "nombre": "Peso molecular",
+   "preguntas": {
+    "unidad": 4,
+    "apartados": [
+     "2",
+     "2.1",
+     "2.2",
+     "2.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b4-peso",
+    "b4-eb21",
+    "b4-medeb",
+    "b4-calcpmeb",
+    "b4-cri22",
+    "b4-medcri",
+    "b4-calcpmcr",
+    "b4-calcpm",
+    "b4-calcmasa",
+    "b4-e4"
+   ],
+   "minijuegos": [
+    "b4-tecnica-mj",
+    "b4-crio-mj"
+   ]
+  },
+  {
+   "id": "M4.3",
+   "nombre": "Disoluciones concentradas",
+   "preguntas": {
+    "unidad": 4,
+    "apartados": [
+     "3",
+     "3.1",
+     "3.2",
+     "3.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b4-ideal3",
+    "b4-gamma",
+    "b4-calcact",
+    "b4-modelos",
+    "b4-calcdh",
+    "b4-docu33",
+    "b4-calcpct"
+   ],
+   "minijuegos": [
+    "b4-modelos-mj",
+    "b4-gamma-mj"
+   ]
+  },
+  {
+   "id": "M4.4",
+   "nombre": "Osmometría",
+   "preguntas": {
+    "unidad": 4,
+    "apartados": [
+     "4",
+     "4.1",
+     "4.2",
+     "4.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b4-osm4",
+    "b4-mont41",
+    "b4-mem",
+    "b4-calccorte",
+    "b4-pitubo",
+    "b4-virial",
+    "b4-medpi",
+    "b4-vant43",
+    "b4-calcmp",
+    "b4-calcc"
+   ],
+   "minijuegos": [
+    "b4-osmo-mj",
+    "b4-vanthoff-mj"
+   ]
+  },
+  {
+   "id": "M4.5",
+   "nombre": "Equipos y seguridad",
+   "preguntas": {
+    "unidad": 4,
+    "apartados": [
+     "5",
+     "5.1",
+     "5.2",
+     "5.3"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b4-equip5",
+    "b4-becktub",
+    "b4-pat51",
+    "b4-calcpat",
+    "b4-osm52",
+    "b4-mem52",
+    "b4-ben53",
+    "b4-calcalarma",
+    "b4-mant53"
+   ],
+   "minijuegos": [
+    "b4-equipos-mj",
+    "b4-seg-mj"
+   ]
+  },
+  {
+   "id": "P4",
+   "nombre": "Pre-auditoría 4",
+   "preguntas": {
+    "unidad": 4,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_4"
+  },
+  {
+   "id": "M5.1",
+   "nombre": "Definiciones",
+   "preguntas": {
+    "unidad": 5,
+    "apartados": [
+     "1",
+     "1.1",
+     "1.2",
+     "1.3",
+     "1.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b5-visc1",
+    "b5-tipos11",
+    "b5-unid11",
+    "b5-calcnu",
+    "b5-newt11",
+    "b5-temp12",
+    "b5-andr12",
+    "b5-gam13",
+    "b5-calclap",
+    "b5-calcjur",
+    "b5-moja13",
+    "b5-cmc14",
+    "b5-surf14",
+    "b5-calcgt"
+   ],
+   "minijuegos": [
+    "b5-unid-mj",
+    "b5-cmc-mj"
+   ]
+  },
+  {
+   "id": "M5.2",
+   "nombre": "Leyes de la viscosidad",
+   "preguntas": {
+    "unidad": 5,
+    "apartados": [
+     "2",
+     "2.1",
+     "2.2",
+     "2.3",
+     "2.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b5-leyes2",
+    "b5-newton21",
+    "b5-calctau",
+    "b5-calcmu",
+    "b5-tipos22",
+    "b5-reog22",
+    "b5-calcbing",
+    "b5-lam23",
+    "b5-calcre",
+    "b5-calcq",
+    "b5-hip23",
+    "b5-emp24",
+    "b5-calcandr",
+    "b5-e7"
+   ],
+   "minijuegos": [
+    "b5-fluidos-mj",
+    "b5-leyes-mj"
+   ]
+  },
+  {
+   "id": "M5.3",
+   "nombre": "Viscosímetros",
+   "preguntas": {
+    "unidad": 5,
+    "apartados": [
+     "3",
+     "3.1",
+     "3.2",
+     "3.3",
+     "3.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b5-vis3",
+    "b5-capil31",
+    "b5-medcap",
+    "b5-calcnuc",
+    "b5-rot32",
+    "b5-medhop",
+    "b5-calchop",
+    "b5-prep33",
+    "b5-carga33",
+    "b5-reg34",
+    "b5-calcrep",
+    "b5-calceta",
+    "b5-e6"
+   ],
+   "minijuegos": [
+    "b5-visc-mj",
+    "b5-capilar-mj"
+   ]
+  },
+  {
+   "id": "M5.4",
+   "nombre": "Tensión superficial",
+   "preguntas": {
+    "unidad": 5,
+    "apartados": [
+     "4",
+     "4.1",
+     "4.2",
+     "4.3",
+     "4.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b5-met4",
+    "b5-met41",
+    "b5-calcwil",
+    "b5-calcdun",
+    "b5-calcjur4",
+    "b5-tens42",
+    "b5-calcver",
+    "b5-ens43",
+    "b5-interp43",
+    "b5-reg44",
+    "b5-calcmed",
+    "b5-apl44"
+   ],
+   "minijuegos": [
+    "b5-anillo-mj",
+    "b5-metodo-mj"
+   ]
+  },
+  {
+   "id": "M5.5",
+   "nombre": "Equipos y seguridad",
+   "preguntas": {
+    "unidad": 5,
+    "apartados": [
+     "5",
+     "5.1",
+     "5.2",
+     "5.3",
+     "5.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b5-equip5",
+    "b5-equip51",
+    "b5-mant52",
+    "b5-corr52",
+    "b5-riesgo53",
+    "b5-flam53",
+    "b5-epi54",
+    "b5-epi54b",
+    "b5-e1",
+    "b5-resid54"
+   ],
+   "minijuegos": [
+    "b5-epi-mj",
+    "b5-mant-mj"
+   ]
+  },
+  {
+   "id": "P5",
+   "nombre": "Pre-auditoría 5",
+   "preguntas": {
+    "unidad": 5,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_5"
+  },
+  {
+   "id": "M6.1",
+   "nombre": "La luz",
+   "preguntas": {
+    "unidad": 6,
+    "apartados": [
+     "1",
+     "1.1",
+     "1.2",
+     "1.3",
+     "1.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b6-luz1",
+    "b6-onda11",
+    "b6-refl12",
+    "b6-calcR",
+    "b6-calcbrew",
+    "b6-snell13",
+    "b6-forsnell",
+    "b6-calcsnell",
+    "b6-calclim",
+    "b6-const14",
+    "b6-calcn",
+    "b6-calcabbe"
+   ],
+   "minijuegos": [
+    "b6-luz-mj",
+    "b6-desvio-mj"
+   ]
+  },
+  {
+   "id": "M6.2",
+   "nombre": "Refractómetros",
+   "preguntas": {
+    "unidad": 6,
+    "apartados": [
+     "2",
+     "2.1",
+     "2.2",
+     "2.3",
+     "2.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b6-ref2",
+    "b6-tipos21",
+    "b6-medabbe",
+    "b6-pasos22",
+    "b6-conc23",
+    "b6-calcn20",
+    "b6-calcbrxt",
+    "b6-apl24",
+    "b6-unid24",
+    "b6-calcbrix"
+   ],
+   "minijuegos": [
+    "b6-abbe-mj",
+    "b6-refr-mj"
+   ]
+  },
+  {
+   "id": "M6.3",
+   "nombre": "Polarimetría",
+   "preguntas": {
+    "unidad": 6,
+    "apartados": [
+     "3",
+     "3.1",
+     "3.2",
+     "3.3",
+     "3.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b6-pol3",
+    "b6-quiral31",
+    "b6-e3",
+    "b6-muta32",
+    "b6-calcbiot",
+    "b6-calcconc",
+    "b6-ruta33",
+    "b6-sac33",
+    "b6-calcsac",
+    "b6-medpol",
+    "b6-calczero",
+    "b6-error34"
+   ],
+   "minijuegos": [
+    "b6-pol-mj",
+    "b6-giro-mj"
+   ]
+  },
+  {
+   "id": "M6.4",
+   "nombre": "Opacidad y turbidez",
+   "preguntas": {
+    "unidad": 6,
+    "apartados": [
+     "4",
+     "4.1",
+     "4.2",
+     "4.3",
+     "4.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b6-opac4",
+    "b6-opac41",
+    "b6-med42",
+    "b6-calcT",
+    "b6-calcA",
+    "b6-nefe43",
+    "b6-calcrayl",
+    "b6-unid44",
+    "b6-lim44",
+    "b6-forma44",
+    "b6-calcdil"
+   ],
+   "minijuegos": [
+    "b6-turb-mj",
+    "b6-unid-mj"
+   ]
+  },
+  {
+   "id": "M6.5",
+   "nombre": "Equipos y seguridad",
+   "preguntas": {
+    "unidad": 6,
+    "apartados": [
+     "5",
+     "5.1",
+     "5.2",
+     "5.3",
+     "5.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "b6-equip5",
+    "b6-ficha51",
+    "b6-mant52",
+    "b6-guarda52",
+    "b6-laser53",
+    "b6-riesgo53",
+    "b6-quim53",
+    "b6-epi54",
+    "b6-guant54",
+    "b6-e1"
+   ],
+   "minijuegos": [
+    "b6-epi-mj",
+    "b6-mant-mj"
+   ]
+  },
+  {
+   "id": "P6",
+   "nombre": "Pre-auditoría 6",
+   "preguntas": {
+    "unidad": 6,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_6"
+  },
+  {
+   "id": "J1",
+   "nombre": "Auditoría ENAC · Banco 1",
+   "preguntas": {
+    "unidad": 1,
+    "max": 6
+   },
+   "jefe": {
+    "inicio": 40,
+    "maximo": 100,
+    "acierto": 10,
+    "fallo": 20,
+    "sinPistas": true,
+    "calculos": 1,
+    "calculadora": true
+   },
+   "recompensa": 10
+  },
+  {
+   "id": "J2",
+   "nombre": "Auditoría ENAC · Banco 2",
+   "preguntas": {
+    "unidad": 2,
+    "max": 6
+   },
+   "jefe": {
+    "inicio": 40,
+    "maximo": 100,
+    "acierto": 10,
+    "fallo": 20,
+    "sinPistas": true,
+    "calculos": 2,
+    "calculadora": true
+   },
+   "recompensa": 10
+  },
+  {
+   "id": "J3",
+   "nombre": "Auditoría ENAC · Banco 3",
+   "preguntas": {
+    "unidad": 3,
+    "max": 6
+   },
+   "jefe": {
+    "inicio": 40,
+    "maximo": 100,
+    "acierto": 10,
+    "fallo": 20,
+    "sinPistas": true,
+    "calculos": 1,
+    "calculadora": true
+   },
+   "recompensa": 10
+  },
+  {
+   "id": "J4",
+   "nombre": "Auditoría ENAC · Banco 4",
+   "preguntas": {
+    "unidad": 4,
+    "max": 6
+   },
+   "jefe": {
+    "inicio": 40,
+    "maximo": 100,
+    "acierto": 10,
+    "fallo": 20,
+    "sinPistas": true,
+    "calculos": 2,
+    "calculadora": true
+   },
+   "recompensa": 10
+  },
+  {
+   "id": "J5",
+   "nombre": "Auditoría ENAC · Banco 5",
+   "preguntas": {
+    "unidad": 5,
+    "max": 6
+   },
+   "jefe": {
+    "inicio": 40,
+    "maximo": 100,
+    "acierto": 10,
+    "fallo": 20,
+    "sinPistas": true,
+    "calculos": 2,
+    "calculadora": true
+   },
+   "recompensa": 10
+  },
+  {
+   "id": "J6",
+   "nombre": "Auditoría ENAC · Banco 6",
+   "preguntas": {
+    "unidad": 6,
+    "max": 6
+   },
+   "jefe": {
+    "inicio": 40,
+    "maximo": 100,
+    "acierto": 10,
+    "fallo": 20,
+    "sinPistas": true,
+    "calculos": 2,
+    "calculadora": true
+   },
+   "recompensa": 10
+  },
+  {
+   "id": "J7",
+   "nombre": "Inspección final",
+   "preguntas": {
+    "unidades": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "max": 40
+   },
+   "examen": true,
+   "aprobado": 0.7,
+   "premio": "jefe_vencido",
+   "recompensa": 30
+  },
+  {
+   "id": "AUD",
+   "nombre": "Auditoría final",
+   "preguntas": {
+    "unidades": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "max": 40
+   },
+   "examen": true,
+   "aprobado": 0.7
+  },
+  {
+   "id": "AUDI",
+   "nombre": "Auditoría infinita",
+   "preguntas": {
+    "unidades": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "max": 100
+   },
+   "vidas": 5
+  }
+ ]
+}

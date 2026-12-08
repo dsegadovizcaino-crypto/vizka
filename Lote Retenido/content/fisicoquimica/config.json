@@ -1,0 +1,1105 @@
+{
+ "id": "fisicoquimica",
+ "asignatura": "Pruebas Fisicoquímicas (1251)",
+ "titulo": "Lote Retenido",
+ "presenta": "VIZKA presenta",
+ "cartucho": "Cartucho 03",
+ "fondoTitulo": [
+  [
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab",
+   "tejado_lab"
+  ],
+  [
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab",
+   "puerta_cristal",
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab",
+   "ventana_lab"
+  ],
+  [
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera",
+   "acera"
+  ]
+ ],
+ "examen": {
+  "fecha": "2027-01-15",
+  "hora": "17:00",
+  "numPreguntas": 40,
+  "duracionMin": 60
+ },
+ "srs": {
+  "intervalos": [
+   1,
+   2,
+   4,
+   7,
+   14
+  ],
+  "acortarDesde": "2027-01-08",
+  "factorAcortado": 0.5
+ },
+ "turnoNoche": {
+  "nuevasPorDia": 5
+ },
+ "misiones": {
+  "vidas": 5
+ },
+ "monedas": {
+  "porAcierto": 1,
+  "costePista": 1,
+  "inicial": 3
+ },
+ "umbrales": {
+  "rojo": 50,
+  "naranja": 70,
+  "amarillo": 85
+ },
+ "notaFiable": {
+  "respuestas": 150,
+  "porUnidad": 15
+ },
+ "aspectosJugador": [
+  {
+   "nombre": "Técnico",
+   "femenino": false,
+   "apariencia": {
+    "piel": "#f2c6a0",
+    "pelo": "#5a3a22",
+    "ropa": "#f4f4f4",
+    "pantalon": "#3a4a6a",
+    "gafas": true
+   }
+  },
+  {
+   "nombre": "Técnica",
+   "femenino": true,
+   "apariencia": {
+    "piel": "#f2c6a0",
+    "pelo": "#3a2418",
+    "peloLargo": true,
+    "ropa": "#f4f4f4",
+    "pantalon": "#3a4a6a",
+    "gafas": true
+   }
+  },
+  {
+   "nombre": "Técnico",
+   "femenino": false,
+   "apariencia": {
+    "piel": "#a8714a",
+    "pelo": "#1e1612",
+    "ropa": "#f4f4f4",
+    "pantalon": "#2f5a4a",
+    "gafas": true
+   }
+  },
+  {
+   "nombre": "Técnica",
+   "femenino": true,
+   "apariencia": {
+    "piel": "#c98e64",
+    "pelo": "#b8462e",
+    "peloLargo": true,
+    "ropa": "#f4f4f4",
+    "pantalon": "#5a3a6a",
+    "gafas": true
+   }
+  }
+ ],
+ "textos": {
+  "gameOver": "GAME OVER",
+  "gameOverSub": "Ensayo no válido",
+  "vidas": "Matraces",
+  "monedas": "Presupuesto",
+  "turnoNoche": "Turno de noche",
+  "ficha": "Ficha del técnico",
+  "pista": "Tubi te ayuda: quita dos opciones incorrectas.",
+  "ayudante": "tubi",
+  "manual": "Manual del técnico",
+  "sinPracticar": "Primero haz una misión: aún no has practicado nada.",
+  "jefeBarra": "Desviación",
+  "jefeDerrota": "DESVIACIÓN 100 %",
+  "jefeDerrotaSub": "Acreditación suspendida.",
+  "jefeVictoria": "¡No conformidad cerrada!",
+  "jefeFinal": "Desviación final",
+  "jefeSinPistas": "Auditoría: sin pistas"
+ },
+ "creditos": [
+  "El lote L-1501 queda liberado.",
+  "Nexo QC, acreditado por ENAC.",
+  "Los seis sellos brillan.",
+  "",
+  "Dr. Ferrer · Tubi · Óscar · Ramón",
+  "Bea · Víctor · Nuria · Montero",
+  "",
+  "Pruebas Fisicoquímicas · módulo 1251",
+  "Gracias, {nombre}.",
+  "Ahora, a por el examen: 15 de enero."
+ ],
+ "auditoriaSi": "flag:sello_1&flag:sello_2&flag:sello_3&flag:sello_4&flag:sello_5&flag:sello_6",
+ "musica": {
+  "titulo": {
+   "bpm": 126,
+   "acordes": [
+    "D",
+    "A",
+    "Bm",
+    "G",
+    "D",
+    "A",
+    "G",
+    "A"
+   ],
+   "bajo": "R.O.Q.O.",
+   "bateria": "k.h.s.h.",
+   "arpegio": true,
+   "melodia": "D5 - F#5 - A5 - F#5 A5 | E5 - - C#5 A4 - . . | B4 - D5 - F#5 - E5 D5 | G5 - F#5 - E5 - D5 E5 | F#5 - A5 - D6 - C#6 B5 | A5 - E5 - C#5 - E5 A5 | B5 - A5 G5 F#5 - E5 D5 | E5 - - - A4 - . ."
+  },
+  "recepcion": {
+   "bpm": 96,
+   "acordes": [
+    "F",
+    "Dm",
+    "Bb",
+    "C",
+    "F",
+    "Am",
+    "Bb",
+    "C"
+   ],
+   "bajo": "R...Q...",
+   "bateria": "k.h.s.h.",
+   "arpegio": true,
+   "suave": true,
+   "melodia": "A4 - C5 - F5 - - E5 | D5 - - . A4 - D5 - | F5 - D5 - Bb4 - - C5 | E5 - - - G5 - - . | A5 - G5 - F5 - C5 - | E5 - - . C5 - E5 - | D5 - F5 - Bb5 - A5 G5 | G5 - - - C5 - - ."
+  },
+  "orden": {
+   "bpm": 118,
+   "acordes": [
+    "G",
+    "C",
+    "D",
+    "G",
+    "Em",
+    "C",
+    "D",
+    "G"
+   ],
+   "bajo": "R.Q.R.Q.",
+   "bateria": "k.h.s.h.",
+   "arpegio": true,
+   "melodia": "G4 - B4 - D5 - B4 G4 | C5 - E5 - G5 - E5 . | F#5 - A5 - D5 - C5 B4 | G4 - - . D5 - G5 - | E5 - G5 - B5 - G5 E5 | C5 - E5 - G5 - A5 G5 | F#5 - E5 - D5 - C5 A4 | G4 - - - . . . ."
+  },
+  "satelite": {
+   "bpm": 124,
+   "acordes": [
+    "Em",
+    "C",
+    "G",
+    "D",
+    "Em",
+    "C",
+    "D",
+    "B"
+   ],
+   "bajo": "RRQRORQR",
+   "bateria": "k.hsk.hs",
+   "arpegio": true,
+   "melodia": "E5 . B4 E5 G5 . F#5 E5 | E5 - G5 - C6 - B5 G5 | D5 . B4 D5 G5 . A5 B5 | A5 - F#5 - D5 - - . | B5 . G5 B5 E6 . D6 B5 | C6 - B5 - G5 - E5 - | F#5 - A5 - D6 - C6 A5 | B5 - - - D#5 - F#5 -"
+  },
+  "sublimar": {
+   "bpm": 116,
+   "acordes": [
+    "Dm",
+    "Bb",
+    "Gm",
+    "A",
+    "Dm",
+    "Bb",
+    "C",
+    "A"
+   ],
+   "bajo": "R.RQR.RO",
+   "bateria": "k.hsk.hh",
+   "arpegio": true,
+   "melodia": "D5 - . D5 F5 - A5 - | Bb5 - A5 - F5 - D5 . | G5 - Bb5 - D6 - C6 Bb5 | A5 - C#6 - E6 - - . | F5 . F5 E5 D5 - A4 - | Bb4 - D5 - F5 - D5 Bb4 | C5 - E5 - G5 - Bb5 A5 | A5 - - - E5 - C#5 -"
+  },
+  "soluto": {
+   "bpm": 110,
+   "acordes": [
+    "Bb",
+    "Eb",
+    "F",
+    "Bb",
+    "Gm",
+    "Cm",
+    "F",
+    "F"
+   ],
+   "bajo": "R.Q.O.Q.",
+   "bateria": "k.h.s.h.",
+   "arpegio": true,
+   "melodia": "F5 - D5 - Bb4 - D5 F5 | G5 - - Eb5 Bb4 - . . | A5 - F5 - C5 - Eb5 F5 | D5 - - - Bb4 - . . | D5 - G5 - Bb5 - A5 G5 | Eb5 - G5 - C6 - Bb5 A5 | F5 - A5 - C6 - A5 F5 | F5 - - - . . . ."
+  },
+  "detergente": {
+   "bpm": 128,
+   "acordes": [
+    "C",
+    "Am",
+    "F",
+    "G",
+    "C",
+    "Am",
+    "Dm",
+    "G"
+   ],
+   "bajo": "R.QRO.QR",
+   "bateria": "k.hsk.hs",
+   "melodia": "C5 E5 G5 . E5 . C5 . | A4 C5 E5 . C5 . A4 . | F4 A4 C5 F5 E5 D5 C5 A4 | B4 - D5 - G5 - - . | E5 G5 C6 . G5 . E5 . | C5 E5 A5 . E5 . C5 . | D5 F5 A5 - G5 F5 E5 D5 | B4 - D5 - G4 - - ."
+  },
+  "jarabe": {
+   "bpm": 90,
+   "acordes": [
+    "F#m",
+    "D",
+    "Bm",
+    "C#",
+    "F#m",
+    "D",
+    "E",
+    "C#"
+   ],
+   "bajo": "R...Q...",
+   "bateria": "k.....h.",
+   "arpegio": true,
+   "suave": true,
+   "melodia": "F#4 - A4 - C#5 - - B4 | A4 - F#4 - D5 - - . | B4 - D5 - F#5 - E5 D5 | C#5 - - - G#4 - - . | A4 - C#5 - F#5 - G#5 A5 | F#5 - - D5 A4 - - . | G#4 - B4 - E5 - D5 B4 | C#5 - - - . . . ."
+  },
+  "auditoria": {
+   "bpm": 92,
+   "acordes": [
+    "Dm",
+    "Gm",
+    "C",
+    "F",
+    "Bb",
+    "Gm",
+    "A",
+    "A"
+   ],
+   "bajo": "R...Q...",
+   "bateria": "k...s..h",
+   "arpegio": true,
+   "melodia": "D5 - - - A4 - D5 - | Bb4 - - G4 D5 - - . | C5 - E5 - G5 - E5 C5 | F5 - - - A4 - - . | D5 - F5 - Bb5 - A5 G5 | G5 - Bb4 - D5 - G5 - | A5 - - G5 F5 - E5 - | C#5 - - - A4 - - ."
+  },
+  "jefe": {
+   "bpm": 144,
+   "acordes": [
+    "Dm",
+    "Dm",
+    "Bb",
+    "C",
+    "Dm",
+    "Dm",
+    "Gm",
+    "A"
+   ],
+   "bajo": "RORORORO",
+   "bateria": "k.hsk.hs",
+   "melodia": "D5 F5 A5 D6 C6 A5 F5 A5 | D5 F5 A5 D6 E6 D6 C6 A5 | Bb5 - F5 - D5 - F5 Bb5 | C6 - G5 - E5 - G5 C6 | A5 . A5 G5 F5 . E5 F5 | D5 . D5 E5 F5 . G5 A5 | Bb5 - G5 - D5 - Bb5 - | A5 - C#6 - E6 - - ."
+  },
+  "combate": {
+   "bpm": 148,
+   "acordes": [
+    "Em",
+    "C",
+    "D",
+    "B"
+   ],
+   "bajo": "RORORORO",
+   "bateria": "k.hsk.hs",
+   "melodia": "E5 G5 B5 E6 D6 B5 G5 B5 | C6 - G5 - E5 - G5 C6 | D6 - A5 - F#5 - A5 D6 | D#6 - B5 - F#5 - D#5 F#5"
+  },
+  "solemne": {
+   "bpm": 100,
+   "acordes": [
+    "Am",
+    "F",
+    "C",
+    "E",
+    "Am",
+    "Dm",
+    "E",
+    "E"
+   ],
+   "bajo": "R...R...",
+   "bateria": "k...s...",
+   "melodia": "A4 - - C5 E5 - - . | F5 - E5 - C5 - A4 - | G4 - C5 - E5 - G5 - | G#5 - - - E5 - - . | A5 - G5 - E5 - C5 - | D5 - F5 - A5 - - . | G#5 - B5 - E5 - D5 - | B4 - - - G#4 - - ."
+  },
+  "noche": {
+   "bpm": 80,
+   "acordes": [
+    "G",
+    "Em",
+    "C",
+    "D",
+    "G",
+    "Em",
+    "Am",
+    "D"
+   ],
+   "bajo": "R.......",
+   "arpegio": true,
+   "suave": true,
+   "melodia": "B4 - - - D5 - G5 - | E5 - - - B4 - - - | C5 - E5 - G5 - E5 - | F#5 - - - A4 - - - | G5 - - - B4 - D5 - | E5 - - - G5 - - - | A4 - C5 - E5 - C5 - | D5 - - - F#4 - - -"
+  },
+  "victoria": {
+   "bpm": 140,
+   "acordes": [
+    "D",
+    "A",
+    "D"
+   ],
+   "bajo": "R.R.Q.R.",
+   "unaVez": true,
+   "melodia": "D5 F#5 A5 D6 - - A5 D6 | E6 - C#6 - A5 - E6 - | D6 - - - - - - ."
+  }
+ },
+ "practica": {
+  "aciertosSeguidos": 3
+ },
+ "cobertura": {
+  "apartado": 4,
+  "introduccion": 2
+ },
+ "unidades": [
+  {
+   "num": 1,
+   "nombre": "Caracterización de la materia y laboratorio",
+   "peso": 127,
+   "objetivo": 127,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Laboratorio de ensayos: materiales, equipos e instalaciones"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Instalaciones del laboratorio"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Equipos e instrumentos de medida"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Materiales y reactivos"
+    },
+    {
+     "id": "2",
+     "titulo": "Mantenimiento del laboratorio"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Mantenimiento preventivo de equipos"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Calibración y verificación"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Detección y resolución de averías"
+    },
+    {
+     "id": "3",
+     "titulo": "Normas ambientales y residuos"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Prevención de riesgos laborales"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Protección ambiental"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Gestión y clasificación de residuos"
+    },
+    {
+     "id": "4",
+     "titulo": "Estructura de la materia y estados"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Estructura atómica y molecular"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Estados de agregación"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Fuerzas intermoleculares"
+    },
+    {
+     "id": "5",
+     "titulo": "Propiedades físicas fundamentales"
+    },
+    {
+     "id": "5.1",
+     "titulo": "Densidad y peso específico"
+    },
+    {
+     "id": "5.2",
+     "titulo": "Propiedades térmicas"
+    },
+    {
+     "id": "5.3",
+     "titulo": "Propiedades eléctricas y magnéticas"
+    },
+    {
+     "id": "6",
+     "titulo": "Cambios de estado y propiedades derivadas"
+    },
+    {
+     "id": "6.1",
+     "titulo": "Equilibrios entre fases"
+    },
+    {
+     "id": "6.2",
+     "titulo": "Diagramas de presión-temperatura"
+    },
+    {
+     "id": "6.3",
+     "titulo": "Aplicaciones de los diagramas de fase"
+    },
+    {
+     "id": "7",
+     "titulo": "Propiedades coligativas"
+    },
+    {
+     "id": "7.1",
+     "titulo": "Descenso de la presión de vapor"
+    },
+    {
+     "id": "7.2",
+     "titulo": "Variación de ebullición y congelación"
+    },
+    {
+     "id": "7.3",
+     "titulo": "Presión osmótica"
+    },
+    {
+     "id": "8",
+     "titulo": "Propiedades específicas de líquidos"
+    },
+    {
+     "id": "8.1",
+     "titulo": "Viscosidad en líquidos"
+    },
+    {
+     "id": "8.2",
+     "titulo": "Tensión superficial"
+    },
+    {
+     "id": "8.3",
+     "titulo": "Influencia de temperatura y composición"
+    },
+    {
+     "id": "9",
+     "titulo": "Propiedades ópticas e isomería"
+    },
+    {
+     "id": "9.1",
+     "titulo": "Refracción de la luz"
+    },
+    {
+     "id": "9.2",
+     "titulo": "Polarización óptica"
+    },
+    {
+     "id": "9.3",
+     "titulo": "Isomería y actividad óptica"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "nombre": "Caracterización de materiales",
+   "peso": 135,
+   "objetivo": 135,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Métodos de determinación de densidades de líquidos y sólidos"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Conceptos fundamentales de densidad y peso específico"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Métodos experimentales para líquidos"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Métodos experimentales para sólidos"
+    },
+    {
+     "id": "1.4",
+     "titulo": "Registro y análisis de resultados"
+    },
+    {
+     "id": "2",
+     "titulo": "Influencia de la temperatura en la densidad de líquidos"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Fundamentos de la dilatación térmica"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Determinación experimental de la variación con temperatura"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Correcciones de temperatura y normalización"
+    },
+    {
+     "id": "3",
+     "titulo": "Determinación de la densidad de gases"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Leyes de los gases ideales"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Métodos experimentales para gases"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Cálculos en condiciones normales y experimentales"
+    },
+    {
+     "id": "4",
+     "titulo": "Determinación de propiedades térmicas"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Fundamentos de transferencia de calor"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Calorimetría experimental"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Medición de conductividad térmica"
+    },
+    {
+     "id": "4.4",
+     "titulo": "Procedimientos normalizados y documentación"
+    },
+    {
+     "id": "5",
+     "titulo": "Propiedades eléctricas: conductividad y resistividad"
+    },
+    {
+     "id": "5.1",
+     "titulo": "Conceptos fundamentales de electricidad"
+    },
+    {
+     "id": "5.2",
+     "titulo": "Clasificación de materiales por conductividad"
+    },
+    {
+     "id": "5.3",
+     "titulo": "Sistemas de unidades eléctricas"
+    },
+    {
+     "id": "6",
+     "titulo": "Métodos de determinación de la conductividad eléctrica"
+    },
+    {
+     "id": "6.1",
+     "titulo": "Técnicas de medición en sólidos"
+    },
+    {
+     "id": "6.2",
+     "titulo": "Técnicas de medición en líquidos"
+    },
+    {
+     "id": "6.3",
+     "titulo": "Registro e interpretación de mediciones"
+    },
+    {
+     "id": "7",
+     "titulo": "Propiedades magnéticas"
+    },
+    {
+     "id": "7.1",
+     "titulo": "Fundamentos del magnetismo"
+    },
+    {
+     "id": "7.2",
+     "titulo": "Tipos de magnetismo"
+    },
+    {
+     "id": "7.3",
+     "titulo": "Clasificación de materiales magnéticos"
+    },
+    {
+     "id": "8",
+     "titulo": "Realización experimental de pruebas de magnetismo"
+    },
+    {
+     "id": "8.1",
+     "titulo": "Métodos de medición de susceptibilidad magnética"
+    },
+    {
+     "id": "8.2",
+     "titulo": "Preparación de muestras para ensayos magnéticos"
+    },
+    {
+     "id": "8.3",
+     "titulo": "Procedimientos normalizados y documentación"
+    },
+    {
+     "id": "9",
+     "titulo": "Equipos utilizados en ensayos fisicoquímicos"
+    },
+    {
+     "id": "9.1",
+     "titulo": "Funcionamiento y principios de operación"
+    },
+    {
+     "id": "9.2",
+     "titulo": "Mantenimiento preventivo y correctivo"
+    },
+    {
+     "id": "9.3",
+     "titulo": "Seguridad y equipos de protección"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "nombre": "Presión, temperatura y vacío",
+   "peso": 61,
+   "objetivo": 61,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Propiedades de cambio de estado"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Equilibrio líquido-vapor"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Equilibrio sólido-líquido"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Equilibrio sólido-vapor"
+    },
+    {
+     "id": "2",
+     "titulo": "Obtención experimental del diagrama de cambios de estado del agua"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Mediciones a presión atmosférica"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Efecto de la presión en los cambios de estado"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Construcción y análisis del diagrama P-T"
+    },
+    {
+     "id": "3",
+     "titulo": "Aplicación de la sublimación a la purificación de sustancias"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Fundamentos de la sublimación"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Técnicas experimentales de sublimación"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Evaluación de la eficacia de purificación"
+    },
+    {
+     "id": "4",
+     "titulo": "Equipos y técnicas de ensayo para cambios de estado"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Equipos para control de temperatura"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Sistemas de control de presión"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Mantenimiento y seguridad"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "nombre": "Disoluciones",
+   "peso": 83,
+   "objetivo": 83,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Conceptos fundamentales de propiedades coligativas"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Presión de vapor y ley de Raoult"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Variaciones en puntos de ebullición y solidificación"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Presión osmótica"
+    },
+    {
+     "id": "1.4",
+     "titulo": "Identificación de parámetros de medición"
+    },
+    {
+     "id": "2",
+     "titulo": "Determinación de pesos moleculares por propiedades coligativas"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Ebulloscopia: fundamentos y aplicación"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Crioscopia: fundamentos y aplicación"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Cálculos de peso molecular"
+    },
+    {
+     "id": "3",
+     "titulo": "Análisis de disoluciones concentradas"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Desviaciones de la idealidad"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Leyes aplicables a altas concentraciones"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Documentación y análisis de resultados"
+    },
+    {
+     "id": "4",
+     "titulo": "Presión osmótica y ecuación de Van't Hoff"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Montaje experimental para osmometría"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Medición de presión osmótica"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Aplicación de la ecuación de Van't Hoff"
+    },
+    {
+     "id": "5",
+     "titulo": "Equipos y técnicas para determinación de propiedades coligativas"
+    },
+    {
+     "id": "5.1",
+     "titulo": "Equipos de ebulloscopia y crioscopia"
+    },
+    {
+     "id": "5.2",
+     "titulo": "Equipos de osmometría"
+    },
+    {
+     "id": "5.3",
+     "titulo": "Seguridad y mantenimiento"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "nombre": "Reología: viscosidad y tensión superficial",
+   "peso": 93,
+   "objetivo": 93,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Viscosidad y tensión superficial: definición, unidades y propiedades"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Viscosidad: definición, tipos y unidades"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Variación de la viscosidad con la temperatura"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Tensión superficial: definición, unidades y ecuaciones"
+    },
+    {
+     "id": "1.4",
+     "titulo": "Tensión superficial frente a temperatura y concentración"
+    },
+    {
+     "id": "2",
+     "titulo": "Leyes de la viscosidad"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Ley de Newton de la viscosidad"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Fluidos no newtonianos: clasificación y comportamiento"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Ley de Hagen-Poiseuille y flujo laminar"
+    },
+    {
+     "id": "2.4",
+     "titulo": "Ecuaciones empíricas de viscosidad"
+    },
+    {
+     "id": "3",
+     "titulo": "Métodos de determinación de viscosidades de líquidos"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Viscosímetros capilares: tipos y funcionamiento"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Viscosímetros rotacionales y de caída de bola"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Preparación de muestras y ensayos de viscosidad"
+    },
+    {
+     "id": "3.4",
+     "titulo": "Registro de resultados y expresión de la viscosidad"
+    },
+    {
+     "id": "4",
+     "titulo": "Determinación de la tensión superficial"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Métodos de determinación: fundamentos"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Equipos de medida: tensiómetros"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Realización experimental de ensayos"
+    },
+    {
+     "id": "4.4",
+     "titulo": "Registro de resultados y aplicaciones"
+    },
+    {
+     "id": "5",
+     "titulo": "Equipos, técnicas de ensayo y seguridad con líquidos"
+    },
+    {
+     "id": "5.1",
+     "titulo": "Equipos de los ensayos de propiedades de líquidos"
+    },
+    {
+     "id": "5.2",
+     "titulo": "Mantenimiento de los equipos"
+    },
+    {
+     "id": "5.3",
+     "titulo": "Riesgos de los ensayos de propiedades de líquidos"
+    },
+    {
+     "id": "5.4",
+     "titulo": "EPI y medidas de seguridad"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "nombre": "Óptica",
+   "peso": 93,
+   "objetivo": 93,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Naturaleza y propagación de la luz: refracción y reflexión"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Naturaleza y propagación de la luz"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Reflexión: leyes y aplicaciones"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Refracción: ley de Snell y ángulo límite"
+    },
+    {
+     "id": "1.4",
+     "titulo": "Constantes ópticas: índice y refracción molar"
+    },
+    {
+     "id": "2",
+     "titulo": "Refractómetros: tipos, componentes y medida del índice"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Tipos de refractómetros y recorrido óptico"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Medida del índice en sustancias puras"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Variación con la concentración y la temperatura"
+    },
+    {
+     "id": "2.4",
+     "titulo": "Aplicaciones analíticas de la refractometría"
+    },
+    {
+     "id": "3",
+     "titulo": "Luz polarizada, sustancias ópticamente activas y polarímetros"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Luz polarizada y sustancias ópticamente activas"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Rotación específica"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Polarímetros y sacarímetros"
+    },
+    {
+     "id": "3.4",
+     "titulo": "Determinación experimental con el polarímetro"
+    },
+    {
+     "id": "4",
+     "titulo": "Opacidad, turbidimetría y nefelometría"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Opacidad y opacímetros"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Medida de la opacidad"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Turbidimetría y nefelometría"
+    },
+    {
+     "id": "4.4",
+     "titulo": "Turbidez del agua"
+    },
+    {
+     "id": "5",
+     "titulo": "Equipos, técnicas de ensayo y seguridad"
+    },
+    {
+     "id": "5.1",
+     "titulo": "Equipos de los ensayos ópticos"
+    },
+    {
+     "id": "5.2",
+     "titulo": "Mantenimiento de los equipos"
+    },
+    {
+     "id": "5.3",
+     "titulo": "Riesgos de los ensayos ópticos"
+    },
+    {
+     "id": "5.4",
+     "titulo": "EPI y medidas de seguridad"
+    }
+   ]
+  }
+ ]
+}

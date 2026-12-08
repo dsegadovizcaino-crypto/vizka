@@ -1,0 +1,380 @@
+{
+ "minijuegos": [
+  {
+   "quien": "victor",
+   "id": "b5-unid-mj",
+   "tipo": "memoria",
+   "titulo": "Magnitud y unidad",
+   "intro": "Empareja cada magnitud con su unidad.",
+   "fin": "¡Unidades claras!",
+   "parejas": [
+    {
+     "a": "µ dinámica",
+     "b": "Pa·s"
+    },
+    {
+     "a": "ν cinemática",
+     "b": "mm²/s"
+    },
+    {
+     "a": "γ tensión",
+     "b": "mN/m"
+    },
+    {
+     "a": "1 cP",
+     "b": "1 mPa·s"
+    },
+    {
+     "a": "1 cSt",
+     "b": "1 mm²/s"
+    }
+   ]
+  },
+  {
+   "quien": "victor",
+   "id": "b5-cmc-mj",
+   "tipo": "elegir",
+   "titulo": "Sube, baja o igual",
+   "intro": "¿Qué le pasa a la magnitud en cada caso?",
+   "fin": "¡Tendencias dominadas!",
+   "opciones": [
+    "Sube",
+    "Baja",
+    "No cambia"
+   ],
+   "casos": [
+    {
+     "texto": "µ de un líquido al calentar",
+     "icono": "llama",
+     "correcta": "Baja",
+     "porque": "Se debilita la cohesión: fluye mejor."
+    },
+    {
+     "texto": "µ de un gas al calentar",
+     "icono": "gas",
+     "correcta": "Sube",
+     "porque": "En los gases chocan más las moléculas."
+    },
+    {
+     "texto": "γ del agua al calentar",
+     "icono": "termometro",
+     "correcta": "Baja",
+     "porque": "Unos 0,15 mN/m menos por cada °C."
+    },
+    {
+     "texto": "γ con surfactante bajo CMC",
+     "icono": "bote",
+     "correcta": "Baja",
+     "porque": "El surfactante va a la superficie."
+    },
+    {
+     "texto": "γ con surfactante sobre CMC",
+     "icono": "bote",
+     "correcta": "No cambia",
+     "porque": "Superficie saturada: se forman micelas."
+    }
+   ]
+  },
+  {
+   "quien": "victor",
+   "id": "b5-fluidos-mj",
+   "tipo": "elegir",
+   "titulo": "Tipo de fluido",
+   "intro": "Elige el tipo de fluido de cada caso.",
+   "fin": "¡Fluidos clasificados!",
+   "opciones": [
+    "Newtoniano",
+    "Pseudoplástico",
+    "Dilatante",
+    "Bingham"
+   ],
+   "casos": [
+    {
+     "texto": "Agua",
+     "icono": "gota",
+     "correcta": "Newtoniano",
+     "porque": "µ constante con la cizalla."
+    },
+    {
+     "texto": "Kétchup",
+     "icono": "bote",
+     "correcta": "Pseudoplástico",
+     "porque": "Fluye mejor al agitarlo."
+    },
+    {
+     "texto": "Almidón con agua",
+     "icono": "frasco",
+     "correcta": "Dilatante",
+     "porque": "Se endurece al golpearlo."
+    },
+    {
+     "texto": "Pasta de dientes",
+     "icono": "bote",
+     "correcta": "Bingham",
+     "porque": "No sale hasta superar τ₀."
+    },
+    {
+     "texto": "Champú",
+     "icono": "bote",
+     "correcta": "Pseudoplástico",
+     "porque": "Reofluidificante: baja su µ."
+    },
+    {
+     "texto": "Aceite ligero",
+     "icono": "bidon",
+     "correcta": "Newtoniano",
+     "porque": "Recta por el origen."
+    }
+   ]
+  },
+  {
+   "quien": "victor",
+   "id": "b5-leyes-mj",
+   "tipo": "memoria",
+   "titulo": "Ley y fórmula",
+   "intro": "Empareja cada ley con su fórmula.",
+   "fin": "¡Leyes en la cabeza!",
+   "parejas": [
+    {
+     "a": "Newton",
+     "b": "τ = µ·dv/dy"
+    },
+    {
+     "a": "Bingham",
+     "b": "τ₀ + µp·dv/dy"
+    },
+    {
+     "a": "Reynolds",
+     "b": "ρ·v·D / µ"
+    },
+    {
+     "a": "Poiseuille",
+     "b": "Q va con r⁴"
+    },
+    {
+     "a": "Andrade",
+     "b": "A·e^(B/T)"
+    }
+   ]
+  },
+  {
+   "quien": "victor",
+   "id": "b5-visc-mj",
+   "tipo": "elegir",
+   "titulo": "Qué viscosímetro",
+   "intro": "Elige el viscosímetro de cada caso.",
+   "fin": "¡Viscosímetros dominados!",
+   "opciones": [
+    "Capilar",
+    "Rotacional",
+    "Höppler"
+   ],
+   "casos": [
+    {
+     "texto": "Pintura no newtoniana",
+     "icono": "bote",
+     "correcta": "Rotacional",
+     "porque": "Varias velocidades: curva de flujo."
+    },
+    {
+     "texto": "Aceite mineral, ν exacta",
+     "icono": "bidon",
+     "correcta": "Capilar",
+     "porque": "ν = C · t, con 4 cifras."
+    },
+    {
+     "texto": "Líquido claro, 12 mL",
+     "icono": "tubo",
+     "correcta": "Höppler",
+     "porque": "Caída de bola: 10–15 mL."
+    },
+    {
+     "texto": "Curva τ frente a dv/dy",
+     "icono": "barras",
+     "correcta": "Rotacional",
+     "porque": "Solo el rotacional da la curva."
+    },
+    {
+     "texto": "Aceite oscuro (ASTM D445)",
+     "icono": "bidon",
+     "correcta": "Capilar",
+     "porque": "Cannon-Fenske de flujo inverso."
+    }
+   ]
+  },
+  {
+   "quien": "victor",
+   "id": "b5-capilar-mj",
+   "tipo": "ordenar",
+   "titulo": "Ensayo con capilar",
+   "intro": "Ordena el ensayo de viscosidad cinemática.",
+   "fin": "¡ν medida!",
+   "pasos": [
+    {
+     "texto": "Limpiar y secar el capilar",
+     "porque": "Los restos cambian el tiempo de flujo."
+    },
+    {
+     "texto": "Cargar la muestra hasta la marca",
+     "porque": "Sin burbujas en el capilar."
+    },
+    {
+     "texto": "Termostatizar en el baño",
+     "porque": "A ±0,02 °C: µ depende mucho de T."
+    },
+    {
+     "texto": "Cronometrar entre las dos marcas",
+     "porque": "Del menisco en la marca 1 a la 2."
+    },
+    {
+     "texto": "Repetir y comparar los tiempos",
+     "porque": "No deben diferir más del 0,2–0,5 %."
+    },
+    {
+     "texto": "Calcular ν = C · t",
+     "porque": "C es la constante del capilar."
+    }
+   ]
+  },
+  {
+   "quien": "victor",
+   "id": "b5-anillo-mj",
+   "tipo": "ordenar",
+   "titulo": "Anillo de Du Noüy",
+   "intro": "Ordena el ensayo de tensión superficial.",
+   "fin": "¡γ medida!",
+   "pasos": [
+    {
+     "texto": "Flamear el anillo de platino",
+     "porque": "Quita la grasa y los restos."
+    },
+    {
+     "texto": "Verificar con agua ultrapura",
+     "porque": "72,75 mN/m a 20 °C; si no, revisar."
+    },
+    {
+     "texto": "Termostatizar la muestra",
+     "porque": "γ baja al subir la temperatura."
+    },
+    {
+     "texto": "Sumergir el anillo 3–5 mm",
+     "porque": "Luego se saca despacio."
+    },
+    {
+     "texto": "Leer la fuerza máxima",
+     "porque": "Justo antes de romperse la película."
+    },
+    {
+     "texto": "Corregir con f y calcular γ",
+     "porque": "γ = Fmax · f / (4πR)."
+    }
+   ]
+  },
+  {
+   "quien": "victor",
+   "id": "b5-metodo-mj",
+   "tipo": "memoria",
+   "titulo": "Método y rasgo",
+   "intro": "Empareja cada método con su rasgo.",
+   "fin": "¡Métodos dominados!",
+   "parejas": [
+    {
+     "a": "Anillo",
+     "b": "ISO 304"
+    },
+    {
+     "a": "Placa",
+     "b": "ISO 6295"
+    },
+    {
+     "a": "Capilar",
+     "b": "Jurin"
+    },
+    {
+     "a": "Gota pend.",
+     "b": "Sin contacto"
+    },
+    {
+     "a": "Patrón agua",
+     "b": "72,75"
+    }
+   ]
+  },
+  {
+   "quien": "victor",
+   "id": "b5-epi-mj",
+   "tipo": "elegir",
+   "titulo": "Protección y riesgo",
+   "intro": "Elige la protección de cada riesgo.",
+   "fin": "¡Banco seguro!",
+   "opciones": [
+    "Nitrilo",
+    "Térmicos",
+    "Gafas",
+    "Campana"
+   ],
+   "casos": [
+    {
+     "texto": "Limpiar con nafta",
+     "icono": "guante",
+     "correcta": "Nitrilo",
+     "porque": "Disolventes orgánicos: nitrilo."
+    },
+    {
+     "texto": "Capilar del baño a 100 °C",
+     "icono": "llama",
+     "correcta": "Térmicos",
+     "porque": "Riesgo de quemaduras."
+    },
+    {
+     "texto": "Salpicadura al cargar",
+     "icono": "gota",
+     "correcta": "Gafas",
+     "porque": "Protegen los ojos de salpicaduras."
+    },
+    {
+     "texto": "Vapores de disolvente",
+     "icono": "gas",
+     "correcta": "Campana",
+     "porque": "Protección colectiva antes que EPI."
+    },
+    {
+     "texto": "Sacar la sonda caliente",
+     "icono": "llama",
+     "correcta": "Térmicos",
+     "porque": "Tras flamear, la sonda quema."
+    }
+   ]
+  },
+  {
+   "quien": "victor",
+   "id": "b5-mant-mj",
+   "tipo": "memoria",
+   "titulo": "Equipo y cuidado",
+   "intro": "Empareja cada equipo con su cuidado.",
+   "fin": "¡Equipos a punto!",
+   "parejas": [
+    {
+     "a": "Capilar",
+     "b": "Limpieza"
+    },
+    {
+     "a": "Baño",
+     "b": "Agua nueva"
+    },
+    {
+     "a": "Sensor F",
+     "b": "Pesas patrón"
+    },
+    {
+     "a": "Bola Höppler",
+     "b": "Desgaste"
+    },
+    {
+     "a": "Cronómetro",
+     "b": "Décimas"
+    }
+   ]
+  }
+ ]
+}

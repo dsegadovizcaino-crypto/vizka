@@ -1,0 +1,145 @@
+{
+ "id": "torre_reactor",
+ "nombre": "Torre del Reactor R-101",
+ "musica": "misterio",
+ "leyenda": {
+  ".": "suelo_lab",
+  "M": "muro",
+  "R": "reactor",
+  "C": "chimenea",
+  "|": "tuberia_v_roja",
+  "D": "deposito_planta",
+  "B": "balanza",
+  "c": "consola",
+  "T": "cartel_lab",
+  "x": "extintor",
+  "l": "lavaojos",
+  "S": "salida"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMM",
+  "M......................M",
+  "M.......C.RRRR.C.......M",
+  "M.......C.RRRR.C.......M",
+  "M..........||..........M",
+  "M......................M",
+  "M..D...................M",
+  "M.......T......T.......M",
+  "M......................M",
+  "M..B................c..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "Mx....................lM",
+  "MMMMMMMMMMMSSMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 11,
+  "y": 14,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "montero",
+   "personaje": "montero",
+   "x": 11,
+   "y": 11,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "flag:jefe_vencido",
+     "id": "montero_torre_fin"
+    },
+    {
+     "si": "mision:R2",
+     "id": "montero_r3"
+    },
+    {
+     "si": "mision:R1",
+     "id": "montero_r2"
+    },
+    {
+     "si": "leidos:pista_:3",
+     "id": "montero_r1"
+    },
+    {
+     "id": "montero_torre_intro"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 3,
+   "y": 6,
+   "dialogo": "pista_bomba"
+  },
+  {
+   "x": 3,
+   "y": 9,
+   "dialogo": "pista_reactivo"
+  },
+  {
+   "x": 20,
+   "y": 9,
+   "dialogo": "pista_intercambiador"
+  },
+  {
+   "x": 8,
+   "y": 7,
+   "dialogo": "est_r1",
+   "marca": true,
+   "alternativa": {
+    "si": "!leidos:pista_:3",
+    "dialogo": "est_cerrado_r1"
+   }
+  },
+  {
+   "x": 15,
+   "y": 7,
+   "dialogo": "est_r2",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:R1",
+    "dialogo": "est_cerrado_r2"
+   }
+  },
+  {
+   "x": 22,
+   "y": 14,
+   "dialogo": "z1_lavaojos"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 14,
+    "y": 6,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 15,
+    "y": 6,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.3,
+  "misiones": [
+   "R1",
+   "R2",
+   "R3"
+  ]
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "id": "sala",
+ "nombre": "Sala de Clasificación",
+ "tiles": [
+  "########################",
+  "#rr.aa.PP.yy.ww.#uZZZZu#",
+  "#...............#uuuuuu#",
+  "#...............#uuuuuuQ",
+  "#v..............#uuuuuu#",
+  "#v..HHHH..HHHH..#uuuuuu#",
+  "#................uuuuuu#",
+  "#......................#",
+  "#...HHHH..HHHH.........#",
+  "#c...............CCCCC.#",
+  "#..........==..........#",
+  "#..........==..........#",
+  "#.mm.......==........c.#",
+  "#..........==.......cc.#",
+  "#......................#",
+  "########S##DD###########"
+ ],
+ "leyenda": {
+  "#": "muro",
+  ".": "suelo",
+  "=": "banda",
+  "u": "suelo_bio",
+  "D": "puerta_int",
+  "S": "senal",
+  "m": "mesa",
+  "c": "caja",
+  "H": "estanteria",
+  "r": "balda_roja",
+  "a": "balda_azul",
+  "y": "balda_amarilla",
+  "w": "balda_blanca",
+  "v": "balda_verde",
+  "P": "campana",
+  "Z": "congelador",
+  "Q": "camara",
+  "C": "cinta"
+ },
+ "inicio": {
+  "x": 11,
+  "y": 14,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "ruiz",
+   "personaje": "ruiz",
+   "x": 8,
+   "y": 11,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!mision:M2.1",
+     "id": "ruiz_z2_empieza"
+    },
+    {
+     "si": "!mision:M2.2",
+     "id": "ruiz_reto_m22"
+    },
+    {
+     "si": "!mision:M2.3&!leidos:mezcla_:6",
+     "id": "ruiz_ronda_z2"
+    },
+    {
+     "si": "!mision:M2.3",
+     "id": "ruiz_reto_m23"
+    },
+    {
+     "si": "!mision:M2.4",
+     "id": "ruiz_ve_hugo"
+    },
+    {
+     "si": "!mision:P2",
+     "id": "ruiz_ve_valdes_2"
+    },
+    {
+     "id": "ruiz_z2_fin"
+    }
+   ]
+  },
+  {
+   "id": "hugo",
+   "personaje": "hugo",
+   "x": 19,
+   "y": 4,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!mision:M2.3",
+     "id": "hugo_espera"
+    },
+    {
+     "si": "!mision:M2.4",
+     "id": "hugo_reto"
+    },
+    {
+     "id": "hugo_despues"
+    }
+   ]
+  },
+  {
+   "id": "valdes",
+   "personaje": "valdes",
+   "x": 14,
+   "y": 13,
+   "dir": "izquierda",
+   "si": "mision:M2.4",
+   "dialogos": [
+    {
+     "si": "!mision:P2",
+     "id": "valdes_reto_p2"
+    },
+    {
+     "id": "valdes_sello_2"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 4,
+   "y": 5,
+   "dialogo": "mezcla_acido_base",
+   "marca": true
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "dialogo": "mezcla_oxidante_papel",
+   "marca": true
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "dialogo": "mezcla_inflamable_oxidante",
+   "marca": true
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "dialogo": "mezcla_cianuro_acido",
+   "marca": true
+  },
+  {
+   "x": 5,
+   "y": 8,
+   "dialogo": "mezcla_cloroformo_plastico",
+   "marca": true
+  },
+  {
+   "x": 12,
+   "y": 8,
+   "dialogo": "mezcla_sulfuro_acido",
+   "marca": true
+  },
+  {
+   "x": 8,
+   "y": 15,
+   "dialogo": "cartel_colores_ud2"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "dialogo": "cartel_campana"
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "dialogo": "cartel_camara"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 15,
+   "destino": {
+    "mapa": "patio",
+    "x": 5,
+    "y": 9,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 15,
+   "destino": {
+    "mapa": "patio",
+    "x": 6,
+    "y": 9,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "musica": "fluido"
+}

@@ -1,0 +1,319 @@
+{
+ "minijuegos": [
+  {
+   "quien": "ramon",
+   "id": "b3-fases-mj",
+   "tipo": "elegir",
+   "titulo": "Qué equilibrio es",
+   "intro": "Elige el equilibrio de cada caso.",
+   "fin": "¡Equilibrios claros!",
+   "opciones": [
+    "Líquido-vapor",
+    "Sólido-líquido",
+    "Sólido-vapor"
+   ],
+   "casos": [
+    {
+     "texto": "Presión de vapor",
+     "icono": "gota",
+     "correcta": "Líquido-vapor",
+     "porque": "La Pvap es del equilibrio líquido-vapor."
+    },
+    {
+     "texto": "Punto de fusión",
+     "icono": "termometro",
+     "correcta": "Sólido-líquido",
+     "porque": "Fundir y cristalizar se igualan."
+    },
+    {
+     "texto": "Yodo violeta",
+     "icono": "frasco",
+     "correcta": "Sólido-vapor",
+     "porque": "El yodo sublima: de sólido a vapor."
+    },
+    {
+     "texto": "Ley de Raoult",
+     "icono": "ley",
+     "correcta": "Líquido-vapor",
+     "porque": "Un soluto baja la presión de vapor."
+    },
+    {
+     "texto": "Meseta al enfriar",
+     "icono": "barras",
+     "correcta": "Sólido-líquido",
+     "porque": "Cristaliza a temperatura constante."
+    },
+    {
+     "texto": "ΔHsub",
+     "icono": "llama",
+     "correcta": "Sólido-vapor",
+     "porque": "Es la entalpía de sublimación."
+    }
+   ]
+  },
+  {
+   "quien": "ramon",
+   "id": "b3-pt-mj",
+   "tipo": "ordenar",
+   "titulo": "Construir el diagrama P-T",
+   "intro": "Ordena los pasos del diagrama.",
+   "fin": "¡Diagrama construido!",
+   "pasos": [
+    {
+     "texto": "Reunir los puntos de equilibrio",
+     "porque": "Primero los datos: fusión, vapor y sublimación."
+    },
+    {
+     "texto": "Preparar ejes: T en x, P en y",
+     "porque": "Con escalas según el rango de datos."
+    },
+    {
+     "texto": "Colocar los puntos medidos",
+     "porque": "Cada punto es un equilibrio (T, P)."
+    },
+    {
+     "texto": "Unir con líneas suaves",
+     "porque": "Salen fusión, vaporización y sublimación."
+    },
+    {
+     "texto": "Rotular regiones y puntos",
+     "porque": "Sólido, líquido, vapor, triple y crítico."
+    },
+    {
+     "texto": "Comparar con valores de referencia",
+     "porque": "Se revisa la coherencia al final."
+    }
+   ]
+  },
+  {
+   "quien": "ramon",
+   "id": "b3-subl-mj",
+   "tipo": "memoria",
+   "titulo": "Tipo y ejemplo",
+   "intro": "Empareja cada sublimación con su ejemplo.",
+   "fin": "¡Sublimación dominada!",
+   "parejas": [
+    {
+     "a": "Simple",
+     "b": "Naftalina"
+    },
+    {
+     "a": "Al vacío",
+     "b": "Yodo"
+    },
+    {
+     "a": "Arrastre",
+     "b": "Antraceno"
+    },
+    {
+     "a": "Fraccionada",
+     "b": "Mezclas"
+    }
+   ]
+  },
+  {
+   "quien": "ramon",
+   "id": "b3-equipos-mj",
+   "tipo": "memoria",
+   "titulo": "Equipo y cifra",
+   "intro": "Empareja cada equipo con su cifra.",
+   "fin": "¡Equipos conocidos!",
+   "parejas": [
+    {
+     "a": "Membrana",
+     "b": "10 mbar"
+    },
+    {
+     "a": "Rotatoria",
+     "b": "0,1 mbar"
+    },
+    {
+     "a": "Turbomolec.",
+     "b": "10⁻⁸ mbar"
+    },
+    {
+     "a": "Autoclave",
+     "b": "1,3 × P"
+    }
+   ]
+  },
+  {
+   "quien": "ramon",
+   "id": "b3-clap-mj",
+   "tipo": "formula",
+   "titulo": "Fórmulas de equilibrio",
+   "intro": "Pon cada ficha en su hueco. Sobran fichas: ¡cuidado!",
+   "fin": "¡Equilibrio perfecto!",
+   "formulas": [
+    {
+     "nombre": "Entalpía desde la recta",
+     "plantilla": "ΔHvap = − pendiente · _",
+     "huecos": [
+      "R"
+     ],
+     "senuelos": [
+      "T",
+      "P"
+     ],
+     "porque": "Recta ln P frente a 1/T: ΔHvap = −pendiente · R."
+    },
+    {
+     "nombre": "Depresión del p. de fusión",
+     "plantilla": "ΔTf = _ · _ · _",
+     "huecos": [
+      "Kf",
+      "m",
+      "i"
+     ],
+     "senuelos": [
+      "M",
+      "R"
+     ],
+     "porque": "ΔTf = Kf · m · i, con i el factor de van't Hoff."
+    },
+    {
+     "nombre": "Clausius-Clapeyron",
+     "plantilla": "ln(P₂/P₁) = −_/_·(1/T₂ − 1/T₁)",
+     "huecos": [
+      "ΔH",
+      "R"
+     ],
+     "senuelos": [
+      "T",
+      "P"
+     ],
+     "porque": "Clausius-Clapeyron: −ΔH/R por (1/T₂ − 1/T₁)."
+    }
+   ]
+  },
+  {
+   "quien": "ramon",
+   "id": "b3-presion-mj",
+   "tipo": "clasificar",
+   "titulo": "¿Autoclave o vacío?",
+   "intro": "Lleva cada rasgo al equipo que le toca.",
+   "fin": "¡Presiones controladas!",
+   "grupos": [
+    "Autoclave",
+    "Vacío"
+   ],
+   "items": [
+    {
+     "texto": "150–300 kPa",
+     "grupo": 0,
+     "porque": "El autoclave trabaja a 150–300 kPa."
+    },
+    {
+     "texto": "Esteriliza con vapor",
+     "grupo": 0,
+     "porque": "El autoclave esteriliza con vapor a presión."
+    },
+    {
+     "texto": "Válvulas de alivio",
+     "grupo": 0,
+     "porque": "A presión, válvulas de alivio por seguridad."
+    },
+    {
+     "texto": "Agua a 50 kPa: 81 °C",
+     "grupo": 1,
+     "porque": "Con vacío el agua hierve antes: a 50 kPa, a 81 °C."
+    },
+    {
+     "texto": "Trampa de condensados",
+     "grupo": 1,
+     "porque": "La bomba de vacío lleva trampa de condensados."
+    },
+    {
+     "texto": "Manómetro negativo",
+     "grupo": 1,
+     "porque": "Una lectura manométrica negativa es vacío."
+    }
+   ]
+  },
+  {
+   "quien": "ramon",
+   "id": "b3-pureza-mj",
+   "tipo": "intruso",
+   "titulo": "El intruso de la sublimación",
+   "intro": "De cada cuatro, uno sobra. ¿Cuál? Elígelo con A.",
+   "fin": "¡Sublime!",
+   "rondas": [
+    {
+     "items": [
+      "Naftalina",
+      "Yodo",
+      "Hielo seco",
+      "Cloruro sódico"
+     ],
+     "intruso": "Cloruro sódico",
+     "porque": "Las sales no subliman: se quedan en el residuo."
+    },
+    {
+     "items": [
+      "Punto de fusión",
+      "GC con FID",
+      "FTIR",
+      "Cold finger"
+     ],
+     "intruso": "Cold finger",
+     "porque": "El cold finger es la zona fría del montaje, no una prueba."
+    },
+    {
+     "items": [
+      "Simple",
+      "Al vacío",
+      "Arrastre de gas",
+      "Destilación"
+     ],
+     "intruso": "Destilación",
+     "porque": "Sublimación: simple, al vacío, con arrastre o fraccionada."
+    }
+   ]
+  },
+  {
+   "quien": "ramon",
+   "id": "b3-bombas-mj",
+   "tipo": "clasificar",
+   "titulo": "¿Qué bomba de vacío?",
+   "intro": "Lleva cada rasgo a la bomba que le toca.",
+   "fin": "¡Vacío conseguido!",
+   "grupos": [
+    "Membrana",
+    "Rotatoria",
+    "Turbomolec."
+   ],
+   "items": [
+    {
+     "texto": "10 mbar, sin aceite",
+     "grupo": 0,
+     "porque": "La de membrana llega a 10 mbar y no usa aceite."
+    },
+    {
+     "texto": "Revisar membranas",
+     "grupo": 0,
+     "porque": "Su mantenimiento: revisar las membranas."
+    },
+    {
+     "texto": "0,1 mbar",
+     "grupo": 1,
+     "porque": "La rotatoria llega a 0,1 mbar."
+    },
+    {
+     "texto": "Cambiar el aceite",
+     "grupo": 1,
+     "porque": "La rotatoria lleva aceite: cambiarlo cada semana."
+    },
+    {
+     "texto": "10⁻⁸ mbar",
+     "grupo": 2,
+     "porque": "La turbomolecular llega a 10⁻⁸ mbar."
+    },
+    {
+     "texto": "Pide respaldo rotatorio",
+     "grupo": 2,
+     "porque": "La turbo necesita una rotatoria de respaldo."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "id": "explanada",
+ "nombre": "Explanada de la Planta Química Nexo",
+ "musica": "misterio",
+ "leyenda": {
+  ".": "hormigon",
+  ",": "hormigon2",
+  "-": "tuberia_h_roja",
+  "|": "tuberia_v_roja",
+  "=": "tuberia_h_amarilla",
+  "D": "deposito_planta",
+  "C": "chimenea",
+  "K": "columna_dest",
+  "R": "reactor",
+  "A": "luz_alarma",
+  "W": "muro_planta",
+  "v": "ventana_planta",
+  "P": "puerta_planta",
+  "X": "tejado_planta",
+  "c": "consola",
+  "G": "grua",
+  "B": "contenedor",
+  "w": "agua",
+  "S": "cartel_planta"
+ },
+ "tiles": [
+  "wwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+  "BBG,....BB..........BB.,..GBBB",
+  "D.XXXXXXX..C.RRRR.C..XXXXXXX.D",
+  "D.XXXXXXX..C.RRRR.C..XXXXXXX.D",
+  "D.WvWWWvW..K.RRRR.K..WvWWWvW.D",
+  "D.WWWPWWW....APPA....WWWPWWW.D",
+  "D......,.....|..|......,.....D",
+  "D------------|..|------------D",
+  "D............................D",
+  "D.....c...c...S....c...c.....D",
+  "D............................D",
+  "D............................D",
+  "D====.................=====..D",
+  "D.XXXXXXX...XXXXXX...XXXXXXX.D",
+  "D.WvWWWvW...WvWWvW...WvWWWvW.D",
+  "D.WWWPWWW...WWPWWW...WWWPWWW.D",
+  "D............................D",
+  "D.D.D..K....XXXXXX....K..D.D.D",
+  "D...........WvWWvW...........D",
+  "D...........WWPPWW...........D",
+  "D............................D",
+  "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+ ],
+ "inicio": {
+  "x": 14,
+  "y": 10,
+  "dir": "abajo"
+ },
+ "npcs": [
+  {
+   "id": "ferrer",
+   "personaje": "ferrer",
+   "x": 14,
+   "y": 11,
+   "dir": "arriba",
+   "dialogos": [
+    {
+     "si": "flag:jefe_vencido",
+     "id": "ferrer_jefe"
+    },
+    {
+     "si": "flag:sello_5",
+     "id": "ferrer_sello5"
+    },
+    {
+     "si": "flag:sello_4",
+     "id": "ferrer_sello4"
+    },
+    {
+     "si": "flag:sello_3",
+     "id": "ferrer_sello3"
+    },
+    {
+     "si": "flag:sello_2",
+     "id": "ferrer_sello2"
+    },
+    {
+     "si": "flag:sello_1",
+     "id": "ferrer_sello1"
+    },
+    {
+     "si": "flag:ferrer_presentado",
+     "id": "ferrer_espera"
+    },
+    {
+     "id": "ferrer_intro"
+    }
+   ]
+  },
+  {
+   "id": "tubi",
+   "personaje": "tubi",
+   "x": 17,
+   "y": 10,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "id": "tubi"
+    }
+   ]
+  },
+  {
+   "id": "bea",
+   "personaje": "bea",
+   "x": 6,
+   "y": 10,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!flag:ferrer_presentado",
+     "id": "primero_ferrer"
+    },
+    {
+     "id": "bea_menu"
+    }
+   ]
+  },
+  {
+   "id": "victor",
+   "personaje": "victor",
+   "x": 19,
+   "y": 10,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!flag:ferrer_presentado",
+     "id": "primero_ferrer"
+    },
+    {
+     "id": "victor_menu"
+    }
+   ]
+  },
+  {
+   "id": "ramon",
+   "personaje": "ramon",
+   "x": 23,
+   "y": 10,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!flag:ferrer_presentado",
+     "id": "primero_ferrer"
+    },
+    {
+     "id": "ramon_menu"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 14,
+   "y": 9,
+   "dialogo": "cartel_banco"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 5,
+   "y": 5,
+   "si": "flag:sello_1",
+   "dialogo": "primero_sello1",
+   "destino": {
+    "mapa": "lab_organica",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 24,
+   "y": 5,
+   "si": "flag:sello_2",
+   "dialogo": "primero_sello2",
+   "destino": {
+    "mapa": "lab_disoluciones",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 5,
+   "y": 15,
+   "si": "flag:ferrer_presentado",
+   "dialogo": "primero_ferrer",
+   "destino": {
+    "mapa": "lab_inorganica",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 24,
+   "y": 15,
+   "si": "flag:sello_3",
+   "dialogo": "primero_sello3",
+   "destino": {
+    "mapa": "lab_reacciones",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 14,
+   "y": 19,
+   "si": "flag:sello_4",
+   "dialogo": "primero_sello4",
+   "destino": {
+    "mapa": "lab_control",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 15,
+   "y": 19,
+   "si": "flag:sello_4",
+   "dialogo": "primero_sello4",
+   "destino": {
+    "mapa": "lab_control",
+    "x": 12,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "si": "flag:sello_5",
+   "dialogo": "primero_reactor",
+   "destino": {
+    "mapa": "torre_reactor",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "si": "flag:sello_5",
+   "dialogo": "primero_reactor",
+   "destino": {
+    "mapa": "torre_reactor",
+    "x": 12,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 14,
+   "y": 15,
+   "dialogo": "puerta_tienda"
+  }
+ ],
+ "etiquetas": [
+  {
+   "x": 5.5,
+   "y": 2,
+   "texto": "Z2 ORGÁNICA"
+  },
+  {
+   "x": 24.5,
+   "y": 2,
+   "texto": "Z3 DISOLUC."
+  },
+  {
+   "x": 15,
+   "y": 2,
+   "texto": "R-101"
+  },
+  {
+   "x": 5.5,
+   "y": 13,
+   "texto": "Z1 INORGÁN."
+  },
+  {
+   "x": 24.5,
+   "y": 13,
+   "texto": "Z4 REACCIÓN"
+  },
+  {
+   "x": 15,
+   "y": 13,
+   "texto": "ALMACÉN"
+  },
+  {
+   "x": 15,
+   "y": 17,
+   "texto": "Z5 CONTROL"
+  }
+ ],
+ "oscuridad": {
+  "maximo": 0.45,
+  "misiones": [
+   "E3",
+   "E4",
+   "E5",
+   "M1.1",
+   "M1.2",
+   "M1.3",
+   "M1.4",
+   "M1.5",
+   "M1.6",
+   "M1.7",
+   "P1",
+   "M2.1",
+   "M2.2",
+   "M2.3",
+   "M2.4",
+   "M2.5",
+   "P2",
+   "M3.1",
+   "M3.2",
+   "M3.3",
+   "M3.4",
+   "M3.5",
+   "M3.6",
+   "M3.7",
+   "M3.8",
+   "M3.9",
+   "P3",
+   "M4.1",
+   "M4.2",
+   "M4.3",
+   "M4.4",
+   "P4",
+   "M5.1",
+   "M5.2",
+   "M5.3",
+   "M5.4",
+   "P5",
+   "R1",
+   "R2",
+   "R3"
+  ]
+ }
+}

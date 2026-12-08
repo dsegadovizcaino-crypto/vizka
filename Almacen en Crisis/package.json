@@ -1,0 +1,25 @@
+{
+  "name": "almacen-en-crisis",
+  "private": true,
+  "version": "0.1.0",
+  "description": "VIZKA · Almacén en Crisis — RPG retro para estudiar Almacenamiento y Distribución en el Laboratorio",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview --open",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "validar": "node scripts/validar.ts",
+    "marca": "node scripts/generar-marca.ts"
+  },
+  "dependencies": {
+    "phaser": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "~5.9",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

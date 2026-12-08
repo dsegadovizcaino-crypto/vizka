@@ -1,0 +1,259 @@
+{
+ "id": "lab_disoluciones",
+ "nombre": "Laboratorio de Disoluciones",
+ "musica": "fluido",
+ "leyenda": {
+  ".": "suelo_lab",
+  "M": "muro",
+  "E": "estanteria",
+  "C": "campana",
+  "H": "panel_tendencias",
+  "V": "vitrina_atomo",
+  "G": "camara_gas",
+  "N": "mesa_nombres",
+  "F": "fragua",
+  "B": "balanza",
+  "b": "mesa",
+  "T": "cartel_lab",
+  "x": "extintor",
+  "l": "lavaojos",
+  "S": "salida"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMM",
+  "MEE...HH.....C..VV...EEM",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..G...............NN..M",
+  "M..........EE..........M",
+  "M......................M",
+  "M.......T..............M",
+  "M......................M",
+  "M.bBb..............F...M",
+  "M......................M",
+  "M......................M",
+  "M..bb..................M",
+  "Mx....................lM",
+  "MMMMMMMMMMMSSMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 11,
+  "y": 14,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "bea",
+   "personaje": "bea",
+   "x": 10,
+   "y": 12,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!flag:z3_intro",
+     "id": "bea_z3_intro"
+    },
+    {
+     "si": "flag:sello_3",
+     "id": "bea_z3_fin"
+    },
+    {
+     "si": "mision:M3.9",
+     "id": "bea_z3_montero"
+    },
+    {
+     "si": "mision:M3.8",
+     "id": "bea_z3_m39"
+    },
+    {
+     "si": "mision:M3.7",
+     "id": "bea_z3_m38"
+    },
+    {
+     "si": "mision:M3.6",
+     "id": "bea_z3_m37"
+    },
+    {
+     "si": "mision:M3.5",
+     "id": "bea_z3_m36"
+    },
+    {
+     "si": "mision:M3.4",
+     "id": "bea_z3_m35"
+    },
+    {
+     "si": "mision:M3.3",
+     "id": "bea_z3_m34"
+    },
+    {
+     "si": "mision:M3.2",
+     "id": "bea_z3_m33"
+    },
+    {
+     "si": "mision:M3.1",
+     "id": "bea_z3_m32"
+    },
+    {
+     "id": "bea_z3_m31"
+    }
+   ]
+  },
+  {
+   "id": "montero",
+   "personaje": "montero",
+   "x": 14,
+   "y": 13,
+   "dir": "izquierda",
+   "si": "mision:M3.9",
+   "dialogos": [
+    {
+     "si": "mision:P3",
+     "id": "montero_p3_ok"
+    },
+    {
+     "id": "montero_p3"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 3,
+   "y": 10,
+   "dialogo": "est_m31",
+   "marca": true,
+   "alternativa": {
+    "si": "!flag:z3_intro",
+    "dialogo": "est_cerrado_m31"
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "dialogo": "est_m32",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.1",
+    "dialogo": "est_cerrado_m32"
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "dialogo": "est_m33",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.2",
+    "dialogo": "est_cerrado_m33"
+   }
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "dialogo": "est_m34",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.3",
+    "dialogo": "est_cerrado_m34"
+   }
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "dialogo": "est_m35",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.4",
+    "dialogo": "est_cerrado_m35"
+   }
+  },
+  {
+   "x": 19,
+   "y": 10,
+   "dialogo": "est_m36",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.5",
+    "dialogo": "est_cerrado_m36"
+   }
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "dialogo": "est_m37",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.6",
+    "dialogo": "est_cerrado_m37"
+   }
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "dialogo": "est_m38",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.7",
+    "dialogo": "est_cerrado_m38"
+   }
+  },
+  {
+   "x": 3,
+   "y": 13,
+   "dialogo": "est_m39",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.8",
+    "dialogo": "est_cerrado_m39"
+   }
+  },
+  {
+   "x": 8,
+   "y": 8,
+   "dialogo": "z3_cartel"
+  },
+  {
+   "x": 22,
+   "y": 14,
+   "dialogo": "z1_lavaojos"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 24,
+    "y": 6,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 24,
+    "y": 6,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.3,
+  "misiones": [
+   "M3.1",
+   "M3.2",
+   "M3.3",
+   "M3.4",
+   "M3.5",
+   "M3.6",
+   "M3.7",
+   "M3.8",
+   "M3.9"
+  ]
+ }
+}

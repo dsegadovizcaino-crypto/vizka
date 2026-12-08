@@ -1,0 +1,233 @@
+{
+ "id": "lab_inorganica",
+ "nombre": "Laboratorio de Inorgánica",
+ "musica": "misterio",
+ "leyenda": {
+  ".": "suelo_lab",
+  "M": "muro",
+  "E": "estanteria",
+  "C": "campana",
+  "V": "vitrina_atomo",
+  "H": "panel_tendencias",
+  "a": "tp_alcalino",
+  "t": "tp_transicion",
+  "p": "tp_nometal",
+  "n": "tp_noble",
+  "T": "cartel_lab",
+  "G": "camara_gas",
+  "N": "mesa_nombres",
+  "B": "balanza",
+  "b": "mesa",
+  "F": "fragua",
+  "x": "extintor",
+  "l": "lavaojos",
+  "S": "salida"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMM",
+  "MEE..VVV....C.C..HH..EEM",
+  "M......................M",
+  "M......................M",
+  "M.......a......n.......M",
+  "M.......aa..pppn.......M",
+  "M..G....aatttppn....NN.M",
+  "M.......aatttppn.......M",
+  "M.......T..............M",
+  "M......................M",
+  "M.bBb...............F..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "Mx....................lM",
+  "MMMMMMMMMMMSSMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 11,
+  "y": 14,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "nuria",
+   "personaje": "nuria",
+   "x": 10,
+   "y": 12,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!flag:z1_intro",
+     "id": "nuria_z1_intro"
+    },
+    {
+     "si": "flag:sello_1",
+     "id": "nuria_z1_fin"
+    },
+    {
+     "si": "mision:M1.7",
+     "id": "nuria_z1_montero"
+    },
+    {
+     "si": "mision:M1.6",
+     "id": "nuria_z1_m17"
+    },
+    {
+     "si": "mision:M1.5",
+     "id": "nuria_z1_m16"
+    },
+    {
+     "si": "mision:M1.4",
+     "id": "nuria_z1_m15"
+    },
+    {
+     "si": "mision:M1.3",
+     "id": "nuria_z1_m14"
+    },
+    {
+     "si": "mision:M1.2",
+     "id": "nuria_z1_m13"
+    },
+    {
+     "si": "mision:M1.1",
+     "id": "nuria_z1_m12"
+    },
+    {
+     "id": "nuria_z1_m11"
+    }
+   ]
+  },
+  {
+   "id": "montero",
+   "personaje": "montero",
+   "x": 14,
+   "y": 13,
+   "dir": "izquierda",
+   "si": "mision:M1.7",
+   "dialogos": [
+    {
+     "si": "mision:P1",
+     "id": "montero_ok"
+    },
+    {
+     "id": "montero_p1"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 3,
+   "y": 10,
+   "dialogo": "est_m11",
+   "marca": true,
+   "alternativa": {
+    "si": "!flag:z1_intro",
+    "dialogo": "est_cerrado_m11"
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "dialogo": "est_m12",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M1.1",
+    "dialogo": "est_cerrado_m12"
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "dialogo": "est_m13",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M1.2",
+    "dialogo": "est_cerrado_m13"
+   }
+  },
+  {
+   "x": 8,
+   "y": 8,
+   "dialogo": "est_m14",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M1.3",
+    "dialogo": "est_cerrado_m14"
+   }
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "dialogo": "est_m15",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M1.4",
+    "dialogo": "est_cerrado_m15"
+   }
+  },
+  {
+   "x": 20,
+   "y": 6,
+   "dialogo": "est_m16",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M1.5",
+    "dialogo": "est_cerrado_m16"
+   }
+  },
+  {
+   "x": 20,
+   "y": 10,
+   "dialogo": "est_m17",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M1.6",
+    "dialogo": "est_cerrado_m17"
+   }
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "dialogo": "z1_campana"
+  },
+  {
+   "x": 22,
+   "y": 14,
+   "dialogo": "z1_lavaojos"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 5,
+    "y": 16,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 5,
+    "y": 16,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.3,
+  "misiones": [
+   "M1.1",
+   "M1.2",
+   "M1.3",
+   "M1.4",
+   "M1.5",
+   "M1.6",
+   "M1.7"
+  ]
+ }
+}

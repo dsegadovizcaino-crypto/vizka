@@ -1,0 +1,193 @@
+{
+ "id": "sala_enac",
+ "nombre": "Sala de auditoría ENAC",
+ "musica": "auditoria",
+ "leyenda": {
+  ".": "suelo_rec",
+  "M": "muro",
+  "W": "muro_rec",
+  "E": "puerta_enac",
+  "A": "alfombra_enac",
+  "b": "banco",
+  "t": "atril_auditoria",
+  "a": "mesa_auditora",
+  "p": "planta",
+  "i": "cuadro_iso",
+  "v": "vitrina_sellos",
+  "L": "cuadro_enac"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMM",
+  "MMMMMMMMMMMMMMMMMMMMMM",
+  "WWWWiWWWLWWWWWLWWvWWWW",
+  "Mp........aaa.......pM",
+  "M....................M",
+  "M...AAAAAAAAAAAAAAA..M",
+  "M...btb.A.btb.A.btb..M",
+  "M.......A.....A......M",
+  "EAAAAAAAAAAAAAAAAAAAAM",
+  "M....................M",
+  "M...btb...btb...btb..M",
+  "Mp..................pM",
+  "WWWWWWWWWWWWWWWWWWWWWW",
+  "MMMMMMMMMMMMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 1,
+  "y": 8,
+  "dir": "derecha"
+ },
+ "npcs": [
+  {
+   "id": "montero",
+   "personaje": "montero",
+   "x": 11,
+   "y": 4,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "flag:jefe_vencido",
+     "id": "montero_fin"
+    },
+    {
+     "si": "mision:J6",
+     "id": "montero_j7"
+    },
+    {
+     "si": "!flag:enac_intro",
+     "id": "montero_enac_intro"
+    },
+    {
+     "si": "mision:J5",
+     "id": "montero_j6"
+    },
+    {
+     "si": "mision:J4",
+     "id": "montero_j5"
+    },
+    {
+     "si": "mision:J3",
+     "id": "montero_j4"
+    },
+    {
+     "si": "mision:J2",
+     "id": "montero_j3"
+    },
+    {
+     "si": "mision:J1",
+     "id": "montero_j2"
+    },
+    {
+     "id": "montero_j1"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 5,
+   "y": 6,
+   "dialogo": "est_j1",
+   "marca": true,
+   "alternativa": {
+    "si": "!flag:enac_intro",
+    "dialogo": "est_j_intro"
+   }
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "dialogo": "est_j2",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:J1",
+    "dialogo": "est_j2_cerrado"
+   }
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "dialogo": "est_j3",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:J2",
+    "dialogo": "est_j3_cerrado"
+   }
+  },
+  {
+   "x": 5,
+   "y": 10,
+   "dialogo": "est_j4",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:J3",
+    "dialogo": "est_j4_cerrado"
+   }
+  },
+  {
+   "x": 11,
+   "y": 10,
+   "dialogo": "est_j5",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:J4",
+    "dialogo": "est_j5_cerrado"
+   }
+  },
+  {
+   "x": 17,
+   "y": 10,
+   "dialogo": "est_j6",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:J5",
+    "dialogo": "est_j6_cerrado"
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "dialogo": "enac_iso"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "dialogo": "enac_cuadro",
+   "alternativa": {
+    "si": "flag:jefe_vencido",
+    "dialogo": "enac_cuadro_fin"
+   }
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "dialogo": "enac_cuadro",
+   "alternativa": {
+    "si": "flag:jefe_vencido",
+    "dialogo": "enac_cuadro_fin"
+   }
+  },
+  {
+   "x": 17,
+   "y": 2,
+   "dialogo": "qc_vitrina",
+   "alternativa": {
+    "si": "flag:jefe_vencido",
+    "dialogo": "qc_vitrina_fin"
+   }
+  }
+ ],
+ "puertas": [
+  {
+   "x": 0,
+   "y": 8,
+   "destino": {
+    "mapa": "lab_qc",
+    "x": 25,
+    "y": 10,
+    "dir": "izquierda"
+   }
+  }
+ ],
+ "etiquetas": []
+}

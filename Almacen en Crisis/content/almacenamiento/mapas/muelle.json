@@ -1,0 +1,204 @@
+{
+ "id": "muelle",
+ "nombre": "Muelle de Carga",
+ "tiles": [
+  "###PP#############PP####",
+  "#..KK.............KK...#",
+  "#.ffff...........ffff..#",
+  "#......................#",
+  "#.pp.p..............cc.#",
+  "#........mmmm..........#",
+  "#.p.p................c.#",
+  "#......................#",
+  "#......................#",
+  "#VVVVVV..........AAAAAA#",
+  "#..........==..........#",
+  "#.p...V....==..........#",
+  "#...p.V....==......mm..#",
+  "#.....V....==..........#",
+  "#......................#",
+  "########S##DD##S########"
+ ],
+ "leyenda": {
+  "#": "muro",
+  ".": "suelo_muelle",
+  "=": "banda",
+  "f": "franja",
+  "D": "puerta_int",
+  "S": "senal",
+  "m": "mesa",
+  "c": "caja",
+  "P": "persiana",
+  "K": "camion",
+  "V": "valla",
+  "p": "palet",
+  "A": "archivo"
+ },
+ "inicio": {
+  "x": 11,
+  "y": 14,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "ruiz",
+   "personaje": "ruiz",
+   "x": 9,
+   "y": 12,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!mision:M3.1",
+     "id": "ruiz_z3_empieza"
+    },
+    {
+     "si": "!mision:P3",
+     "id": "ruiz_z3_sigue"
+    },
+    {
+     "id": "ruiz_z3_fin"
+    }
+   ]
+  },
+  {
+   "id": "lucia",
+   "personaje": "lucia",
+   "x": 13,
+   "y": 5,
+   "dir": "izquierda",
+   "dialogos": [
+    {
+     "si": "!leidos:bulto_:5",
+     "id": "lucia_ronda"
+    },
+    {
+     "si": "!mision:M3.1",
+     "id": "lucia_reto_m31"
+    },
+    {
+     "si": "!mision:M3.2",
+     "id": "lucia_reto_m32"
+    },
+    {
+     "si": "!mision:M3.3",
+     "id": "lucia_ve_rafa"
+    },
+    {
+     "si": "!mision:M3.4",
+     "id": "lucia_reto_m34"
+    },
+    {
+     "id": "lucia_despues"
+    }
+   ]
+  },
+  {
+   "id": "rafa",
+   "personaje": "rafa",
+   "x": 18,
+   "y": 3,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!mision:M3.2",
+     "id": "rafa_espera"
+    },
+    {
+     "si": "!mision:M3.3",
+     "id": "rafa_reto_m33"
+    },
+    {
+     "id": "rafa_despues"
+    }
+   ]
+  },
+  {
+   "id": "valdes",
+   "personaje": "valdes",
+   "x": 14,
+   "y": 13,
+   "dir": "izquierda",
+   "si": "mision:M3.4",
+   "dialogos": [
+    {
+     "si": "!mision:P3",
+     "id": "valdes_reto_p3"
+    },
+    {
+     "id": "valdes_sello_3"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 2,
+   "y": 4,
+   "dialogo": "bulto_humedad",
+   "marca": true
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "dialogo": "bulto_conteo",
+   "marca": true
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "dialogo": "bulto_etiqueta",
+   "marca": true
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "dialogo": "bulto_fuga",
+   "marca": true
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "dialogo": "bulto_golpe",
+   "marca": true
+  },
+  {
+   "x": 8,
+   "y": 15,
+   "dialogo": "cartel_recepcion"
+  },
+  {
+   "x": 15,
+   "y": 15,
+   "dialogo": "cartel_codigos"
+  },
+  {
+   "x": 2,
+   "y": 11,
+   "dialogo": "cartel_cuarentena"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 15,
+   "destino": {
+    "mapa": "patio",
+    "x": 29,
+    "y": 9,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 15,
+   "destino": {
+    "mapa": "patio",
+    "x": 30,
+    "y": 9,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "musica": "ritmo"
+}

@@ -1,0 +1,417 @@
+{
+ "minijuegos": [
+  {
+   "quien": "bea",
+   "id": "b4-coli-mj",
+   "tipo": "memoria",
+   "titulo": "Propiedad y fórmula",
+   "intro": "Empareja cada coligativa con su fórmula.",
+   "fin": "¡Coligativas claras!",
+   "parejas": [
+    {
+     "a": "Pvap",
+     "b": "Raoult"
+    },
+    {
+     "a": "Ebullición",
+     "b": "Ke · m"
+    },
+    {
+     "a": "Congelación",
+     "b": "Kc · m"
+    },
+    {
+     "a": "Osmótica",
+     "b": "C · R · T"
+    },
+    {
+     "a": "Ke agua",
+     "b": "0,512"
+    }
+   ]
+  },
+  {
+   "quien": "bea",
+   "id": "b4-rangos-mj",
+   "tipo": "elegir",
+   "titulo": "Rango de cada técnica",
+   "intro": "Elige la técnica de cada rango o tiempo.",
+   "fin": "¡Tabla dominada!",
+   "opciones": [
+    "Ebullición",
+    "Congelación",
+    "Osmótica",
+    "Pvap"
+   ],
+   "casos": [
+    {
+     "texto": "De 0,01 a 1,0 m",
+     "icono": "barras",
+     "correcta": "Ebullición",
+     "porque": "Ebulloscopia: hasta 1 molal."
+    },
+    {
+     "texto": "De 2 a 24 horas",
+     "icono": "calendario",
+     "correcta": "Osmótica",
+     "porque": "La más lenta: equilibrio de membrana."
+    },
+    {
+     "texto": "De 0,01 a 0,5 m",
+     "icono": "barras",
+     "correcta": "Congelación",
+     "porque": "Crioscopia: hasta 0,5 molal."
+    },
+    {
+     "texto": "Fracción molar 0,001–0,1",
+     "icono": "barras",
+     "correcta": "Pvap",
+     "porque": "La presión de vapor usa fracción molar."
+    },
+    {
+     "texto": "De 15 a 30 minutos",
+     "icono": "calendario",
+     "correcta": "Ebullición",
+     "porque": "La más rápida de las de ΔT."
+    },
+    {
+     "texto": "De 0,001 a 0,1 M",
+     "icono": "gota",
+     "correcta": "Osmótica",
+     "porque": "Molaridad y muy diluida."
+    }
+   ]
+  },
+  {
+   "quien": "bea",
+   "id": "b4-tecnica-mj",
+   "tipo": "ordenar",
+   "titulo": "PM por crioscopia",
+   "intro": "Ordena el ensayo, del principio al final.",
+   "fin": "¡PM calculado!",
+   "pasos": [
+    {
+     "texto": "Pesar el disolvente puro",
+     "porque": "Con balanza de 0,1 mg: gd en gramos."
+    },
+    {
+     "texto": "Medir la Tc del disolvente puro",
+     "porque": "Es la referencia para el ΔT."
+    },
+    {
+     "texto": "Disolver el soluto pesado",
+     "porque": "gs, también con balanza analítica."
+    },
+    {
+     "texto": "Medir la Tc de la disolución",
+     "porque": "Agitando, y leyendo la meseta."
+    },
+    {
+     "texto": "Calcular M con K, masas y ΔT",
+     "porque": "M = K·gs·1000 / (ΔT·gd)."
+    }
+   ]
+  },
+  {
+   "quien": "bea",
+   "id": "b4-crio-mj",
+   "tipo": "memoria",
+   "titulo": "Constantes K",
+   "intro": "Empareja cada disolvente con su K.",
+   "fin": "¡Constantes en la cabeza!",
+   "parejas": [
+    {
+     "a": "Agua Ke",
+     "b": "0,512"
+    },
+    {
+     "a": "Agua Kc",
+     "b": "1,86"
+    },
+    {
+     "a": "Benceno Ke",
+     "b": "2,53"
+    },
+    {
+     "a": "Benceno Kc",
+     "b": "5,1"
+    },
+    {
+     "a": "Acético Kc",
+     "b": "3,9"
+    }
+   ]
+  },
+  {
+   "quien": "bea",
+   "id": "b4-modelos-mj",
+   "tipo": "elegir",
+   "titulo": "Qué modelo de actividad",
+   "intro": "Elige el modelo para cada caso.",
+   "fin": "¡Modelos dominados!",
+   "opciones": [
+    "D-H limitante",
+    "D-H extendida",
+    "Davies",
+    "Pitzer"
+   ],
+   "casos": [
+    {
+     "texto": "Disolución 0,005 M",
+     "icono": "gota",
+     "correcta": "D-H limitante",
+     "porque": "Menos de 0,01 M: limitante."
+    },
+    {
+     "texto": "Disolución 0,05 M",
+     "icono": "gota",
+     "correcta": "D-H extendida",
+     "porque": "De 0,01 a 0,1 M: extendida."
+    },
+    {
+     "texto": "Disolución 0,3 M",
+     "icono": "frasco",
+     "correcta": "Davies",
+     "porque": "De 0,1 a 0,5 M: Davies."
+    },
+    {
+     "texto": "Salmuera saturada",
+     "icono": "deposito",
+     "correcta": "Pitzer",
+     "porque": "Pitzer llega hasta la saturación."
+    },
+    {
+     "texto": "Exactitud de ±1 %",
+     "icono": "lupa",
+     "correcta": "Pitzer",
+     "porque": "El más exacto de la tabla."
+    },
+    {
+     "texto": "Exactitud de ±10 %",
+     "icono": "lupa",
+     "correcta": "Davies",
+     "porque": "Davies simplifica y pierde exactitud."
+    }
+   ]
+  },
+  {
+   "quien": "bea",
+   "id": "b4-osmo-mj",
+   "tipo": "ordenar",
+   "titulo": "Medir con el osmómetro",
+   "intro": "Ordena la medida de presión osmótica.",
+   "fin": "¡π medida!",
+   "pasos": [
+    {
+     "texto": "Hidratar la membrana 24 h",
+     "porque": "Una membrana seca no sirve."
+    },
+    {
+     "texto": "Montar la celda y termostatizar",
+     "porque": "T a ±0,1 °C: π depende de T."
+    },
+    {
+     "texto": "Llenar disolvente y disolución",
+     "porque": "Uno a cada lado de la membrana."
+    },
+    {
+     "texto": "Esperar el equilibrio",
+     "porque": "De horas a días."
+    },
+    {
+     "texto": "Leer la altura h del capilar",
+     "porque": "Cuando ya no cambia."
+    },
+    {
+     "texto": "Calcular π = ρ·g·h",
+     "porque": "Y con varias C, el gráfico π/C."
+    }
+   ]
+  },
+  {
+   "quien": "bea",
+   "id": "b4-equipos-mj",
+   "tipo": "memoria",
+   "titulo": "Pieza y equipo",
+   "intro": "Empareja cada pieza con su equipo.",
+   "fin": "¡Equipos conocidos!",
+   "parejas": [
+    {
+     "a": "Cottrell",
+     "b": "Ebullímetro"
+    },
+    {
+     "a": "Agitador",
+     "b": "Crioscopio"
+    },
+    {
+     "a": "Membrana",
+     "b": "Osmómetro"
+    },
+    {
+     "a": "Termopilas",
+     "b": "P. de vapor"
+    },
+    {
+     "a": "Beckmann",
+     "b": "0,01 °C"
+    }
+   ]
+  },
+  {
+   "quien": "bea",
+   "id": "b4-seg-mj",
+   "tipo": "elegir",
+   "titulo": "Riesgo y medida",
+   "intro": "Elige la medida para cada riesgo.",
+   "fin": "¡Banco seguro!",
+   "opciones": [
+    "Campana",
+    "Guantes",
+    "Barrera",
+    "Ventilar"
+   ],
+   "casos": [
+    {
+     "texto": "Vapores de benceno",
+     "icono": "gas",
+     "correcta": "Campana",
+     "porque": "Cancerígeno: siempre en campana."
+    },
+    {
+     "texto": "Disolvente en las manos",
+     "icono": "guante",
+     "correcta": "Guantes",
+     "porque": "De nitrilo o neopreno."
+    },
+    {
+     "texto": "Resistencia a 250 °C",
+     "icono": "llama",
+     "correcta": "Barrera",
+     "porque": "Señalizar y poner barreras."
+    },
+    {
+     "texto": "Refrigerante en sala cerrada",
+     "icono": "frio",
+     "correcta": "Ventilar",
+     "porque": "Sus vapores pueden asfixiar."
+    },
+    {
+     "texto": "Benceno en el aire al 10 %",
+     "icono": "senal",
+     "correcta": "Campana",
+     "porque": "Salta la alarma: a la campana."
+    }
+   ]
+  },
+  {
+   "quien": "bea",
+   "id": "b4-gamma-mj",
+   "tipo": "clasificar",
+   "titulo": "¿γ mayor o menor que 1?",
+   "intro": "Lleva cada rasgo a su coeficiente de actividad.",
+   "fin": "¡Actividad al día!",
+   "grupos": [
+    "γ > 1",
+    "γ < 1"
+   ],
+   "items": [
+    {
+     "texto": "Repulsiones",
+     "grupo": 0,
+     "porque": "Con repulsiones, γ > 1: desviación positiva."
+    },
+    {
+     "texto": "Desviación positiva",
+     "grupo": 0,
+     "porque": "Desviación positiva de Raoult: γ > 1."
+    },
+    {
+     "texto": "Actividad mayor que x",
+     "grupo": 0,
+     "porque": "a = γ · x: si γ > 1, la actividad supera a x."
+    },
+    {
+     "texto": "Asociaciones favorables",
+     "grupo": 1,
+     "porque": "Si las moléculas se atraen, γ < 1."
+    },
+    {
+     "texto": "Desviación negativa",
+     "grupo": 1,
+     "porque": "Desviación negativa de Raoult: γ < 1."
+    },
+    {
+     "texto": "Actividad menor que x",
+     "grupo": 1,
+     "porque": "a = γ · x: si γ < 1, la actividad es menor que x."
+    }
+   ]
+  },
+  {
+   "quien": "bea",
+   "id": "b4-vanthoff-mj",
+   "tipo": "formula",
+   "titulo": "Fórmulas de osmometría",
+   "intro": "Pon cada ficha en su hueco. Sobran fichas: ¡cuidado!",
+   "fin": "¡Ósmosis resuelta!",
+   "formulas": [
+    {
+     "nombre": "Van't Hoff",
+     "plantilla": "π = _ · _ · _",
+     "huecos": [
+      "C",
+      "R",
+      "T"
+     ],
+     "senuelos": [
+      "M",
+      "h"
+     ],
+     "porque": "Van't Hoff: π = C · R · T, con la T en kelvin."
+    },
+    {
+     "nombre": "Presión de la columna",
+     "plantilla": "π = _ · _ · _",
+     "huecos": [
+      "ρ",
+      "g",
+      "h"
+     ],
+     "senuelos": [
+      "R",
+      "T"
+     ],
+     "porque": "El capilar sube: π = ρ · g · h, en pascales."
+    },
+    {
+     "nombre": "Peso molecular",
+     "plantilla": "M = _ · R · T / (_ · _)",
+     "huecos": [
+      "g",
+      "π",
+      "V"
+     ],
+     "senuelos": [
+      "C",
+      "h"
+     ],
+     "porque": "M = g · R · T / (π · V), con g los gramos de soluto."
+    },
+    {
+     "nombre": "Corte de la membrana",
+     "plantilla": "corte ≤ _ / _",
+     "huecos": [
+      "PM",
+      "10"
+     ],
+     "senuelos": [
+      "2",
+      "100"
+     ],
+     "porque": "La membrana corta 10 veces por debajo del PM."
+    }
+   ]
+  }
+ ]
+}

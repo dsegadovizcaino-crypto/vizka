@@ -1,0 +1,211 @@
+{
+ "id": "oficina",
+ "nombre": "Oficina de Stock",
+ "tiles": [
+  "#####H###BB#####H#######",
+  "#......................#",
+  "#.....=......=.........#",
+  "#.rrrr=.aaaa.=........X#",
+  "#.....=......=.cc......#",
+  "#.....=......=.........#",
+  "#.yyyy=.vvvv.=.c.......#",
+  "#.....=......=.........#",
+  "#.....=......=.........#",
+  "#==============..AAAAAA#",
+  "#..........==..........#",
+  "#..........==..........#",
+  "#..........==......Omm.#",
+  "#..........==..........#",
+  "#......................#",
+  "########S##DD##S########"
+ ],
+ "leyenda": {
+  "#": "muro",
+  ".": "suelo",
+  "=": "banda",
+  "D": "puerta_int",
+  "S": "senal",
+  "m": "mesa",
+  "c": "caja",
+  "H": "termohigro",
+  "B": "tablon",
+  "r": "balda_roja",
+  "y": "balda_amarilla",
+  "a": "balda_azul",
+  "v": "balda_verde",
+  "A": "archivo",
+  "O": "ordenador",
+  "X": "extintor"
+ },
+ "inicio": {
+  "x": 11,
+  "y": 14,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "ruiz",
+   "personaje": "ruiz",
+   "x": 9,
+   "y": 12,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!mision:M4.1",
+     "id": "ruiz_z4_empieza"
+    },
+    {
+     "si": "!mision:P4",
+     "id": "ruiz_z4_sigue"
+    },
+    {
+     "id": "ruiz_z4_fin"
+    }
+   ]
+  },
+  {
+   "id": "lucia",
+   "personaje": "lucia",
+   "x": 14,
+   "y": 7,
+   "dir": "izquierda",
+   "dialogos": [
+    {
+     "si": "!leidos:z4_:5",
+     "id": "lucia_z4_ronda"
+    },
+    {
+     "si": "!mision:M4.1",
+     "id": "lucia_reto_m41"
+    },
+    {
+     "si": "!mision:M4.2",
+     "id": "lucia_reto_m42"
+    },
+    {
+     "si": "!mision:M4.3",
+     "id": "lucia_reto_m43"
+    },
+    {
+     "si": "!mision:M4.4",
+     "id": "lucia_ve_sergio"
+    },
+    {
+     "id": "lucia_z4_despues"
+    }
+   ]
+  },
+  {
+   "id": "sergio",
+   "personaje": "sergio",
+   "x": 20,
+   "y": 13,
+   "dir": "arriba",
+   "dialogos": [
+    {
+     "si": "!mision:M4.3",
+     "id": "sergio_espera"
+    },
+    {
+     "si": "!mision:M4.4",
+     "id": "sergio_reto_m44"
+    },
+    {
+     "si": "!mision:M4.5",
+     "id": "sergio_reto_m45"
+    },
+    {
+     "id": "sergio_despues"
+    }
+   ]
+  },
+  {
+   "id": "valdes",
+   "personaje": "valdes",
+   "x": 14,
+   "y": 13,
+   "dir": "izquierda",
+   "si": "mision:M4.5",
+   "dialogos": [
+    {
+     "si": "!mision:P4",
+     "id": "valdes_reto_p4"
+    },
+    {
+     "id": "valdes_sello_4"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 3,
+   "y": 6,
+   "dialogo": "z4_incompat",
+   "marca": true
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "dialogo": "z4_clima",
+   "marca": true
+  },
+  {
+   "x": 16,
+   "y": 4,
+   "dialogo": "z4_sinsenal",
+   "marca": true
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "dialogo": "z4_caducado",
+   "marca": true
+  },
+  {
+   "x": 19,
+   "y": 9,
+   "dialogo": "z4_inventario",
+   "marca": true
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "dialogo": "cartel_tablon"
+  },
+  {
+   "x": 18,
+   "y": 9,
+   "dialogo": "expedientes"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "dialogo": "cartel_clima"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 15,
+   "destino": {
+    "mapa": "patio",
+    "x": 29,
+    "y": 20,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 15,
+   "destino": {
+    "mapa": "patio",
+    "x": 30,
+    "y": 20,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "musica": "calma"
+}

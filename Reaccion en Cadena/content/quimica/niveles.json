@@ -1,0 +1,1304 @@
+{
+ "zonas": [
+  {
+   "id": "Z1",
+   "nombre": "El Cristal Misterioso",
+   "unidad": 1,
+   "misiones": [
+    "M1.1",
+    "M1.2",
+    "M1.3",
+    "M1.4",
+    "M1.5",
+    "M1.6",
+    "M1.7",
+    "P1"
+   ]
+  },
+  {
+   "id": "Z2",
+   "nombre": "El Disolvente Impuro",
+   "unidad": 2,
+   "misiones": [
+    "M2.1",
+    "M2.2",
+    "M2.3",
+    "M2.4",
+    "M2.5",
+    "P2"
+   ]
+  },
+  {
+   "id": "Z3",
+   "nombre": "Disoluciones de Fiar",
+   "unidad": 3,
+   "misiones": [
+    "M3.1",
+    "M3.2",
+    "M3.3",
+    "M3.4",
+    "M3.5",
+    "M3.6",
+    "M3.7",
+    "M3.8",
+    "M3.9",
+    "P3"
+   ]
+  },
+  {
+   "id": "Z4",
+   "nombre": "El Lote Defectuoso",
+   "unidad": 4,
+   "misiones": [
+    "M4.1",
+    "M4.2",
+    "M4.3",
+    "M4.4",
+    "P4"
+   ]
+  },
+  {
+   "id": "Z5",
+   "nombre": "La Sala de Control",
+   "unidad": 5,
+   "misiones": [
+    "M5.1",
+    "M5.2",
+    "M5.3",
+    "M5.4",
+    "P5"
+   ]
+  }
+ ],
+ "misiones": [
+  {
+   "id": "M1.1",
+   "nombre": "La Balanza de Avogadro",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "1",
+     "1.1",
+     "1.2",
+     "1.3",
+     "1.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z1-avogadro",
+    "z1-masa",
+    "z1-volumen",
+    "z1-formula"
+   ],
+   "minijuegos": [
+    "z1-unidades"
+   ]
+  },
+  {
+   "id": "M1.2",
+   "nombre": "La Cámara de Gases",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "2",
+     "2.1",
+     "2.2",
+     "2.3",
+     "2.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z1-boyle",
+    "z1-charles",
+    "z1-ideal",
+    "z1-dalton"
+   ],
+   "minijuegos": [
+    "z1-leyes"
+   ]
+  },
+  {
+   "id": "M1.3",
+   "nombre": "El Museo de los Átomos",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "3",
+     "3.1",
+     "3.2",
+     "3.3",
+     "3.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z1-modelos",
+    "z1-bohr",
+    "z1-cuantico",
+    "z1-config"
+   ],
+   "minijuegos": [
+    "z1-linea-tiempo",
+    "z1-aufbau"
+   ]
+  },
+  {
+   "id": "M1.4",
+   "nombre": "La Tabla Viva",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "4",
+     "4.1",
+     "4.2",
+     "4.3",
+     "4.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z1-historia",
+    "z1-grupos",
+    "z1-tipos",
+    "z1-transicion"
+   ],
+   "minijuegos": [
+    "z1-familias"
+   ]
+  },
+  {
+   "id": "M1.5",
+   "nombre": "Tendencias",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "5",
+     "5.1",
+     "5.2",
+     "5.3",
+     "5.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z1-radio",
+    "z1-ionizacion",
+    "z1-afinidad",
+    "z1-electroneg"
+   ],
+   "minijuegos": [
+    "z1-radios"
+   ]
+  },
+  {
+   "id": "M1.6",
+   "nombre": "El Taller de Nombres",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "6",
+     "6.1",
+     "6.2",
+     "6.3",
+     "6.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z1-binarios",
+    "z1-oxidacion",
+    "z1-oxoacidos",
+    "z1-hidroxidos",
+    "z1-complejos"
+   ],
+   "minijuegos": [
+    "z1-frascos"
+   ]
+  },
+  {
+   "id": "M1.7",
+   "nombre": "La Fragua de Enlaces",
+   "preguntas": {
+    "unidad": 1,
+    "apartados": [
+     "7",
+     "7.1",
+     "7.2",
+     "7.3",
+     "7.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z1-ionico",
+    "z1-covalente",
+    "z1-metalico",
+    "z1-identificar"
+   ],
+   "minijuegos": [
+    "z1-banco"
+   ]
+  },
+  {
+   "id": "P1",
+   "nombre": "Pre-auditoría 1",
+   "preguntas": {
+    "unidad": 1,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_1"
+  },
+  {
+   "id": "M2.1",
+   "nombre": "El Carbono Camaleón",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "1",
+     "1.1",
+     "1.2",
+     "1.3",
+     "1.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z2-carbono",
+    "z2-hibridacion",
+    "z2-cadenas",
+    "z2-tipos-c"
+   ],
+   "minijuegos": [
+    "z2-hibridos"
+   ]
+  },
+  {
+   "id": "M2.2",
+   "nombre": "Bautizo IUPAC",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "2",
+     "2.1",
+     "2.2",
+     "2.3",
+     "2.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z2-alcanos",
+    "z2-insaturados",
+    "z2-aromaticos",
+    "z2-funciones"
+   ],
+   "minijuegos": [
+    "z2-raices",
+    "z2-prioridad"
+   ]
+  },
+  {
+   "id": "M2.3",
+   "nombre": "Enlaces de Carbono",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "3",
+     "3.1",
+     "3.2",
+     "3.3",
+     "3.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z2-giro",
+    "z2-energia",
+    "z2-polaridad"
+   ],
+   "minijuegos": [
+    "z2-energias"
+   ]
+  },
+  {
+   "id": "M2.4",
+   "nombre": "Detective de Grupos",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "4",
+     "4.1",
+     "4.2",
+     "4.3",
+     "4.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z2-oxigenadas",
+    "z2-nitrogenadas",
+    "z2-ensayos",
+    "z2-riesgos"
+   ],
+   "minijuegos": [
+    "z2-ir",
+    "z2-impurezas"
+   ]
+  },
+  {
+   "id": "M2.5",
+   "nombre": "La Arena de Mecanismos",
+   "preguntas": {
+    "unidad": 2,
+    "apartados": [
+     "5",
+     "5.1",
+     "5.2",
+     "5.3",
+     "5.4"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z2-sn",
+    "z2-eliminacion",
+    "z2-adicion",
+    "z2-redox",
+    "z2-velocidad"
+   ],
+   "minijuegos": [
+    "z2-arena"
+   ]
+  },
+  {
+   "id": "P2",
+   "nombre": "Pre-auditoría 2",
+   "preguntas": {
+    "unidad": 2,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_2"
+  },
+  {
+   "id": "M3.1",
+   "nombre": "Qué es una disolución",
+   "preguntas": {
+    "unidad": 3,
+    "ids": [
+     "UD3-1-001",
+     "UD3-1-002",
+     "UD3-1.1-001",
+     "UD3-1.1-002",
+     "UD3-1.1-003",
+     "UD3-1.1-004",
+     "UD3-1.2-001",
+     "UD3-1.2-002",
+     "UD3-1.2-003",
+     "UD3-1.2-004",
+     "UD3-1.2-005",
+     "UD3-1.2-006",
+     "UD3-1.2-007",
+     "UD3-1.3-001",
+     "UD3-1.3-002",
+     "UD3-1.3-003",
+     "UD3-1.3-004",
+     "UD3-1.3-005",
+     "UD3-1.3-006",
+     "UD3-1.3-007",
+     "UD3-1.4-001",
+     "UD3-1.4-002",
+     "UD3-1.4-003",
+     "UD3-1.4-004"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z3-tipos",
+    "z3-clases",
+    "z3-solub"
+   ],
+   "minijuegos": [
+    "z3-curva",
+    "z3-mezclas"
+   ]
+  },
+  {
+   "id": "M3.2",
+   "nombre": "El Banco de Propiedades",
+   "preguntas": {
+    "unidad": 3,
+    "ids": [
+     "UD3-2-001",
+     "UD3-2-002",
+     "UD3-2.1-001",
+     "UD3-2.1-002",
+     "UD3-2.1-003",
+     "UD3-2.1-004",
+     "UD3-2.2-001",
+     "UD3-2.2-002",
+     "UD3-2.2-003",
+     "UD3-2.2-004",
+     "UD3-2.3-001",
+     "UD3-2.3-002",
+     "UD3-2.3-003",
+     "UD3-2.3-004",
+     "UD3-2.4-001",
+     "UD3-2.4-002",
+     "UD3-2.4-003",
+     "UD3-2.4-004"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z3-coligativas",
+    "z3-conduct",
+    "z3-ph",
+    "z3-densidad"
+   ],
+   "minijuegos": [
+    "z3-calibrar"
+   ]
+  },
+  {
+   "id": "M3.3",
+   "nombre": "La Calculadora de Bea",
+   "preguntas": {
+    "unidad": 3,
+    "ids": [
+     "UD3-3-001",
+     "UD3-3-002",
+     "UD3-3.1-001",
+     "UD3-3.1-002",
+     "UD3-3.1-003",
+     "UD3-3.1-004",
+     "UD3-3.1-005",
+     "UD3-3.2-003",
+     "UD3-3.2-004",
+     "UD3-3.2-005",
+     "UD3-3.2-006",
+     "UD3-3.2-007",
+     "UD3-3.2-008",
+     "UD3-3.3-001",
+     "UD3-3.3-002",
+     "UD3-3.3-003",
+     "UD3-3.3-004",
+     "UD3-3.3-005",
+     "UD3-3.4-001",
+     "UD3-3.4-002",
+     "UD3-3.4-003",
+     "UD3-3.4-004",
+     "UD3-3.4-005",
+     "UD3-3.4-006"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z3-fisicas",
+    "z3-quimicas",
+    "z3-conversion",
+    "z3-dilucion"
+   ],
+   "minijuegos": [
+    "z3-unidades"
+   ]
+  },
+  {
+   "id": "M3.4",
+   "nombre": "Pesar y Medir",
+   "preguntas": {
+    "unidad": 3,
+    "ids": [
+     "UD3-4-001",
+     "UD3-4-002",
+     "UD3-4.1-001",
+     "UD3-4.1-002",
+     "UD3-4.1-003",
+     "UD3-4.1-004",
+     "UD3-4.2-001",
+     "UD3-4.2-002",
+     "UD3-4.2-003",
+     "UD3-4.2-004",
+     "UD3-4.3-001",
+     "UD3-4.3-002",
+     "UD3-4.3-003",
+     "UD3-4.3-004",
+     "UD3-4.4-001",
+     "UD3-4.4-002",
+     "UD3-4.4-003",
+     "UD3-4.4-004",
+     "UD3-4.4-005"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z3-pesar",
+    "z3-material",
+    "z3-errores"
+   ],
+   "minijuegos": [
+    "z3-material"
+   ]
+  },
+  {
+   "id": "M3.5",
+   "nombre": "Manos a la Obra",
+   "preguntas": {
+    "unidad": 3,
+    "ids": [
+     "UD3-5-001",
+     "UD3-5-002",
+     "UD3-5.1-001",
+     "UD3-5.1-002",
+     "UD3-5.1-003",
+     "UD3-5.1-004",
+     "UD3-5.2-001",
+     "UD3-5.2-002",
+     "UD3-5.2-003",
+     "UD3-5.2-004",
+     "UD3-5.3-001",
+     "UD3-5.3-002",
+     "UD3-5.3-003",
+     "UD3-5.3-004",
+     "UD3-5.4-001",
+     "UD3-5.4-002",
+     "UD3-5.4-003",
+     "UD3-5.4-004"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z3-solido",
+    "z3-diluir",
+    "z3-reactivos",
+    "z3-pon"
+   ],
+   "minijuegos": [
+    "z3-pasos-solido",
+    "z3-pasos-acido"
+   ]
+  },
+  {
+   "id": "M3.6",
+   "nombre": "La Bureta",
+   "preguntas": {
+    "unidad": 3,
+    "ids": [
+     "UD3-6-001",
+     "UD3-6-002",
+     "UD3-6.1-001",
+     "UD3-6.1-002",
+     "UD3-6.1-003",
+     "UD3-6.1-004",
+     "UD3-6.1-005",
+     "UD3-6.2-002",
+     "UD3-6.2-003",
+     "UD3-6.2-004",
+     "UD3-6.2-005",
+     "UD3-6.2-006",
+     "UD3-6.3-002",
+     "UD3-6.3-003",
+     "UD3-6.3-004",
+     "UD3-6.3-005",
+     "UD3-6.3-006",
+     "UD3-6.3-007"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z3-tipos-val",
+    "z3-valorar",
+    "z3-calc-val"
+   ],
+   "minijuegos": [
+    "z3-indicador"
+   ]
+  },
+  {
+   "id": "M3.7",
+   "nombre": "El Armario de Patrones",
+   "preguntas": {
+    "unidad": 3,
+    "ids": [
+     "UD3-7-001",
+     "UD3-7-002",
+     "UD3-7.1-001",
+     "UD3-7.1-002",
+     "UD3-7.1-003",
+     "UD3-7.1-004",
+     "UD3-7.2-001",
+     "UD3-7.2-002",
+     "UD3-7.2-003",
+     "UD3-7.2-004",
+     "UD3-7.3-001",
+     "UD3-7.3-002",
+     "UD3-7.3-003",
+     "UD3-7.3-004"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z3-patron",
+    "z3-secundario",
+    "z3-conserva"
+   ],
+   "minijuegos": [
+    "z3-primario"
+   ]
+  },
+  {
+   "id": "M3.8",
+   "nombre": "Seguridad Ante Todo",
+   "preguntas": {
+    "unidad": 3,
+    "ids": [
+     "UD3-8-001",
+     "UD3-8-002",
+     "UD3-8.1-001",
+     "UD3-8.1-002",
+     "UD3-8.1-003",
+     "UD3-8.1-004",
+     "UD3-8.2-001",
+     "UD3-8.2-002",
+     "UD3-8.2-003",
+     "UD3-8.2-004",
+     "UD3-8.3-001",
+     "UD3-8.3-002",
+     "UD3-8.3-003",
+     "UD3-8.3-004"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z3-epi",
+    "z3-fds",
+    "z3-residuos"
+   ],
+   "minijuegos": [
+    "z3-pictos",
+    "z3-residuos"
+   ]
+  },
+  {
+   "id": "M3.9",
+   "nombre": "Orden y Limpieza",
+   "preguntas": {
+    "unidad": 3,
+    "ids": [
+     "UD3-9-001",
+     "UD3-9-002",
+     "UD3-9.1-001",
+     "UD3-9.1-002",
+     "UD3-9.1-003",
+     "UD3-9.1-004",
+     "UD3-9.2-001",
+     "UD3-9.2-002",
+     "UD3-9.2-003",
+     "UD3-9.2-004",
+     "UD3-9.3-001",
+     "UD3-9.3-002",
+     "UD3-9.3-003",
+     "UD3-9.3-004"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z3-area",
+    "z3-lavado",
+    "z3-etiqueta"
+   ],
+   "minijuegos": [
+    "z3-lavado"
+   ]
+  },
+  {
+   "id": "P3",
+   "nombre": "Pre-auditoría 3",
+   "preguntas": {
+    "unidad": 3,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_3"
+  },
+  {
+   "id": "M4.1",
+   "nombre": "Cuentas que Cuadran",
+   "preguntas": {
+    "unidad": 4,
+    "ids": [
+     "UD4-1-001",
+     "UD4-1-002",
+     "UD4-1.1-003",
+     "UD4-1.1-004",
+     "UD4-1.1-005",
+     "UD4-1.1-006",
+     "UD4-1.1-007",
+     "UD4-1.1-008",
+     "UD4-1.2-001",
+     "UD4-1.2-002",
+     "UD4-1.2-003",
+     "UD4-1.2-004",
+     "UD4-1.2-005",
+     "UD4-1.3-001",
+     "UD4-1.3-002",
+     "UD4-1.3-003",
+     "UD4-1.3-004",
+     "UD4-1.3-005",
+     "UD4-1.3-006",
+     "UD4-1.4-001",
+     "UD4-1.4-002",
+     "UD4-1.4-003",
+     "UD4-1.4-004",
+     "UD4-1.4-005",
+     "UD4-1.4-006",
+     "UD4-1.5-001",
+     "UD4-1.5-002",
+     "UD4-1.5-003",
+     "UD4-1.5-004",
+     "UD4-1.5-005"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z4-ajustar",
+    "z4-tipos",
+    "z4-pureza",
+    "z4-moles",
+    "z4-volumetria"
+   ],
+   "minijuegos": [
+    "z4-secuencia",
+    "z4-reacciones"
+   ]
+  },
+  {
+   "id": "M4.2",
+   "nombre": "El Termostato",
+   "preguntas": {
+    "unidad": 4,
+    "ids": [
+     "UD4-2-001",
+     "UD4-2-002",
+     "UD4-2.1-001",
+     "UD4-2.1-002",
+     "UD4-2.1-003",
+     "UD4-2.1-004",
+     "UD4-2.1-005",
+     "UD4-2.2-001",
+     "UD4-2.2-002",
+     "UD4-2.2-003",
+     "UD4-2.2-004",
+     "UD4-2.2-005",
+     "UD4-2.3-001",
+     "UD4-2.3-002",
+     "UD4-2.3-003",
+     "UD4-2.3-004",
+     "UD4-2.3-005",
+     "UD4-2.4-001",
+     "UD4-2.4-002",
+     "UD4-2.4-003",
+     "UD4-2.4-004",
+     "UD4-2.4-005",
+     "UD4-2.5-001",
+     "UD4-2.5-002",
+     "UD4-2.5-003",
+     "UD4-2.5-004",
+     "UD4-2.5-005"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z4-velocidad",
+    "z4-factores",
+    "z4-equilibrio",
+    "z4-lechatelier",
+    "z4-acidobase"
+   ],
+   "minijuegos": [
+    "z4-equilibrio-mj"
+   ]
+  },
+  {
+   "id": "M4.3",
+   "nombre": "El Calorímetro",
+   "preguntas": {
+    "unidad": 4,
+    "ids": [
+     "UD4-3-001",
+     "UD4-3-002",
+     "UD4-3.1-001",
+     "UD4-3.1-002",
+     "UD4-3.1-003",
+     "UD4-3.1-004",
+     "UD4-3.2-001",
+     "UD4-3.2-002",
+     "UD4-3.2-003",
+     "UD4-3.2-004",
+     "UD4-3.3-001",
+     "UD4-3.3-002",
+     "UD4-3.3-003",
+     "UD4-3.3-004",
+     "UD4-3.3-005",
+     "UD4-3.4-001",
+     "UD4-3.4-002",
+     "UD4-3.4-003",
+     "UD4-3.4-004",
+     "UD4-3.5-001",
+     "UD4-3.5-002",
+     "UD4-3.5-003",
+     "UD4-3.5-004",
+     "UD4-3.5-005"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z4-exo",
+    "z4-hess",
+    "z4-calorimetria",
+    "z4-disolucion",
+    "z4-industria"
+   ],
+   "minijuegos": [
+    "z4-entalpias",
+    "z4-disolver"
+   ]
+  },
+  {
+   "id": "M4.4",
+   "nombre": "Pilas, Cubas y Óxido",
+   "preguntas": {
+    "unidad": 4,
+    "ids": [
+     "UD4-4-001",
+     "UD4-4-002",
+     "UD4-4.1-001",
+     "UD4-4.1-002",
+     "UD4-4.1-003",
+     "UD4-4.1-004",
+     "UD4-4.2-001",
+     "UD4-4.2-002",
+     "UD4-4.2-003",
+     "UD4-4.2-004",
+     "UD4-4.2-005",
+     "UD4-4.3-001",
+     "UD4-4.3-002",
+     "UD4-4.3-003",
+     "UD4-4.3-004",
+     "UD4-4.4-001",
+     "UD4-4.4-002",
+     "UD4-4.4-003",
+     "UD4-4.4-004",
+     "UD4-4.5-001",
+     "UD4-4.5-002",
+     "UD4-4.5-003",
+     "UD4-4.5-004",
+     "UD4-4.5-005"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z4-redox",
+    "z4-pila",
+    "z4-electrolisis",
+    "z4-corrosion",
+    "z4-riesgos"
+   ],
+   "minijuegos": [
+    "z4-electro",
+    "z4-proteger"
+   ]
+  },
+  {
+   "id": "P4",
+   "nombre": "Pre-auditoría 4",
+   "preguntas": {
+    "unidad": 4,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_4"
+  },
+  {
+   "id": "M5.1",
+   "nombre": "Planta y Laboratorio",
+   "preguntas": {
+    "unidad": 5,
+    "ids": [
+     "UD5-1-001",
+     "UD5-1-002",
+     "UD5-1.1-001",
+     "UD5-1.1-002",
+     "UD5-1.1-003",
+     "UD5-1.1-004",
+     "UD5-1.1-005",
+     "UD5-1.2-001",
+     "UD5-1.2-002",
+     "UD5-1.2-003",
+     "UD5-1.2-004",
+     "UD5-1.2-005",
+     "UD5-1.3-001",
+     "UD5-1.3-002",
+     "UD5-1.3-003",
+     "UD5-1.3-004",
+     "UD5-1.3-005",
+     "UD5-1.3-006",
+     "UD5-1.4-001",
+     "UD5-1.4-002",
+     "UD5-1.4-003",
+     "UD5-1.4-004",
+     "UD5-1.4-005",
+     "UD5-1.5-001",
+     "UD5-1.5-002",
+     "UD5-1.5-003",
+     "UD5-1.5-004",
+     "UD5-1.5-005"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z5-escala",
+    "z5-sectores",
+    "z5-basicos",
+    "z5-verde",
+    "z5-normas"
+   ],
+   "minijuegos": [
+    "z5-cifras",
+    "z5-normas-mj"
+   ]
+  },
+  {
+   "id": "M5.2",
+   "nombre": "Las Grandes Recetas",
+   "preguntas": {
+    "unidad": 5,
+    "ids": [
+     "UD5-2-001",
+     "UD5-2-002",
+     "UD5-2.1-001",
+     "UD5-2.1-002",
+     "UD5-2.1-003",
+     "UD5-2.1-004",
+     "UD5-2.1-005",
+     "UD5-2.1-006",
+     "UD5-2.2-001",
+     "UD5-2.2-002",
+     "UD5-2.2-003",
+     "UD5-2.2-004",
+     "UD5-2.2-005",
+     "UD5-2.2-006",
+     "UD5-2.3-001",
+     "UD5-2.3-002",
+     "UD5-2.3-003",
+     "UD5-2.3-004",
+     "UD5-2.3-005",
+     "UD5-2.3-006",
+     "UD5-2.4-001",
+     "UD5-2.4-002",
+     "UD5-2.4-003",
+     "UD5-2.4-004",
+     "UD5-2.4-005",
+     "UD5-2.4-006",
+     "UD5-2.5-001",
+     "UD5-2.5-002",
+     "UD5-2.5-003",
+     "UD5-2.5-004"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z5-contacto",
+    "z5-haber",
+    "z5-cloro",
+    "z5-petro",
+    "z5-rendimiento"
+   ],
+   "minijuegos": [
+    "z5-contacto-mj",
+    "z5-temperaturas",
+    "z5-usos"
+   ]
+  },
+  {
+   "id": "M5.3",
+   "nombre": "Planos sin Leyenda",
+   "preguntas": {
+    "unidad": 5,
+    "ids": [
+     "UD5-3-001",
+     "UD5-3-002",
+     "UD5-3.1-001",
+     "UD5-3.1-002",
+     "UD5-3.1-003",
+     "UD5-3.1-004",
+     "UD5-3.1-005",
+     "UD5-3.2-002",
+     "UD5-3.2-003",
+     "UD5-3.2-004",
+     "UD5-3.2-005",
+     "UD5-3.2-006",
+     "UD5-3.2-007",
+     "UD5-3.3-002",
+     "UD5-3.3-003",
+     "UD5-3.3-004",
+     "UD5-3.3-005",
+     "UD5-3.3-006",
+     "UD5-3.3-007",
+     "UD5-3.3-008",
+     "UD5-3.4-001",
+     "UD5-3.4-002",
+     "UD5-3.4-003",
+     "UD5-3.4-004",
+     "UD5-3.4-005",
+     "UD5-3.5-001",
+     "UD5-3.5-002",
+     "UD5-3.5-003",
+     "UD5-3.5-004",
+     "UD5-3.5-005"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z5-tipos",
+    "z5-simbolos",
+    "z5-isa",
+    "z5-pid",
+    "z5-balance",
+    "z5-criterios"
+   ],
+   "minijuegos": [
+    "z5-isa-mj",
+    "z5-leer-mj",
+    "z5-simbolos-mj"
+   ]
+  },
+  {
+   "id": "M5.4",
+   "nombre": "La Ronda de Equipos",
+   "preguntas": {
+    "unidad": 5,
+    "ids": [
+     "UD5-4-001",
+     "UD5-4-002",
+     "UD5-4.1-001",
+     "UD5-4.1-002",
+     "UD5-4.1-003",
+     "UD5-4.1-004",
+     "UD5-4.1-005",
+     "UD5-4.2-001",
+     "UD5-4.2-002",
+     "UD5-4.2-003",
+     "UD5-4.2-004",
+     "UD5-4.2-005",
+     "UD5-4.3-001",
+     "UD5-4.3-002",
+     "UD5-4.3-003",
+     "UD5-4.3-004",
+     "UD5-4.3-005",
+     "UD5-4.4-001",
+     "UD5-4.4-002",
+     "UD5-4.4-003",
+     "UD5-4.4-004",
+     "UD5-4.4-005",
+     "UD5-4.5-001",
+     "UD5-4.5-002",
+     "UD5-4.5-003",
+     "UD5-4.5-004",
+     "UD5-4.5-005"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "z5-reactores",
+    "z5-separacion",
+    "z5-intercambio",
+    "z5-bombas",
+    "z5-eficiencia"
+   ],
+   "minijuegos": [
+    "z5-cavitar",
+    "z5-eficiencia-mj"
+   ]
+  },
+  {
+   "id": "P5",
+   "nombre": "Pre-auditoría 5",
+   "preguntas": {
+    "unidad": 5,
+    "max": 15
+   },
+   "aprobado": 0.7,
+   "recompensa": 10,
+   "premio": "sello_5"
+  },
+  {
+   "id": "R1",
+   "nombre": "¿Qué hay dentro?",
+   "preguntas": {
+    "unidades": [
+     1,
+     2
+    ],
+    "max": 10
+   },
+   "jefe": {
+    "inicio": 40,
+    "maximo": 100,
+    "acierto": 10,
+    "fallo": 20
+   },
+   "recompensa": 10
+  },
+  {
+   "id": "R2",
+   "nombre": "Recalcular la carga",
+   "preguntas": {
+    "unidades": [
+     3,
+     4
+    ],
+    "max": 10
+   },
+   "jefe": {
+    "inicio": 40,
+    "maximo": 100,
+    "acierto": 10,
+    "fallo": 20,
+    "calculos": 5,
+    "calculadora": true
+   },
+   "recompensa": 10
+  },
+  {
+   "id": "R3",
+   "nombre": "Inspección final",
+   "preguntas": {
+    "unidades": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "max": 40
+   },
+   "examen": true,
+   "aprobado": 0.7,
+   "premio": "jefe_vencido",
+   "recompensa": 30
+  },
+  {
+   "id": "AUD",
+   "nombre": "Auditoría final",
+   "preguntas": {
+    "unidades": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "max": 40
+   },
+   "examen": true,
+   "aprobado": 0.7
+  },
+  {
+   "id": "AUDI",
+   "nombre": "Auditoría infinita",
+   "preguntas": {
+    "unidades": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "max": 100
+   },
+   "vidas": 5
+  },
+  {
+   "id": "E3",
+   "nombre": "Banco: Ajustar",
+   "preguntas": {
+    "ids": [
+     "UD4-1.1-001",
+     "UD4-1.1-002"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "e3-ajuste"
+   ]
+  },
+  {
+   "id": "E4",
+   "nombre": "Banco: Valorar",
+   "preguntas": {
+    "ids": [
+     "UD3-6.2-001",
+     "UD3-6.3-001"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "e4-valoracion"
+   ]
+  },
+  {
+   "id": "E5",
+   "nombre": "Banco: Trazar diagrama",
+   "preguntas": {
+    "ids": [
+     "UD5-3.2-001",
+     "UD5-3.3-001"
+    ]
+   },
+   "vidas": 5,
+   "recompensa": 3,
+   "practica": [
+    "e5-pid"
+   ]
+  }
+ ]
+}

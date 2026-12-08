@@ -1,0 +1,754 @@
+{
+ "minijuegos": [
+  {
+   "quien": "oscar",
+   "id": "b2-dens-mj",
+   "tipo": "memoria",
+   "titulo": "Método y precisión",
+   "intro": "Empareja cada método con su precisión.",
+   "fin": "¡Densidad medida!",
+   "parejas": [
+    {
+     "a": "Picnómetro",
+     "b": "±0,0001"
+    },
+    {
+     "a": "Aerómetro",
+     "b": "±0,001"
+    },
+    {
+     "a": "Arquímedes",
+     "b": "±0,002"
+    },
+    {
+     "a": "Metales",
+     "b": "Agua dest."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-temp-mj",
+   "tipo": "ordenar",
+   "titulo": "Densidad frente a T",
+   "intro": "Ordena el ensayo con baño termostático.",
+   "fin": "¡Curva trazada!",
+   "pasos": [
+    {
+     "texto": "Elegir el rango de temperaturas",
+     "porque": "Debe cubrir las condiciones reales de uso."
+    },
+    {
+     "texto": "Estabilizar el baño (±0,1 °C)",
+     "porque": "Sin T estable no hay medida fiable."
+    },
+    {
+     "texto": "Esperar el equilibrio térmico",
+     "porque": "Se comprueba midiendo la T de la muestra."
+    },
+    {
+     "texto": "Medir la densidad en cada punto",
+     "porque": "Un punto cada 5 °C, a intervalos regulares."
+    },
+    {
+     "texto": "Dibujar la gráfica ρ frente a T",
+     "porque": "Casi lineal: permite interpolar valores."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-gas-mj",
+   "tipo": "elegir",
+   "titulo": "Ley de los gases",
+   "intro": "Elige la ley de cada caso.",
+   "fin": "¡Leyes claras!",
+   "opciones": [
+    "Boyle",
+    "Charles",
+    "Gay-Lussac"
+   ],
+   "casos": [
+    {
+     "texto": "T fija: PV = cte",
+     "icono": "barras",
+     "correcta": "Boyle",
+     "porque": "Boyle: a T fija, P y V son inversos."
+    },
+    {
+     "texto": "P fija: V/T = cte",
+     "icono": "barras",
+     "correcta": "Charles",
+     "porque": "Charles: a P fija, V crece con T (K)."
+    },
+    {
+     "texto": "V fijo: P/T = cte",
+     "icono": "barras",
+     "correcta": "Gay-Lussac",
+     "porque": "Gay-Lussac: a V fijo, P crece con T (K)."
+    },
+    {
+     "texto": "Comprimir un gas a T fija",
+     "icono": "deposito",
+     "correcta": "Boyle",
+     "porque": "Más presión, menos volumen: Boyle."
+    },
+    {
+     "texto": "Calentar un balón rígido",
+     "icono": "llama",
+     "correcta": "Gay-Lussac",
+     "porque": "Volumen fijo: sube la presión."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-term-mj",
+   "tipo": "memoria",
+   "titulo": "Calor y normas",
+   "intro": "Empareja cada concepto con su rasgo.",
+   "fin": "¡Calor controlado!",
+   "parejas": [
+    {
+     "a": "Conducción",
+     "b": "Sólidos"
+    },
+    {
+     "a": "Convección",
+     "b": "Fluidos"
+    },
+    {
+     "a": "Radiación",
+     "b": "Sin medio"
+    },
+    {
+     "a": "ASTM C177",
+     "b": "Placa prot."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-elec-mj",
+   "tipo": "elegir",
+   "titulo": "Conductor o aislante",
+   "intro": "Clasifica cada material.",
+   "fin": "¡Materiales clasificados!",
+   "opciones": [
+    "Conductor",
+    "Semiconductor",
+    "Aislante"
+   ],
+   "casos": [
+    {
+     "texto": "Cobre",
+     "icono": "bombilla",
+     "correcta": "Conductor",
+     "porque": "Los metales superan 10⁴ S/m."
+    },
+    {
+     "texto": "Silicio",
+     "icono": "elemento",
+     "correcta": "Semiconductor",
+     "porque": "Entre 10⁻⁸ y 10⁴ S/m."
+    },
+    {
+     "texto": "Vidrio",
+     "icono": "frasco",
+     "correcta": "Aislante",
+     "porque": "Menos de 10⁻⁸ S/m."
+    },
+    {
+     "texto": "Caucho",
+     "icono": "caja",
+     "correcta": "Aislante",
+     "porque": "Plásticos, vidrios y cauchos aíslan."
+    },
+    {
+     "texto": "Aluminio",
+     "icono": "atomo",
+     "correcta": "Conductor",
+     "porque": "Metal: conductor."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-cond-mj",
+   "tipo": "ordenar",
+   "titulo": "Medir con conductímetro",
+   "intro": "Ordena la medida de conductividad.",
+   "fin": "¡Conductividad medida!",
+   "pasos": [
+    {
+     "texto": "Limpiar y enjuagar el electrodo",
+     "porque": "Evita la contaminación cruzada."
+    },
+    {
+     "texto": "Calibrar con KCl 1413 µS/cm",
+     "porque": "El patrón ajusta la constante de celda."
+    },
+    {
+     "texto": "Sumergir la celda por completo",
+     "porque": "Sin tocar las paredes del vaso."
+    },
+    {
+     "texto": "Agitar suave y esperar la lectura",
+     "porque": "Homogeneiza y estabiliza la lectura."
+    },
+    {
+     "texto": "Anotar T y compensar a 25 °C",
+     "porque": "Un 2 % por °C: se normaliza a 25 °C."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-magn-mj",
+   "tipo": "elegir",
+   "titulo": "Tipo de magnetismo",
+   "intro": "Elige el magnetismo de cada material.",
+   "fin": "¡Imanes dominados!",
+   "opciones": [
+    "Dia",
+    "Para",
+    "Ferro"
+   ],
+   "casos": [
+    {
+     "texto": "Cobre",
+     "icono": "atomo",
+     "correcta": "Dia",
+     "porque": "Diamagnético: repelido muy débilmente."
+    },
+    {
+     "texto": "Aluminio",
+     "icono": "atomo",
+     "correcta": "Para",
+     "porque": "Paramagnético: atraído muy débilmente."
+    },
+    {
+     "texto": "Hierro",
+     "icono": "atomo",
+     "correcta": "Ferro",
+     "porque": "Ferromagnético: el más intenso."
+    },
+    {
+     "texto": "Bismuto",
+     "icono": "elemento",
+     "correcta": "Dia",
+     "porque": "Diamagnético: susceptibilidad negativa."
+    },
+    {
+     "texto": "Platino",
+     "icono": "elemento",
+     "correcta": "Para",
+     "porque": "Paramagnético, como el titanio."
+    },
+    {
+     "texto": "Níquel",
+     "icono": "elemento",
+     "correcta": "Ferro",
+     "porque": "Ferromagnético: Curie a 358 °C."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-gouy-mj",
+   "tipo": "ordenar",
+   "titulo": "Ensayo con balanza de Gouy",
+   "intro": "Ordena el ensayo de susceptibilidad.",
+   "fin": "¡Susceptibilidad medida!",
+   "pasos": [
+    {
+     "texto": "Calibrar con NiSO₄·6H₂O",
+     "porque": "El patrón paramagnético ajusta el equipo."
+    },
+    {
+     "texto": "Preparar un cilindro L/D > 10:1",
+     "porque": "Queda dentro del campo uniforme."
+    },
+    {
+     "texto": "Pesar con el campo apagado",
+     "porque": "Es la masa de referencia."
+    },
+    {
+     "texto": "Pesar con el campo activado",
+     "porque": "La diferencia de masa da la fuerza."
+    },
+    {
+     "texto": "Calcular la susceptibilidad",
+     "porque": "Con la geometría y el campo aplicado."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-seg-mj",
+   "tipo": "memoria",
+   "titulo": "Protección y riesgo",
+   "intro": "Empareja cada protección con su riesgo.",
+   "fin": "¡Laboratorio seguro!",
+   "parejas": [
+    {
+     "a": "Nitrilo",
+     "b": "Disolventes"
+    },
+    {
+     "a": "Neopreno",
+     "b": "Ácidos"
+    },
+    {
+     "a": "Mascarilla",
+     "b": "Polvos"
+    },
+    {
+     "a": "Dif. 30 mA",
+     "b": "Eléctrico"
+    },
+    {
+     "a": "Campana",
+     "b": "0,5 m/s"
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-metodo-mj",
+   "tipo": "clasificar",
+   "titulo": "¿Qué método de densidad?",
+   "intro": "Lleva cada rasgo al método que le toca.",
+   "fin": "¡Densidades bien medidas!",
+   "grupos": [
+    "Picnómetro",
+    "Aerómetro",
+    "Hidrostát."
+   ],
+   "items": [
+    {
+     "texto": "Baño de 30 min a T fija",
+     "grupo": 0,
+     "porque": "El picnómetro se termostatiza 30 min en el baño."
+    },
+    {
+     "texto": "Máxima precisión",
+     "grupo": 0,
+     "porque": "El picnómetro es el más preciso: ±0,0001 g/cm³."
+    },
+    {
+     "texto": "Lectura rápida de rutina",
+     "grupo": 1,
+     "porque": "El aerómetro flota y se lee directo: rutina."
+    },
+    {
+     "texto": "Más de 250 mL de muestra",
+     "grupo": 1,
+     "porque": "El aerómetro necesita mucha muestra para flotar."
+    },
+    {
+     "texto": "Principio de Arquímedes",
+     "grupo": 2,
+     "porque": "La balanza hidrostática mide el empuje: Arquímedes."
+    },
+    {
+     "texto": "Líquido corrosivo",
+     "grupo": 2,
+     "porque": "Con líquidos corrosivos se usa la hidrostática."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-normaliz-mj",
+   "tipo": "formula",
+   "titulo": "Corregir a 20 °C",
+   "intro": "Pon cada ficha en su hueco. Sobran fichas: ¡cuidado!",
+   "fin": "¡Densidad normalizada!",
+   "formulas": [
+    {
+     "nombre": "Coeficiente de dilatación",
+     "plantilla": "β = _ / (_ · _)",
+     "huecos": [
+      "ΔV",
+      "V0",
+      "ΔT"
+     ],
+     "senuelos": [
+      "ρ"
+     ],
+     "porque": "β = ΔV / (V0 · ΔT): cambio relativo de volumen por grado."
+    },
+    {
+     "nombre": "Densidad a 20 °C",
+     "plantilla": "ρ20 = _ · (1 + _ · (T − 20))",
+     "huecos": [
+      "ρT",
+      "β"
+     ],
+     "senuelos": [
+      "V0",
+      "ΔV"
+     ],
+     "porque": "ρ20 = ρT · (1 + β · (T − 20)): lleva la medida a 20 °C."
+    },
+    {
+     "nombre": "Puntos del ensayo",
+     "plantilla": "n = (Tmáx − Tmín) / _ + _",
+     "huecos": [
+      "paso",
+      "1"
+     ],
+     "senuelos": [
+      "2",
+      "ΔT"
+     ],
+     "porque": "Puntos = (Tmáx − Tmín) / paso + 1: se cuentan los dos extremos."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-gasform-mj",
+   "tipo": "formula",
+   "titulo": "Leyes de los gases",
+   "intro": "Pon cada ficha en su hueco. Sobran fichas: ¡cuidado!",
+   "fin": "¡Gases en su sitio!",
+   "formulas": [
+    {
+     "nombre": "Densidad de un gas",
+     "plantilla": "ρ = _ · _ / (_ · _)",
+     "huecos": [
+      "P",
+      "M",
+      "R",
+      "T"
+     ],
+     "senuelos": [
+      "V",
+      "n"
+     ],
+     "porque": "ρ = P · M / (R · T): más P o menos T, más densidad."
+    },
+    {
+     "nombre": "Boyle (T fija)",
+     "plantilla": "P1 · V1 = _ · _",
+     "huecos": [
+      "P2",
+      "V2"
+     ],
+     "senuelos": [
+      "T2",
+      "T1"
+     ],
+     "porque": "Boyle, con T fija: P1 · V1 = P2 · V2."
+    },
+    {
+     "nombre": "Charles (P fija)",
+     "plantilla": "V1 / T1 = _ / _",
+     "huecos": [
+      "V2",
+      "T2"
+     ],
+     "senuelos": [
+      "P2",
+      "P1"
+     ],
+     "porque": "Charles, con P fija: V1 / T1 = V2 / T2, T en kelvin."
+    },
+    {
+     "nombre": "Gay-Lussac (V fijo)",
+     "plantilla": "P1 / T1 = _ / _",
+     "huecos": [
+      "P2",
+      "T2"
+     ],
+     "senuelos": [
+      "V2",
+      "V1"
+     ],
+     "porque": "Gay-Lussac, con V fijo: P1 / T1 = P2 / T2."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-unidterm-mj",
+   "tipo": "clasificar",
+   "titulo": "Unidades térmicas",
+   "intro": "Lleva cada magnitud o rasgo a su unidad.",
+   "fin": "¡Unidades al día!",
+   "grupos": [
+    "W/(m·K)",
+    "J/(kg·K)",
+    "J/K"
+   ],
+   "items": [
+    {
+     "texto": "Conductividad térmica",
+     "grupo": 0,
+     "porque": "La conductividad térmica λ va en W/(m·K)."
+    },
+    {
+     "texto": "Placa caliente protegida",
+     "grupo": 0,
+     "porque": "La placa protegida mide la conductividad: W/(m·K)."
+    },
+    {
+     "texto": "Calor específico",
+     "grupo": 1,
+     "porque": "El calor específico va en J/(kg·K)."
+    },
+    {
+     "texto": "Propiedad intensiva",
+     "grupo": 1,
+     "porque": "El calor específico es intensivo: J/(kg·K)."
+    },
+    {
+     "texto": "Capacidad calorífica",
+     "grupo": 2,
+     "porque": "La capacidad calorífica va en J/K."
+    },
+    {
+     "texto": "Propiedad extensiva",
+     "grupo": 2,
+     "porque": "La capacidad calorífica es extensiva: J/K."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-ohm-mj",
+   "tipo": "formula",
+   "titulo": "Ohm y compañía",
+   "intro": "Pon cada ficha en su hueco. Sobran fichas: ¡cuidado!",
+   "fin": "¡Circuito cerrado!",
+   "formulas": [
+    {
+     "nombre": "Ley de Ohm",
+     "plantilla": "V = _ · _",
+     "huecos": [
+      "I",
+      "R"
+     ],
+     "senuelos": [
+      "G",
+      "σ"
+     ],
+     "porque": "Ley de Ohm: V = I · R."
+    },
+    {
+     "nombre": "Corriente",
+     "plantilla": "I = _ / _",
+     "huecos": [
+      "V",
+      "R"
+     ],
+     "senuelos": [
+      "G"
+     ],
+     "porque": "Despejando la ley de Ohm: I = V / R."
+    },
+    {
+     "nombre": "Conductancia",
+     "plantilla": "G = _ / _",
+     "huecos": [
+      "1",
+      "R"
+     ],
+     "senuelos": [
+      "V",
+      "I"
+     ],
+     "porque": "La conductancia es la inversa de la resistencia: G = 1 / R."
+    },
+    {
+     "nombre": "Conductividad",
+     "plantilla": "σ = _ / _",
+     "huecos": [
+      "1",
+      "ρ"
+     ],
+     "senuelos": [
+      "R",
+      "G"
+     ],
+     "porque": "σ = 1 / ρ: la conductividad es la inversa de la resistividad."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-celda-mj",
+   "tipo": "formula",
+   "titulo": "Fórmulas de la celda",
+   "intro": "Pon cada ficha en su hueco. Sobran fichas: ¡cuidado!",
+   "fin": "¡Conductividad calculada!",
+   "formulas": [
+    {
+     "nombre": "Conductividad con celda",
+     "plantilla": "κ = _ · _",
+     "huecos": [
+      "K",
+      "G"
+     ],
+     "senuelos": [
+      "R",
+      "T"
+     ],
+     "porque": "κ = K · G: constante de celda por conductancia."
+    },
+    {
+     "nombre": "Compensar a 25 °C",
+     "plantilla": "κ25 = _ / (1 + 0,02 · (_ − 25))",
+     "huecos": [
+      "κT",
+      "T"
+     ],
+     "senuelos": [
+      "K",
+      "G"
+     ],
+     "porque": "Se divide la lectura entre 1 + 0,02 · (T − 25): 2 % por grado."
+    },
+    {
+     "nombre": "Muestra de 4 puntas",
+     "plantilla": "lado ≥ _ · separación",
+     "huecos": [
+      "5"
+     ],
+     "senuelos": [
+      "2",
+      "10"
+     ],
+     "porque": "Lado de la muestra ≥ 5 veces la separación: sin efecto borde."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-mag2-mj",
+   "tipo": "intruso",
+   "titulo": "El intruso magnético",
+   "intro": "De cada cuatro, uno sobra. ¿Cuál? Elígelo con A.",
+   "fin": "¡Imán de oro!",
+   "rondas": [
+    {
+     "items": [
+      "Hierro",
+      "Níquel",
+      "Cobalto",
+      "Aluminio"
+     ],
+     "intruso": "Aluminio",
+     "porque": "El aluminio es paramagnético. Fe, Ni y Co, ferromagnéticos."
+    },
+    {
+     "items": [
+      "Cobre",
+      "Bismuto",
+      "Agua",
+      "Platino"
+     ],
+     "intruso": "Platino",
+     "porque": "El platino es paramagnético; los otros, diamagnéticos."
+    },
+    {
+     "items": [
+      "Acero al carbono",
+      "Inox ferrítico",
+      "Níquel",
+      "Inox austenítico 316L"
+     ],
+     "intruso": "Inox austenítico 316L",
+     "porque": "El 316L es austenítico: no es magnético. Los otros, sí."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-patron-mj",
+   "tipo": "clasificar",
+   "titulo": "Patrones de Gouy",
+   "intro": "Lleva cada patrón o rasgo a su grupo.",
+   "fin": "¡Balanza calibrada!",
+   "grupos": [
+    "Para (+)",
+    "Dia (−)",
+    "Corrección"
+   ],
+   "items": [
+    {
+     "texto": "Sulfato de níquel",
+     "grupo": 0,
+     "porque": "NiSO₄·6H₂O calibra lo paramagnético."
+    },
+    {
+     "texto": "Sulfato de manganeso",
+     "grupo": 0,
+     "porque": "MnSO₄: alta susceptibilidad, patrón paramagnético."
+    },
+    {
+     "texto": "Atraído al campo fuerte",
+     "grupo": 0,
+     "porque": "Lo paramagnético es atraído hacia el campo."
+    },
+    {
+     "texto": "Bismuto metálico",
+     "grupo": 1,
+     "porque": "El bismuto es el patrón diamagnético."
+    },
+    {
+     "texto": "Repelido del campo",
+     "grupo": 1,
+     "porque": "Lo diamagnético es repelido por el campo."
+    },
+    {
+     "texto": "Agua destilada",
+     "grupo": 2,
+     "porque": "El agua sirve para corregir el disolvente."
+    }
+   ]
+  },
+  {
+   "quien": "oscar",
+   "id": "b2-seg2-mj",
+   "tipo": "intruso",
+   "titulo": "El intruso del banco",
+   "intro": "De cada cuatro, uno sobra. ¿Cuál? Elígelo con A.",
+   "fin": "¡Banco seguro!",
+   "rondas": [
+    {
+     "items": [
+      "Picnómetro",
+      "Aerómetro",
+      "Balanza hidrostática",
+      "Calorímetro"
+     ],
+     "intruso": "Calorímetro",
+     "porque": "El calorímetro mide energía. Los otros tres, densidad."
+    },
+    {
+     "items": [
+      "Diferencial de 30 mA",
+      "Conexión a tierra",
+      "Riesgo eléctrico",
+      "Campana a 0,5 m/s"
+     ],
+     "intruso": "Campana a 0,5 m/s",
+     "porque": "La campana es contra el riesgo químico, no el eléctrico."
+    },
+    {
+     "items": [
+      "Disolventes: nitrilo",
+      "Ácidos: neopreno",
+      "Polvos: mascarilla P2",
+      "Fuego eléctrico: agua"
+     ],
+     "intruso": "Fuego eléctrico: agua",
+     "porque": "Fuego eléctrico: extintor de CO₂, nunca agua."
+    }
+   ]
+  }
+ ]
+}

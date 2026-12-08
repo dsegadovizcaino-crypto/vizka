@@ -1,0 +1,286 @@
+{
+ "minijuegos": [
+  {
+   "id": "z4-secuencia",
+   "tipo": "ordenar",
+   "titulo": "Cuentas que cuadran",
+   "quien": "victor",
+   "intro": "Ordena la secuencia de un cálculo estequiométrico.",
+   "fin": "¡Secuencia clavada!",
+   "pasos": [
+    {
+     "texto": "Ajustar la ecuación",
+     "porque": "Sin ajustar, no hay relación molar."
+    },
+    {
+     "texto": "Pasar a moles",
+     "porque": "n = m / M."
+    },
+    {
+     "texto": "Hallar el limitante",
+     "porque": "El menor cociente mol/coeficiente."
+    },
+    {
+     "texto": "Aplicar la relación molar",
+     "porque": "Con los coeficientes."
+    },
+    {
+     "texto": "Pasar a la unidad pedida",
+     "porque": "Masa, volumen o molaridad."
+    },
+    {
+     "texto": "Calcular el rendimiento",
+     "porque": "Real entre teórico por 100."
+    }
+   ]
+  },
+  {
+   "id": "z4-reacciones",
+   "tipo": "elegir",
+   "titulo": "¿Qué tipo de reacción?",
+   "quien": "victor",
+   "intro": "Clasifica cada reacción.",
+   "fin": "¡Reacciones clasificadas!",
+   "opciones": [
+    "Síntesis",
+    "Descomposición",
+    "Sust. simple",
+    "Doble sust."
+   ],
+   "casos": [
+    {
+     "texto": "Fe + O₂",
+     "icono": "llama",
+     "correcta": "Síntesis",
+     "porque": "Dos sustancias dan una."
+    },
+    {
+     "texto": "CaCO₃ al calentar",
+     "icono": "llama",
+     "correcta": "Descomposición",
+     "porque": "Se rompe en otras más simples."
+    },
+    {
+     "texto": "Zn + CuSO₄",
+     "icono": "tubo",
+     "correcta": "Sust. simple",
+     "porque": "El Zn desplaza al Cu."
+    },
+    {
+     "texto": "Precipita un sólido",
+     "icono": "tubo",
+     "correcta": "Doble sust.",
+     "porque": "Se intercambian iones."
+    },
+    {
+     "texto": "H₂O₂ → H₂O + O₂",
+     "icono": "frasco",
+     "correcta": "Descomposición",
+     "porque": "Una sustancia da dos."
+    },
+    {
+     "texto": "Zn + AgNO₃",
+     "icono": "tubo",
+     "correcta": "Sust. simple",
+     "porque": "El Zn desplaza a la plata."
+    }
+   ]
+  },
+  {
+   "id": "z4-equilibrio-mj",
+   "tipo": "elegir",
+   "titulo": "El termostato del equilibrio",
+   "quien": "victor",
+   "intro": "¿Hacia dónde se desplaza?",
+   "fin": "¡Equilibrio dominado!",
+   "opciones": [
+    "Productos",
+    "Reactivos",
+    "No se mueve"
+   ],
+   "casos": [
+    {
+     "texto": "Añades reactivo",
+     "icono": "frasco",
+     "correcta": "Productos",
+     "porque": "Consume lo añadido."
+    },
+    {
+     "texto": "Quitas producto",
+     "icono": "frasco",
+     "correcta": "Productos",
+     "porque": "El sistema lo repone."
+    },
+    {
+     "texto": "Más presión en el Haber",
+     "icono": "gas",
+     "correcta": "Productos",
+     "porque": "4 mol → 2 mol de gas."
+    },
+    {
+     "texto": "Subes T (exotérmica)",
+     "icono": "termometro",
+     "correcta": "Reactivos",
+     "porque": "K baja."
+    },
+    {
+     "texto": "Gas inerte a V constante",
+     "icono": "gas",
+     "correcta": "No se mueve",
+     "porque": "No cambia las concentraciones."
+    },
+    {
+     "texto": "Añades producto",
+     "icono": "frasco",
+     "correcta": "Reactivos",
+     "porque": "El sistema lo consume."
+    }
+   ]
+  },
+  {
+   "id": "z4-entalpias",
+   "tipo": "memoria",
+   "titulo": "Entalpías de disolución",
+   "quien": "victor",
+   "intro": "Empareja cada sustancia con su calor de disolución.",
+   "fin": "¡Entalpías al día!",
+   "parejas": [
+    {
+     "a": "H₂SO₄",
+     "b": "−95 kJ"
+    },
+    {
+     "a": "NaOH",
+     "b": "−44,5 kJ"
+    },
+    {
+     "a": "NaCl",
+     "b": "+3,9 kJ"
+    },
+    {
+     "a": "NH₄NO₃",
+     "b": "+25,7 kJ"
+    },
+    {
+     "a": "Neutral.",
+     "b": "−57,3 kJ"
+    }
+   ]
+  },
+  {
+   "id": "z4-disolver",
+   "tipo": "ordenar",
+   "titulo": "Disolución peligrosa",
+   "quien": "victor",
+   "intro": "Ordena: diluir un ácido concentrado.",
+   "fin": "¡Dilución segura!",
+   "pasos": [
+    {
+     "texto": "Ponerse EPI y usar campana",
+     "porque": "Lo primero, la protección."
+    },
+    {
+     "texto": "Poner agua en un vaso borosilicato",
+     "porque": "Primero el agua."
+    },
+    {
+     "texto": "Añadir el ácido sobre el agua",
+     "porque": "Ácido sobre agua, siempre."
+    },
+    {
+     "texto": "Despacio y agitando",
+     "porque": "Para repartir el calor."
+    },
+    {
+     "texto": "Dejar enfriar",
+     "porque": "Antes de pasarlo a otro recipiente."
+    },
+    {
+     "texto": "Etiquetar",
+     "porque": "Nombre, concentración y fecha."
+    }
+   ]
+  },
+  {
+   "id": "z4-electro",
+   "tipo": "memoria",
+   "titulo": "Claves de electroquímica",
+   "quien": "victor",
+   "intro": "Empareja cada concepto con su dato.",
+   "fin": "¡Claves aprendidas!",
+   "parejas": [
+    {
+     "a": "Ánodo",
+     "b": "Oxidación"
+    },
+    {
+     "a": "Cátodo",
+     "b": "Reducción"
+    },
+    {
+     "a": "Daniell",
+     "b": "1,10 V"
+    },
+    {
+     "a": "F",
+     "b": "96 485 C/mol"
+    },
+    {
+     "a": "ESH",
+     "b": "0,000 V"
+    }
+   ]
+  },
+  {
+   "id": "z4-proteger",
+   "tipo": "elegir",
+   "titulo": "Protege el metal",
+   "quien": "victor",
+   "intro": "¿Qué protección es cada caso?",
+   "fin": "¡Óxido vencido!",
+   "opciones": [
+    "Recubrimiento",
+    "Ánodo sacrificio",
+    "Aleación"
+   ],
+   "casos": [
+    {
+     "texto": "Capa de zinc sobre acero",
+     "icono": "caja",
+     "correcta": "Recubrimiento",
+     "porque": "Galvanizado."
+    },
+    {
+     "texto": "Bloque de Zn en el casco",
+     "icono": "caja",
+     "correcta": "Ánodo sacrificio",
+     "porque": "Se corroe él."
+    },
+    {
+     "texto": "Acero con ≥ 10,5 % Cr",
+     "icono": "caja",
+     "correcta": "Aleación",
+     "porque": "Capa pasivante de Cr₂O₃."
+    },
+    {
+     "texto": "Pintar el depósito",
+     "icono": "caja",
+     "correcta": "Recubrimiento",
+     "porque": "Aísla del medio."
+    },
+    {
+     "texto": "Magnesio unido al tubo",
+     "icono": "caja",
+     "correcta": "Ánodo sacrificio",
+     "porque": "Menos noble que el Fe."
+    },
+    {
+     "texto": "Cromado",
+     "icono": "caja",
+     "correcta": "Recubrimiento",
+     "porque": "Capa de cromo."
+    }
+   ]
+  }
+ ]
+}

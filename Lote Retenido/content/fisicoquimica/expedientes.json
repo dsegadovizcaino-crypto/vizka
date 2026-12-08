@@ -1,0 +1,88 @@
+{
+ "expedientes": [
+  {
+   "id": "E1",
+   "titulo": "Duchas y lavaojos",
+   "temario": "UD1 y UD2: a 15 m como máximo. UD6: radio de 10 m. UD5: llegar en menos de 10 s.",
+   "juego": "Cada cifra en su unidad, con ⚠. Pregunta al profesor cuál vale en el examen.",
+   "si": "mision:M1.1"
+  },
+  {
+   "id": "E2",
+   "titulo": "Rangos de conductividad",
+   "temario": "UD1: conductor, más de 10⁶ S/m; aislante, menos de 10^-10. UD2: 10⁴ y 10^-8.",
+   "juego": "La de la UD2, que es la más detallada: con los semiconductores en medio.",
+   "si": "mision:M2.5"
+  },
+  {
+   "id": "E3",
+   "titulo": "Giro de la fructosa",
+   "temario": "UD1: D-fructosa +13,5° y L-fructosa −66,5°. UD6: fructosa −92,4° y sacarosa +66,5°.",
+   "juego": "La de la UD6. La D-fructosa natural es levógira: unos −92°.",
+   "si": "mision:M6.3"
+  },
+  {
+   "id": "E4",
+   "titulo": "Factor de Van't Hoff",
+   "temario": "UD4 2.3: M real = M aparente / i.",
+   "juego": "La del temario, para el examen. En realidad, M real = i · M aparente. Sin cálculos con ella.",
+   "si": "mision:M4.2"
+  },
+  {
+   "id": "E5",
+   "titulo": "Descenso presión de vapor",
+   "temario": "UD4 1.1: ΔP/P° ≈ M·m/1000, «con M el peso molecular del soluto».",
+   "juego": "La del temario, para el examen. En realidad, M es la del disolvente. Sin cálculos con ella.",
+   "si": "mision:M4.1"
+  },
+  {
+   "id": "E6",
+   "titulo": "Erratas de viscosidad",
+   "temario": "UD5 3.4: «η = v/ρ». UD5 2.1: «velocidad de cizalla = µ·dv/dy».",
+   "juego": "Lo correcto, también en la UD5: ν = µ/ρ, η = ν·ρ y la velocidad de cizalla es dv/dy.",
+   "si": "mision:M5.2"
+  },
+  {
+   "id": "E7",
+   "titulo": "Ecuación de Vogel",
+   "temario": "UD5 1.2: log η = A + B/(T + C). UD5 2.4: ln µ = A + B/(T − C).",
+   "juego": "La de 2.4, la VFT real. En las preguntas: tiene 3 parámetros y necesita 3 puntos.",
+   "si": "mision:M5.2"
+  },
+  {
+   "id": "E8",
+   "titulo": "Condiciones normales",
+   "temario": "UD2 3.3: CNTP (IUPAC) a 0 °C y 1 atm; «STP moderno» a 25 °C y 1 bar.",
+   "juego": "La tabla del temario. En realidad, IUPAC usa 0 °C y 1 bar; 25 °C y 1 bar es la SATP.",
+   "si": "mision:M2.3"
+  },
+  {
+   "id": "E9",
+   "titulo": "Membranas del osmómetro",
+   "temario": "UD4 4.1: acetato, más de 1000 Da. UD4 5.2: celofán y acetato, los dos de más de 10.000.",
+   "juego": "Celofán para más de 10.000 Da. Acetato para moléculas más pequeñas: más de 1000 Da.",
+   "si": "mision:M4.4"
+  },
+  {
+   "id": "E10",
+   "titulo": "Densidad de un gas",
+   "temario": "UD2 3.3: ρN = ρ·(TN/T)·(P/PN).",
+   "juego": "Esos son los factores del volumen: para la densidad van al revés. En cálculos, ρ = P·M/(R·T).",
+   "si": "mision:M2.3"
+  },
+  {
+   "id": "E11",
+   "titulo": "Ejemplos que no cuadran",
+   "temario": "Metano, alúmina, polímero de María, ácido salicílico y aceite de Carlos: sus números fallan.",
+   "juego": "Ninguno sale en las preguntas de cálculo. Si los repasas en el temario, no te fíes de sus números.",
+   "si": "mision:M2.3"
+  },
+  {
+   "id": "E12",
+   "titulo": "Formazina al 100 %",
+   "temario": "UD6 4.4: la formazina al 100 % equivale a 400 NTU, y la escala va de 0,1 a 400 NTU.",
+   "juego": "La del temario, para el examen. En realidad, el patrón madre de formazina es de 4000 NTU.",
+   "si": "mision:M6.4"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "id": "sala_b4",
+ "nombre": "Banco 4 · el soluto misterioso",
+ "musica": "soluto",
+ "leyenda": {
+  ".": "suelo_b4",
+  "M": "muro",
+  "S": "salida",
+  "e": "estanteria_muro",
+  "x": "extintor_muro",
+  "l": "lavaojos_muro",
+  "b": "banco",
+  "A": "banco_matraces",
+  "B": "banco_crioscopo",
+  "C": "banco_ordenador",
+  "D": "banco_osmometro",
+  "E": "banco_manual",
+  "F": "banco_balanza",
+  "G": "banco_bano",
+  "H": "atril_auditoria",
+  "Z": "carpeta_lote"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMM",
+  "MMeeMMxMMMMMMMMMMlMMeeMM",
+  "M......................M",
+  "M......................M",
+  "M..bAb..bBb..bCb..bDb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..bEb..bFb..bGb..bAb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..bbb.......bZb..bHb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "MMMMMMMMMMMSSMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 11,
+  "y": 15,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "bea",
+   "personaje": "bea",
+   "x": 14,
+   "y": 14,
+   "dir": "izquierda",
+   "dialogos": [
+    {
+     "si": "!mision:M1.1",
+     "id": "bea_cerrado"
+    },
+    {
+     "si": "mision:M4.2&!flag:pista_4",
+     "id": "bea_pista"
+    },
+    {
+     "si": "flag:sello_4",
+     "id": "bea_fin"
+    },
+    {
+     "si": "!flag:b4_intro",
+     "id": "bea_intro"
+    },
+    {
+     "si": "mision:M4.5",
+     "id": "bea_p4"
+    },
+    {
+     "si": "mision:M4.4",
+     "id": "bea_m45"
+    },
+    {
+     "si": "mision:M4.3",
+     "id": "bea_m44"
+    },
+    {
+     "si": "mision:M4.2",
+     "id": "bea_m43"
+    },
+    {
+     "si": "mision:M4.1",
+     "id": "bea_m42"
+    },
+    {
+     "id": "bea_m41"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 4,
+   "y": 4,
+   "dialogo": "est_m41",
+   "marca": true,
+   "alternativa": {
+    "si": "!flag:b4_intro",
+    "dialogo": "est_cerrado_intro_b4"
+   }
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "dialogo": "est_m42",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M4.1",
+    "dialogo": "est_cerrado_m42"
+   }
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "dialogo": "est_m43",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M4.2",
+    "dialogo": "est_cerrado_m43"
+   }
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "dialogo": "est_m44",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M4.3",
+    "dialogo": "est_cerrado_m44"
+   }
+  },
+  {
+   "x": 4,
+   "y": 8,
+   "dialogo": "est_m45",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M4.4",
+    "dialogo": "est_cerrado_m45"
+   }
+  },
+  {
+   "x": 19,
+   "y": 12,
+   "dialogo": "est_p4",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M4.5",
+    "dialogo": "est_cerrado_p4"
+   }
+  },
+  {
+   "x": 14,
+   "y": 12,
+   "dialogo": "carpeta_b4",
+   "alternativa": {
+    "si": "!mision:M4.2",
+    "dialogo": "carpeta_b4_cerrada"
+   }
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 16,
+   "destino": {
+    "mapa": "lab_qc",
+    "x": 4,
+    "y": 16,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 12,
+   "y": 16,
+   "destino": {
+    "mapa": "lab_qc",
+    "x": 4,
+    "y": 16,
+    "dir": "arriba"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.3,
+  "misiones": [
+   "M4.1",
+   "M4.2",
+   "M4.3",
+   "M4.4",
+   "M4.5"
+  ]
+ }
+}

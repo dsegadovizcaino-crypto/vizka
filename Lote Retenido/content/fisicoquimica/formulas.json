@@ -1,0 +1,434 @@
+{
+ "formulas": [
+  {
+   "id": "f2-dens",
+   "unidad": 2,
+   "formula": "ρ = m / V",
+   "texto": "Densidad",
+   "preguntas": [
+    "UD1-5.1-001",
+    "UD1-5.1-004",
+    "UD2-1.1-003",
+    "UD2-1.2-004"
+   ]
+  },
+  {
+   "id": "f2-rel",
+   "unidad": 2,
+   "formula": "ρrel = ρ / ρagua",
+   "texto": "D. relativa",
+   "preguntas": [
+    "UD2-1.1-002",
+    "UD2-1.1-004"
+   ]
+  },
+  {
+   "id": "f2-gases",
+   "unidad": 2,
+   "formula": "P · V = n · R · T",
+   "texto": "Gas ideal",
+   "preguntas": [
+    "UD2-3.1-002",
+    "UD2-3.1-003",
+    "UD2-3.1-004"
+   ]
+  },
+  {
+   "id": "f2-gas",
+   "unidad": 2,
+   "formula": "ρ = P · M / (R · T)",
+   "texto": "Densidad gas",
+   "preguntas": [
+    "UD2-3.1-001",
+    "UD2-3.3-003"
+   ]
+  },
+  {
+   "id": "f2-ohm",
+   "unidad": 2,
+   "formula": "V = I · R",
+   "texto": "Ley de Ohm",
+   "preguntas": [
+    "UD2-5.1-001",
+    "UD2-5.1-002",
+    "UD2-5.1-003"
+   ]
+  },
+  {
+   "id": "f2-calor",
+   "unidad": 2,
+   "formula": "Q = m · c · ΔT",
+   "texto": "Calor",
+   "preguntas": [
+    "UD1-5.2-001",
+    "UD2-4.1-003",
+    "UD2-4.1-004",
+    "UD2-4.4-004"
+   ]
+  },
+  {
+   "id": "f3-cc",
+   "unidad": 3,
+   "formula": "pendiente = −ΔHvap/R",
+   "texto": "Clausius",
+   "preguntas": [
+    "UD3-1.1-004",
+    "UD3-1.1-005"
+   ]
+  },
+  {
+   "id": "f3-crio",
+   "unidad": 3,
+   "formula": "ΔTf = Kf · m · i",
+   "texto": "Desc. fusión",
+   "preguntas": [
+    "UD3-1.2-003"
+   ]
+  },
+  {
+   "id": "f3-sub",
+   "unidad": 3,
+   "formula": "ΔHsub > ΔHvap",
+   "texto": "Sublimación",
+   "preguntas": [
+    "UD3-1.3-002",
+    "UD3-3.1-003"
+   ]
+  },
+  {
+   "id": "f4-raoult",
+   "unidad": 4,
+   "formula": "PA = XA · P°A",
+   "texto": "Raoult",
+   "preguntas": [
+    "UD4-1.1-003",
+    "UD4-1.1-002"
+   ]
+  },
+  {
+   "id": "f4-dpv",
+   "unidad": 4,
+   "formula": "ΔP / P° = Xsoluto",
+   "texto": "Pres. vapor",
+   "preguntas": [
+    "UD4-1.1-002",
+    "UD4-1.1-004"
+   ]
+  },
+  {
+   "id": "f4-ebu",
+   "unidad": 4,
+   "formula": "ΔTe = Ke · m",
+   "texto": "Ebulloscopia",
+   "preguntas": [
+    "UD4-1.2-003",
+    "UD4-1.2-004",
+    "UD4-1.4-001"
+   ]
+  },
+  {
+   "id": "f4-crio",
+   "unidad": 4,
+   "formula": "ΔTc = Kc · m",
+   "texto": "Crioscopia",
+   "preguntas": [
+    "UD1-7.2-001",
+    "UD1-7.2-002",
+    "UD4-1.2-003",
+    "UD4-1.2-004"
+   ]
+  },
+  {
+   "id": "f4-pm",
+   "unidad": 4,
+   "formula": "M = K·gs·1000/(ΔT·gd)",
+   "texto": "Peso molec.",
+   "preguntas": [
+    "UD4-2.1-005",
+    "UD4-2.2-005",
+    "UD4-2.3-001",
+    "UD4-2.3-002",
+    "UD4-5.1-004"
+   ]
+  },
+  {
+   "id": "f4-osm",
+   "unidad": 4,
+   "formula": "π = C · R · T",
+   "texto": "Pres. osmót.",
+   "preguntas": [
+    "UD1-7.3-001",
+    "UD1-7.3-004",
+    "UD4-1.3-004",
+    "UD4-1.3-005",
+    "UD4-4.3-003",
+    "UD4-1.3-003",
+    "UD4-4.3-004"
+   ]
+  },
+  {
+   "id": "f4-pmo",
+   "unidad": 4,
+   "formula": "M = g·R·T / (π·V)",
+   "texto": "PM osmometría",
+   "preguntas": [
+    "UD4-4.3-001",
+    "UD4-4.3-002"
+   ]
+  },
+  {
+   "id": "f4-hid",
+   "unidad": 4,
+   "formula": "π = ρ · g · h",
+   "texto": "Altura osmót.",
+   "preguntas": [
+    "UD4-4.2-001"
+   ]
+  },
+  {
+   "id": "f5-cin",
+   "unidad": 5,
+   "formula": "ν = µ / ρ",
+   "texto": "V. cinemática",
+   "preguntas": [
+    "UD5-1.1-003",
+    "UD5-1.1-004",
+    "UD5-3.4-003",
+    "UD5-3.1-004"
+   ]
+  },
+  {
+   "id": "f5-newton",
+   "unidad": 5,
+   "formula": "τ = µ · dv/dy",
+   "texto": "Newton",
+   "preguntas": [
+    "UD5-2.1-003",
+    "UD5-2.1-004",
+    "UD5-1.1-005",
+    "UD5-2.1-005",
+    "UD5-3-001"
+   ]
+  },
+  {
+   "id": "f5-re",
+   "unidad": 5,
+   "formula": "Re = ρ · v · D / µ",
+   "texto": "Reynolds",
+   "preguntas": [
+    "UD5-2.3-002",
+    "UD5-2.3-001"
+   ]
+  },
+  {
+   "id": "f5-pois",
+   "unidad": 5,
+   "formula": "Q = π·r⁴·ΔP / (8·η·L)",
+   "texto": "Poiseuille",
+   "preguntas": [
+    "UD5-2.3-003",
+    "UD5-2-001",
+    "UD5-2.3-004"
+   ]
+  },
+  {
+   "id": "f5-cap",
+   "unidad": 5,
+   "formula": "ν = C · t",
+   "texto": "Capilar",
+   "preguntas": [
+    "UD5-3.1-003",
+    "UD5-3.1-004"
+   ]
+  },
+  {
+   "id": "f5-bola",
+   "unidad": 5,
+   "formula": "η = K · (ρs − ρl) · t",
+   "texto": "Caída de bola",
+   "preguntas": [
+    "UD5-3.2-003",
+    "UD5-3.2-004"
+   ]
+  },
+  {
+   "id": "f5-andrade",
+   "unidad": 5,
+   "formula": "µ = A · e^(B/T)",
+   "texto": "Andrade",
+   "preguntas": [
+    "UD5-2.4-002",
+    "UD5-1.2-003",
+    "UD5-1.2-004"
+   ]
+  },
+  {
+   "id": "f5-bingham",
+   "unidad": 5,
+   "formula": "τ = τ₀ + µp · dv/dy",
+   "texto": "Bingham",
+   "preguntas": [
+    "UD5-2.2-004"
+   ]
+  },
+  {
+   "id": "f5-laplace",
+   "unidad": 5,
+   "formula": "ΔP = 2γ / R",
+   "texto": "Laplace",
+   "preguntas": [
+    "UD5-1.3-002"
+   ]
+  },
+  {
+   "id": "f5-jurin",
+   "unidad": 5,
+   "formula": "h = 2γ·cosθ / (ρ·g·r)",
+   "texto": "Capilaridad",
+   "preguntas": [
+    "UD5-1.3-003",
+    "UD5-4.1-004"
+   ]
+  },
+  {
+   "id": "f5-placa",
+   "unidad": 5,
+   "formula": "γ = F / (P · cosθ)",
+   "texto": "Placa",
+   "preguntas": [
+    "UD5-4.1-002"
+   ]
+  },
+  {
+   "id": "f5-anillo",
+   "unidad": 5,
+   "formula": "γ = Fmax·f / (4πR)",
+   "texto": "Anillo",
+   "preguntas": [
+    "UD5-4.1-003",
+    "UD5-4-002"
+   ]
+  },
+  {
+   "id": "f6-n",
+   "unidad": 6,
+   "formula": "n = c / v",
+   "texto": "Índice refr.",
+   "preguntas": [
+    "UD6-1.4-003"
+   ]
+  },
+  {
+   "id": "f6-snell",
+   "unidad": 6,
+   "formula": "n₁·senθ₁ = n₂·senθ₂",
+   "texto": "Snell",
+   "preguntas": [
+    "UD6-1.3-003",
+    "UD6-1.3-004"
+   ]
+  },
+  {
+   "id": "f6-limite",
+   "unidad": 6,
+   "formula": "sen θc = n₂ / n₁",
+   "texto": "Ángulo límite",
+   "preguntas": [
+    "UD6-1.3-005"
+   ]
+  },
+  {
+   "id": "f6-brewster",
+   "unidad": 6,
+   "formula": "tan θB = n₂ / n₁",
+   "texto": "Brewster",
+   "preguntas": [
+    "UD6-1.2-004"
+   ]
+  },
+  {
+   "id": "f6-fresnel",
+   "unidad": 6,
+   "formula": "R = ((n − 1)/(n + 1))²",
+   "texto": "Reflectancia",
+   "preguntas": [
+    "UD6-1.2-003"
+   ]
+  },
+  {
+   "id": "f6-abbe",
+   "unidad": 6,
+   "formula": "V = (nD − 1)/(nF − nC)",
+   "texto": "N. de Abbe",
+   "preguntas": [
+    "UD6-1.4-004",
+    "UD6-1.4-002"
+   ]
+  },
+  {
+   "id": "f6-biot",
+   "unidad": 6,
+   "formula": "α = [α] · l · c",
+   "texto": "Biot",
+   "preguntas": [
+    "UD1-9.2-001",
+    "UD1-9.2-002",
+    "UD1-9.2-004",
+    "UD6-3.2-003",
+    "UD6-3.2-004",
+    "UD6-3.2-005",
+    "UD6-3.1-003",
+    "UD6-3.2-001"
+   ]
+  },
+  {
+   "id": "f6-T",
+   "unidad": 6,
+   "formula": "T = I / I₀",
+   "texto": "Transmitancia",
+   "preguntas": [
+    "UD6-4.2-002",
+    "UD6-4-001",
+    "UD6-4-002",
+    "UD6-4.2-003"
+   ]
+  },
+  {
+   "id": "f6-A",
+   "unidad": 6,
+   "formula": "A = −log T",
+   "texto": "Absorbancia",
+   "preguntas": [
+    "UD6-4.2-003",
+    "UD6-4.2-004"
+   ]
+  },
+  {
+   "id": "f6-ray",
+   "unidad": 6,
+   "formula": "I = k / λ⁴",
+   "texto": "Rayleigh",
+   "preguntas": [
+    "UD6-4.3-004"
+   ]
+  },
+  {
+   "id": "f6-onda",
+   "unidad": 6,
+   "formula": "c = λ · ν",
+   "texto": "Onda",
+   "preguntas": [
+    "UD6-1.1-004"
+   ]
+  },
+  {
+   "id": "f6-foton",
+   "unidad": 6,
+   "formula": "E = h · ν",
+   "texto": "Fotón",
+   "preguntas": [
+    "UD6-1.1-003"
+   ]
+  }
+ ]
+}

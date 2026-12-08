@@ -1,0 +1,551 @@
+{
+ "id": "lab_qc",
+ "nombre": "Recepción de Nexo QC",
+ "musica": "recepcion",
+ "leyenda": {
+  "1": "puerta_b1",
+  "2": "puerta_b2",
+  "3": "puerta_b3",
+  "4": "puerta_b4",
+  "5": "puerta_b5",
+  "6": "puerta_b6",
+  ".": "suelo_rec",
+  "M": "muro",
+  "W": "muro_rec",
+  "S": "salida_rec",
+  "m": "mostrador",
+  "p": "planta",
+  "s": "sofa",
+  "r": "camara_retenidos",
+  "v": "vitrina_sellos",
+  "i": "cuadro_iso",
+  "c": "reloj",
+  "d": "dispensador",
+  "a": "mesa_auditora",
+  "A": "alfombra_rec",
+  "e": "banco_espera",
+  "t": "papelera",
+  "x": "expositor",
+  "P": "pizarra_caso",
+  "E": "puerta_enac"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMMMMM",
+  "MMMMMMMMMMMMMMMMMMMMMMMMMMM",
+  "WWWW1WWWiWWWW2WWWcWPWW3WWvW",
+  "Mp..A....eet.A..ee....A...M",
+  "M...A........A........A...M",
+  "M.rrA........A........A..pM",
+  "M...A..x.....A.....x..A...M",
+  "M...A........A........A...M",
+  "M...A........A........A.aaM",
+  "S...A......mmmmm......A...M",
+  "SAAAAAAAAAAAAAAAAAAAAAAAAAE",
+  "M...A........A........A...M",
+  "M...A........A........A...M",
+  "M.ssA..x.....A.....x..A..dM",
+  "M...A........A........A...M",
+  "M...A........A........A...M",
+  "Mp..A....ee..A.tee....A.tpM",
+  "WWWW4WWWWWWWW5WWWWWWWW6WWWW",
+  "MMMMMMMMMMMMMMMMMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 1,
+  "y": 10,
+  "dir": "derecha"
+ },
+ "npcs": [
+  {
+   "id": "ferrer",
+   "personaje": "ferrer",
+   "x": 3,
+   "y": 10,
+   "dir": "izquierda",
+   "si": "!flag:qc_intro",
+   "dialogos": [
+    {
+     "si": "!flag:qc_intro",
+     "id": "ferrer_intro"
+    },
+    {
+     "id": "ferrer_rec"
+    }
+   ]
+  },
+  {
+   "id": "tubi",
+   "personaje": "tubi",
+   "x": 13,
+   "y": 8,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "flag:jefe_vencido",
+     "id": "tubi_fin"
+    },
+    {
+     "si": "flag:pista_1&flag:pista_2&flag:pista_3&flag:pista_4&flag:pista_5&flag:pista_6&!flag:caso_resuelto",
+     "id": "tubi_caso"
+    },
+    {
+     "id": "tubi_rec"
+    }
+   ]
+  },
+  {
+   "id": "montero",
+   "personaje": "montero",
+   "x": 23,
+   "y": 9,
+   "dir": "izquierda",
+   "dialogos": [
+    {
+     "si": "flag:caso_resuelto&!flag:montero_caso",
+     "id": "montero_caso"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_3&flag:sello_4&flag:sello_5&flag:sello_6",
+     "id": "montero_s123456"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_3&flag:sello_4&flag:sello_5",
+     "id": "montero_s12345"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_3&flag:sello_4&flag:sello_6",
+     "id": "montero_s12346"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_3&flag:sello_5&flag:sello_6",
+     "id": "montero_s12356"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_4&flag:sello_5&flag:sello_6",
+     "id": "montero_s12456"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_3&flag:sello_4&flag:sello_5&flag:sello_6",
+     "id": "montero_s13456"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_3&flag:sello_4&flag:sello_5&flag:sello_6",
+     "id": "montero_s23456"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_3&flag:sello_4",
+     "id": "montero_s1234"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_3&flag:sello_5",
+     "id": "montero_s1235"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_3&flag:sello_6",
+     "id": "montero_s1236"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_4&flag:sello_5",
+     "id": "montero_s1245"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_4&flag:sello_6",
+     "id": "montero_s1246"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_5&flag:sello_6",
+     "id": "montero_s1256"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_3&flag:sello_4&flag:sello_5",
+     "id": "montero_s1345"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_3&flag:sello_4&flag:sello_6",
+     "id": "montero_s1346"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_3&flag:sello_5&flag:sello_6",
+     "id": "montero_s1356"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_4&flag:sello_5&flag:sello_6",
+     "id": "montero_s1456"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_3&flag:sello_4&flag:sello_5",
+     "id": "montero_s2345"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_3&flag:sello_4&flag:sello_6",
+     "id": "montero_s2346"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_3&flag:sello_5&flag:sello_6",
+     "id": "montero_s2356"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_4&flag:sello_5&flag:sello_6",
+     "id": "montero_s2456"
+    },
+    {
+     "si": "flag:sello_3&flag:sello_4&flag:sello_5&flag:sello_6",
+     "id": "montero_s3456"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_3",
+     "id": "montero_s123"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_4",
+     "id": "montero_s124"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_5",
+     "id": "montero_s125"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2&flag:sello_6",
+     "id": "montero_s126"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_3&flag:sello_4",
+     "id": "montero_s134"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_3&flag:sello_5",
+     "id": "montero_s135"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_3&flag:sello_6",
+     "id": "montero_s136"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_4&flag:sello_5",
+     "id": "montero_s145"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_4&flag:sello_6",
+     "id": "montero_s146"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_5&flag:sello_6",
+     "id": "montero_s156"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_3&flag:sello_4",
+     "id": "montero_s234"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_3&flag:sello_5",
+     "id": "montero_s235"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_3&flag:sello_6",
+     "id": "montero_s236"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_4&flag:sello_5",
+     "id": "montero_s245"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_4&flag:sello_6",
+     "id": "montero_s246"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_5&flag:sello_6",
+     "id": "montero_s256"
+    },
+    {
+     "si": "flag:sello_3&flag:sello_4&flag:sello_5",
+     "id": "montero_s345"
+    },
+    {
+     "si": "flag:sello_3&flag:sello_4&flag:sello_6",
+     "id": "montero_s346"
+    },
+    {
+     "si": "flag:sello_3&flag:sello_5&flag:sello_6",
+     "id": "montero_s356"
+    },
+    {
+     "si": "flag:sello_4&flag:sello_5&flag:sello_6",
+     "id": "montero_s456"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_2",
+     "id": "montero_s12"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_3",
+     "id": "montero_s13"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_4",
+     "id": "montero_s14"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_5",
+     "id": "montero_s15"
+    },
+    {
+     "si": "flag:sello_1&flag:sello_6",
+     "id": "montero_s16"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_3",
+     "id": "montero_s23"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_4",
+     "id": "montero_s24"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_5",
+     "id": "montero_s25"
+    },
+    {
+     "si": "flag:sello_2&flag:sello_6",
+     "id": "montero_s26"
+    },
+    {
+     "si": "flag:sello_3&flag:sello_4",
+     "id": "montero_s34"
+    },
+    {
+     "si": "flag:sello_3&flag:sello_5",
+     "id": "montero_s35"
+    },
+    {
+     "si": "flag:sello_3&flag:sello_6",
+     "id": "montero_s36"
+    },
+    {
+     "si": "flag:sello_4&flag:sello_5",
+     "id": "montero_s45"
+    },
+    {
+     "si": "flag:sello_4&flag:sello_6",
+     "id": "montero_s46"
+    },
+    {
+     "si": "flag:sello_5&flag:sello_6",
+     "id": "montero_s56"
+    },
+    {
+     "si": "flag:sello_1",
+     "id": "montero_s1"
+    },
+    {
+     "si": "flag:sello_2",
+     "id": "montero_s2"
+    },
+    {
+     "si": "flag:sello_3",
+     "id": "montero_s3"
+    },
+    {
+     "si": "flag:sello_4",
+     "id": "montero_s4"
+    },
+    {
+     "si": "flag:sello_5",
+     "id": "montero_s5"
+    },
+    {
+     "si": "flag:sello_6",
+     "id": "montero_s6"
+    },
+    {
+     "si": "mision:M1.9",
+     "id": "montero_p1"
+    },
+    {
+     "id": "montero_qc"
+    }
+   ],
+   "si": "!flag:enac_intro"
+  }
+ ],
+ "carteles": [
+  {
+   "x": 13,
+   "y": 9,
+   "dialogo": "tubi_rec"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "dialogo": "qc_tablon"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "dialogo": "qc_archivo",
+   "alternativa": {
+    "si": "flag:jefe_vencido",
+    "dialogo": "qc_archivo_liberado"
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "dialogo": "qc_archivo",
+   "alternativa": {
+    "si": "flag:jefe_vencido",
+    "dialogo": "qc_archivo_liberado"
+   }
+  },
+  {
+   "x": 25,
+   "y": 2,
+   "dialogo": "qc_vitrina",
+   "alternativa": {
+    "si": "flag:jefe_vencido",
+    "dialogo": "qc_vitrina_fin"
+   }
+  },
+  {
+   "x": 19,
+   "y": 2,
+   "dialogo": "qc_caso",
+   "marca": true
+  }
+ ],
+ "puertas": [
+  {
+   "x": 0,
+   "y": 9,
+   "dialogo": "qc_salida",
+   "alternativa": {
+    "si": "flag:jefe_vencido",
+    "dialogo": "qc_salida_fin"
+   }
+  },
+  {
+   "x": 0,
+   "y": 10,
+   "dialogo": "qc_salida",
+   "alternativa": {
+    "si": "flag:jefe_vencido",
+    "dialogo": "qc_salida_fin"
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "si": "flag:qc_intro",
+   "dialogo": "b_cerrado_intro",
+   "destino": {
+    "mapa": "sala_b1",
+    "x": 11,
+    "y": 15,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "si": "mision:M1.1",
+   "dialogo": "b_cerrado",
+   "destino": {
+    "mapa": "sala_b2",
+    "x": 11,
+    "y": 15,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 22,
+   "y": 2,
+   "si": "mision:M1.1",
+   "dialogo": "b_cerrado",
+   "destino": {
+    "mapa": "sala_b3",
+    "x": 11,
+    "y": 15,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 4,
+   "y": 17,
+   "si": "mision:M1.1",
+   "dialogo": "b_cerrado",
+   "destino": {
+    "mapa": "sala_b4",
+    "x": 11,
+    "y": 15,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 13,
+   "y": 17,
+   "si": "mision:M1.1",
+   "dialogo": "b_cerrado",
+   "destino": {
+    "mapa": "sala_b5",
+    "x": 11,
+    "y": 15,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 22,
+   "y": 17,
+   "si": "mision:M1.1",
+   "dialogo": "b_cerrado",
+   "destino": {
+    "mapa": "sala_b6",
+    "x": 11,
+    "y": 15,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 26,
+   "y": 10,
+   "si": "flag:sello_1&flag:sello_2&flag:sello_3&flag:sello_4&flag:sello_5&flag:sello_6",
+   "dialogo": "enac_cerrado",
+   "destino": {
+    "mapa": "sala_enac",
+    "x": 1,
+    "y": 8,
+    "dir": "derecha"
+   }
+  }
+ ],
+ "etiquetas": [
+  {
+   "x": 4.5,
+   "y": 1,
+   "texto": "B1 ORDEN"
+  },
+  {
+   "x": 13.5,
+   "y": 1,
+   "texto": "B2 MATERIALES"
+  },
+  {
+   "x": 22.5,
+   "y": 1,
+   "texto": "B3 SUBLIMAR"
+  },
+  {
+   "x": 4.5,
+   "y": 18,
+   "texto": "B4 SOLUTO"
+  },
+  {
+   "x": 13.5,
+   "y": 18,
+   "texto": "B5 DETERGENTE"
+  },
+  {
+   "x": 22.5,
+   "y": 18,
+   "texto": "B6 JARABE"
+  }
+ ]
+}

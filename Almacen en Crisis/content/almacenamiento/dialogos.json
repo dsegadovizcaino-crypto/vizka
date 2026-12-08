@@ -1,0 +1,2634 @@
+{
+  "personajes": {
+    "ruiz": {
+      "nombre": "Dra. Ruiz",
+      "apariencia": {
+        "piel": "#e8b48a",
+        "pelo": "#9a9aa8",
+        "peloLargo": true,
+        "ropa": "#f4f4f4",
+        "pantalon": "#4a3a5a"
+      }
+    },
+    "tubi": {
+      "nombre": "Tubi",
+      "apariencia": {
+        "plantilla": "tubo",
+        "liquido": "#4fd17a"
+      }
+    },
+    "valdes": {
+      "nombre": "Insp. Valdés",
+      "apariencia": {
+        "piel": "#d9a57a",
+        "pelo": "#2a2a2a",
+        "ropa": "#3a4250",
+        "pantalon": "#2a2f3a",
+        "gafas": false
+      }
+    },
+    "aurelio": {
+      "nombre": "Don Aurelio",
+      "apariencia": {
+        "piel": "#e8c09a",
+        "pelo": "#e8e8ee",
+        "ropa": "#6a4a32",
+        "pantalon": "#3a3a48",
+        "gafas": true
+      }
+    },
+    "marta": {
+      "nombre": "Marta",
+      "apariencia": {
+        "piel": "#c98a5e",
+        "pelo": "#4a2a1a",
+        "peloLargo": true,
+        "ropa": "#e88a2e",
+        "pantalon": "#2a3a5a"
+      }
+    },
+    "hugo": {
+      "nombre": "Hugo",
+      "apariencia": {
+        "piel": "#f0c8a0",
+        "pelo": "#c8642a",
+        "ropa": "#f4f4f4",
+        "pantalon": "#2e7a4a",
+        "gafas": true
+      }
+    },
+    "lucia": {
+      "nombre": "Lucía",
+      "apariencia": {
+        "piel": "#f0c0a0",
+        "pelo": "#2a1a1a",
+        "peloLargo": true,
+        "ropa": "#2e9e5b",
+        "pantalon": "#3a3a48",
+        "gafas": true
+      }
+    },
+    "rafa": {
+      "nombre": "Rafa",
+      "apariencia": {
+        "piel": "#d9a070",
+        "pelo": "#3a2a1a",
+        "ropa": "#e8a02e",
+        "pantalon": "#3a4a6a"
+      }
+    },
+    "sergio": {
+      "nombre": "Sergio",
+      "apariencia": {
+        "piel": "#e8b48a",
+        "pelo": "#1a1a1a",
+        "ropa": "#3a4a6a",
+        "pantalon": "#2a2a38",
+        "gafas": true
+      }
+    },
+    "carmen": {
+      "nombre": "Carmen",
+      "apariencia": {
+        "piel": "#c89070",
+        "pelo": "#6a3a2a",
+        "peloLargo": true,
+        "ropa": "#e8e0d0",
+        "pantalon": "#2e6a4a"
+      }
+    }
+  },
+  "dialogos": {
+    "ruiz_intro": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Hola, {nombre}! Soy la Dra. Elena Ruiz, jefa del laboratorio. Bienvenid{o/a} a Laboratorios Nexo."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Te seré sincera: el almacén es un desastre. Productos incompatibles juntos, armarios sin ventilación, papeles perdidos..."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Dentro de 30 días llega el Inspector Valdés a hacer la auditoría ISO 17025. Si no la pasamos, nos cierran."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Cada edificio del complejo es una parte del problema. Arreglarlos todos es la única forma de salvar el laboratorio."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Mira cómo ha quedado el laboratorio: destrozado. Vamos a ordenarlo juntos."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Yo lo hago una vez, luego tú. Si fallas, no pasa nada: Tubi te explica. ¿Empezamos?"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "flag:ruiz_presentada,mision:M0"
+          },
+          {
+            "texto": "Ahora no",
+            "accion": "flag:ruiz_presentada"
+          }
+        ]
+      }
+    },
+    "ruiz_reto": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¿Seguimos ordenando el laboratorio? Primero practicas y después te hago la prueba."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M0"
+          },
+          {
+            "texto": "Practicar todo otra vez",
+            "accion": "practica:M0"
+          },
+          {
+            "texto": "Todavía no"
+          }
+        ]
+      }
+    },
+    "ruiz_despues": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Buen trabajo, {nombre}! Ya conoces lo básico de las instalaciones."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Te abro el Almacén Principal: la Zona 1, el edificio azul que tengo detrás. Está hecho un caos y hay que dejarlo conforme a la norma."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Dentro te esperan Don Aurelio, nuestro archivero, y Marta, la técnica de prevención. Yo también estaré allí."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Y cada noche, haz el Turno de noche: te pondrá las preguntas que más necesitas repasar."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Turno de noche",
+            "accion": "turno-noche"
+          },
+          {
+            "texto": "Repetir la prueba",
+            "accion": "mision:M0"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M0"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "¡Gracias!"
+          }
+        ]
+      }
+    },
+    "tubi": {
+      "lineas": [
+        {
+          "quien": "tubi",
+          "texto": "¡Hola! Soy Tubi, tu tubo de ensayo de confianza."
+        },
+        {
+          "quien": "tubi",
+          "texto": "Muévete con las flechas. Para hablar o leer, mira hacia algo y pulsa A (tecla Z o Intro)."
+        },
+        {
+          "quien": "tubi",
+          "texto": "Con B (tecla X o Esc) abres el menú: ahí están la Ficha del técnico, el Manual del técnico y el Turno de noche."
+        },
+        {
+          "quien": "tubi",
+          "texto": "Aquí se aprende haciendo: primero practicas sin perder nada, y solo después vienen las preguntas."
+        },
+        {
+          "quien": "tubi",
+          "texto": "En las preguntas, si te atascas, pulsa B y quito dos opciones malas. Cuesta 1 moneda de presupuesto."
+        },
+        {
+          "quien": "tubi",
+          "texto": "¡Ve a ver a la Dra. Ruiz! Está junto al Almacén Principal, abajo a la izquierda."
+        }
+      ]
+    },
+    "valdes": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Inspector Valdés, auditor ISO 17025."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Volveré cuando cada zona tenga su Sello de Conformidad. Y revisaré hasta la última etiqueta."
+        }
+      ]
+    },
+    "cartel_pas": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "CARTEL DE SEGURIDAD\nAnte una emergencia, PAS: Proteger, Avisar y Socorrer. En ese orden."
+        }
+      ]
+    },
+    "cartel_inflamables": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "CARTEL DE SEGURIDAD\nInflamables (H222 a H225): por norma general, no más de 50 L en el laboratorio..."
+        },
+        {
+          "quien": "narrador",
+          "texto": "...salvo que se guarden en armarios de seguridad tipo 90."
+        }
+      ]
+    },
+    "cartel_salas": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "CARTEL DE SEGURIDAD\nSala interior: rodeada por el edificio, sin paredes al exterior."
+        },
+        {
+          "quien": "narrador",
+          "texto": "Sala aneja: dentro del edificio, con al menos una pared al exterior. Sala separada: edificio independiente."
+        }
+      ]
+    },
+    "puerta_z1": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "ZONA 1 · Almacén Principal.\nLa puerta está cerrada con llave."
+        },
+        {
+          "quien": "narrador",
+          "texto": "La Dra. Ruiz tiene la llave. Habla primero con ella."
+        }
+      ]
+    },
+    "puerta_z2": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "ZONA 2 · Sala de Clasificación.\nCerrada: necesitas el Sello de Instalaciones."
+        }
+      ]
+    },
+    "puerta_z3": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "ZONA 3 · Muelle de Carga.\nCerrada: necesitas el Sello de Clasificación."
+        }
+      ]
+    },
+    "puerta_z4": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "ZONA 4 · Oficina de Stock.\nCerrada: necesitas el Sello de Logística."
+        }
+      ]
+    },
+    "puerta_z5": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "ZONA 5 · Taller de Envasado.\nCerrada: necesitas el Sello de Gestión."
+        }
+      ]
+    },
+    "puerta_torre": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "TORRE DE AUDITORÍA.\nSolo se abre con los 5 Sellos de Conformidad."
+        }
+      ]
+    },
+    "puerta_tienda": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "TIENDA DE EPI.\nUn cartel dice: «Volvemos pronto»."
+        }
+      ]
+    },
+    "puerta_z2_sello": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "ZONA 2 · Sala de Clasificación.\n¡Ya tienes el Sello de Instalaciones!"
+        },
+        {
+          "quien": "narrador",
+          "texto": "(Esta zona se construye en la Fase 3.)"
+        }
+      ]
+    },
+    "ruiz_z1_empieza": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Bienvenid{o/a} al Almacén Principal. Está a oscuras y hecho un desastre, ¿lo ves?"
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Cada misión que superes pondrá orden y luz aquí dentro."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Empieza por Don Aurelio, en el archivo de arriba a la izquierda. Después, Marta te enseñará a inspeccionar."
+        }
+      ]
+    },
+    "ruiz_reto_m13": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Siguiente encargo: los Planos de Salas. Interior, aneja, separada... y qué sala necesita cada producto según su peligro."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Yo lo hago una vez y luego tú. Después, la prueba."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M1.3"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M1.3"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "ruiz_reto_m14": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Ahora, Modo Obra: cómo se construye un almacén químico. Estructura, fuego, luz, temperatura y humedad."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Atent{o/a} a las cifras: salen mucho en los exámenes."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M1.4"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M1.4"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "ruiz_reto_m15": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Toca El Plano del Flujo: las áreas del almacén, desde que llega un producto hasta que sale."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Recepción, cuarentena, mezcla, muestras... Practicas y luego te pregunto."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M1.5"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M1.5"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "ruiz_ve_marta": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "La distribución ya está clara. Ahora Marta te espera para la Reorganización Total."
+        }
+      ]
+    },
+    "ruiz_reto_m17": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Último encargo: El Catálogo de Armarios. Estanterías, vitrinas y cada tipo de armario de seguridad."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M1.7"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M1.7"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "ruiz_ve_valdes": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Lo has conseguido! Has puesto en orden todo el almacén."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "El Inspector Valdés ha venido a hacer la pre-auditoría. Está junto a la mesa, a la izquierda. ¡Suerte!"
+        }
+      ]
+    },
+    "ruiz_z1_fin": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Tenemos el Sello de Instalaciones! Estoy muy orgullosa de ti, {nombre}."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Sigue con el Turno de noche cada día: así no se te olvida nada."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Turno de noche",
+            "accion": "turno-noche"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "¡Gracias!"
+          }
+        ]
+      }
+    },
+    "aurelio_reto": {
+      "lineas": [
+        {
+          "quien": "aurelio",
+          "texto": "Ejem. Soy Aurelio, archivero de este laboratorio desde hace treinta y un años."
+        },
+        {
+          "quien": "aurelio",
+          "texto": "Aquí nadie toca un bidón sin saber qué norma lo regula: reales decretos, ITC, la Ley de Prevención..."
+        },
+        {
+          "quien": "aurelio",
+          "texto": "Yo lo coloco una vez y luego tú. Si apruebas, mi archivo será tuyo."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M1.1"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M1.1"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "aurelio_despues": {
+      "lineas": [
+        {
+          "quien": "aurelio",
+          "texto": "Bien, bien. Ya sabes que el APQ es el RD 656/2017 y que tiene 11 ITC."
+        },
+        {
+          "quien": "aurelio",
+          "texto": "Vuelve cuando quieras repasar: mi archivo es tu archivo."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir la misión",
+            "accion": "mision:M1.1"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "marta_espera": {
+      "lineas": [
+        {
+          "quien": "marta",
+          "texto": "¡Hola! Soy Marta, técnica de prevención."
+        },
+        {
+          "quien": "marta",
+          "texto": "Antes de inspeccionar nada, aprende las normas con Don Aurelio, en el archivo."
+        }
+      ]
+    },
+    "marta_ronda": {
+      "lineas": [
+        {
+          "quien": "marta",
+          "texto": "Toca la Ronda de Inspección, {nombre}."
+        },
+        {
+          "quien": "marta",
+          "texto": "En este almacén hay 8 fallos de seguridad. Te los he marcado con una «?»."
+        },
+        {
+          "quien": "marta",
+          "texto": "Ponte delante de cada uno y pulsa A para examinarlo. Cuando los tengas todos, vuelve conmigo."
+        }
+      ]
+    },
+    "marta_reto_m12": {
+      "lineas": [
+        {
+          "quien": "marta",
+          "texto": "¡Has encontrado los 8 fallos! Buen ojo."
+        },
+        {
+          "quien": "marta",
+          "texto": "Ahora a practicar: riesgos, ventilación, PAS y revisiones. Después, la prueba."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M1.2"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M1.2"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "marta_espera_m16": {
+      "lineas": [
+        {
+          "quien": "marta",
+          "texto": "Buen trabajo con la ronda. La Dra. Ruiz tiene más encargos para ti."
+        },
+        {
+          "quien": "marta",
+          "texto": "Vuelve conmigo cuando hayas organizado las áreas del almacén."
+        }
+      ]
+    },
+    "marta_reto_m16": {
+      "lineas": [
+        {
+          "quien": "marta",
+          "texto": "Hora de la Reorganización Total: cómo colocar los productos, buenas prácticas y qué hacer en una emergencia."
+        },
+        {
+          "quien": "marta",
+          "texto": "Primero practicas, después la prueba."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M1.6"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M1.6"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "marta_despues": {
+      "lineas": [
+        {
+          "quien": "marta",
+          "texto": "¡Este almacén ya parece otro!"
+        },
+        {
+          "quien": "marta",
+          "texto": "Recuerda: duchas y lavaojos, al menos una vez por semana."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir la ronda",
+            "accion": "mision:M1.2"
+          },
+          {
+            "texto": "Repetir la reorganización",
+            "accion": "mision:M1.6"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "valdes_reto_p1": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Inspector Valdés. Vengo a comprobar si estas instalaciones cumplen."
+        },
+        {
+          "quien": "valdes",
+          "texto": "15 preguntas de toda la UD1, sin matraces. Necesita un 70 % de aciertos para el Sello de Instalaciones."
+        },
+        {
+          "quien": "valdes",
+          "texto": "¿Empezamos?"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Adelante!",
+            "accion": "mision:P1"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Todavía no"
+          }
+        ]
+      }
+    },
+    "valdes_sello_1": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Instalaciones conformes. Aquí tiene su Sello de Instalaciones."
+        },
+        {
+          "quien": "valdes",
+          "texto": "No se confíe: en la auditoría final preguntaré de todo."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir la pre-auditoría",
+            "accion": "mision:P1"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "fallo_extintor": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "FALLO: extintor tapado por cajas.\nExtintores, duchas y lavaojos tienen que estar accesibles, sin obstáculos y señalizados."
+        }
+      ]
+    },
+    "fallo_senal": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "FALLO: la señal de acceso restringido está rota.\nAl almacén solo entra personal autorizado, y la señal tiene que verse bien."
+        }
+      ]
+    },
+    "fallo_balda": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "FALLO: disolventes inflamables en la balda más alta.\nLo pesado y los líquidos van abajo: nunca por encima de los ojos."
+        }
+      ]
+    },
+    "fallo_armario": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "FALLO: armario de inflamables sin ventilación.\nCon disolventes volátiles los vapores se acumulan: hay que revisar su ventilación."
+        }
+      ]
+    },
+    "fallo_frigo": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "FALLO: frigorífico DOMÉSTICO con reactivos inflamables.\nProhibido: sus piezas eléctricas pueden hacer chispas. Tiene que ser antideflagrante o de seguridad aumentada."
+        }
+      ]
+    },
+    "fallo_bocadillo": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "FALLO: un bocadillo y una lata en la mesa.\nEn el laboratorio y en el almacén está prohibido comer, beber o fumar."
+        }
+      ]
+    },
+    "fallo_trasvase": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "FALLO: alguien ha trasvasado disolvente aquí mismo.\nTrasvases y mezclas nunca en la zona de almacenamiento: en zonas adecuadas y con EPI."
+        }
+      ]
+    },
+    "fallo_salida": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "FALLO: la salida de emergencia está bloqueada por una caja.\nLas salidas de emergencia tienen que estar siempre despejadas."
+        }
+      ]
+    },
+    "ruiz_z2_empieza": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Bienvenido a la Sala de Clasificación, {nombre}. Mira qué caos: ácidos junto a bases, inflamables al lado de oxidantes..."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Estamos ampliando microbiología y toxicología, y así no podemos seguir. Hay que reorganizarlo todo."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Primero, los Sistemas de Orden: cómo se clasifican los reactivos, el código de colores y los códigos como AC15-B3."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Primero practicas y luego te pregunto."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M2.1"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M2.1"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "ruiz_reto_m22": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Bien! Ahora, los Niveles de Peligro: las categorías del GHS, cuánto cabe en cada armario y qué EPI hace falta."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Un aviso: en el GHS el número 1 es el MÁS peligroso. Que no te engañe."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M2.2"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M2.2"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "ruiz_ronda_z2": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Antes de seguir, una ronda por las estanterías. Hay 6 parejas de productos que NUNCA deberían estar juntas."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Te las he marcado con una «?». Examina cada una con A y vuelve conmigo cuando las tengas todas."
+        }
+      ]
+    },
+    "ruiz_reto_m23": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¿Has visto qué peligro? Un poco de calor y ese estante sería una fábrica de gases tóxicos."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Vamos al Laboratorio de Reacciones: las incompatibilidades químicas."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M2.3"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M2.3"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "ruiz_ve_hugo": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Los productos químicos ya están en su sitio. Ahora le toca a la parte biológica."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Hugo, nuestro microbiólogo, te espera junto a la cámara de bioseguridad, a la derecha."
+        }
+      ]
+    },
+    "ruiz_ve_valdes_2": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡La sala está irreconocible! Clasificada, separada y segura."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "El Inspector Valdés ha llegado para la pre-auditoría. Está junto a la puerta. ¡Tú puedes!"
+        }
+      ]
+    },
+    "ruiz_z2_fin": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Sello de Clasificación conseguido, {nombre}! Dos de cinco."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Repasa con el Turno de noche. Y ya puedes entrar en la Zona 3: puerta de arriba a la derecha del patio."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Turno de noche",
+            "accion": "turno-noche"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "¡Gracias!"
+          }
+        ]
+      }
+    },
+    "hugo_espera": {
+      "lineas": [
+        {
+          "quien": "hugo",
+          "texto": "Hola, soy Hugo, de microbiología. Cuando acabes con los químicos, ven a verme."
+        },
+        {
+          "quien": "hugo",
+          "texto": "Aquí dentro hay bichos que no perdonan un descuido."
+        }
+      ]
+    },
+    "hugo_reto": {
+      "lineas": [
+        {
+          "quien": "hugo",
+          "texto": "¡Por fin! Tengo viales y muestras sin clasificar. ¿Sabes en qué nevera va cada uno?"
+        },
+        {
+          "quien": "hugo",
+          "texto": "Grupos de riesgo 1 a 4, temperaturas de -196 °C a 8 °C, y códigos de muestra como 23-05-AG-001-R4."
+        },
+        {
+          "quien": "hugo",
+          "texto": "Yo lo hago una vez y luego tú. Después, la prueba."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M2.4"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M2.4"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "hugo_despues": {
+      "lineas": [
+        {
+          "quien": "hugo",
+          "texto": "Recuerda: hepatitis B, grupo 2; hepatitis C, grupo 3. Ébola, grupo 4 y a -70 °C o en nitrógeno líquido."
+        },
+        {
+          "quien": "hugo",
+          "texto": "Vuelve cuando quieras repasar."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir la misión",
+            "accion": "mision:M2.4"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "valdes_reto_p2": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Inspector Valdés. Esta vez reviso la clasificación de productos."
+        },
+        {
+          "quien": "valdes",
+          "texto": "12 preguntas de toda la UD2, sin matraces. Necesita un 70 % para el Sello de Clasificación."
+        },
+        {
+          "quien": "valdes",
+          "texto": "¿Empezamos?"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Adelante!",
+            "accion": "mision:P2"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Todavía no"
+          }
+        ]
+      }
+    },
+    "valdes_sello_2": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Clasificación conforme. Aquí tiene su Sello de Clasificación."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Le recuerdo que en la UD4 los colores son otros. No los mezcle en el examen."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir la pre-auditoría",
+            "accion": "mision:P2"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "mezcla_acido_base": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "PELIGRO: ácido nítrico junto a hidróxido de sodio.\nÁcido + base: reacción rápida, mucho calor y vapores. Van en armarios DISTINTOS."
+        }
+      ]
+    },
+    "mezcla_oxidante_papel": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "PELIGRO: permanganato potásico sobre un montón de papeles.\nUn oxidante con materia orgánica puede arder solo. Lejos de reductores y orgánicos."
+        }
+      ]
+    },
+    "mezcla_inflamable_oxidante": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "PELIGRO: botellas de etanol junto a agua oxigenada.\nInflamable + comburente (oxidante): riesgo grave de incendio."
+        }
+      ]
+    },
+    "mezcla_cianuro_acido": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "PELIGRO: cianuro potásico al lado de ácido clorhídrico.\nCianuro + ácido = ácido cianhídrico (HCN), un gas mortal."
+        }
+      ]
+    },
+    "mezcla_cloroformo_plastico": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "PELIGRO: cloroformo en garrafa de plástico, junto a una base fuerte.\nHalogenados: en vidrio o acero inoxidable. Con bases o metales pueden dar fosgeno."
+        }
+      ]
+    },
+    "mezcla_sulfuro_acido": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "PELIGRO: sulfuro de sodio junto a ácido sulfúrico.\nSulfuro + ácido = sulfuro de hidrógeno (H2S), un gas tóxico."
+        }
+      ]
+    },
+    "cartel_colores_ud2": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "CÓDIGO DE COLORES (UD2)\nRojo: inflamables · Azul: salud\nAmarillo: oxidantes · Blanco: corrosivos · Verde: bajo riesgo"
+        }
+      ]
+    },
+    "cartel_camara": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "CÁMARA DE BIOSEGURIDAD\nAcceso restringido. Solo personal autorizado con identificación."
+        }
+      ]
+    },
+    "cartel_campana": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "CAMPANA EXTRACTORA\nCarcinógenos y mutágenos: velocidad de captura de más de 0,5 m/s."
+        }
+      ]
+    },
+    "ruiz_z3_empieza": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Bienvenid{o/a} al Muelle de Carga, {nombre}. Aquí entra y sale todo: 15-20 envíos al día y unos 30 lotes de salida."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Hay pedidos que no cuadran y papeles que faltan. Y Valdés vendrá a mirar la trazabilidad con lupa."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Lucía, de calidad, te espera en la mesa de revisión."
+        }
+      ]
+    },
+    "ruiz_z3_sigue": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Lucía te guía con las llegadas y los papeles. Rafa, el transportista, con los envíos."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Si te atascas, practica otra vez: equivocarse ahí no cuesta matraces."
+        }
+      ]
+    },
+    "ruiz_z3_fin": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Sello de Logística, {nombre}! Tres de cinco."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Repasa con el Turno de noche. Ya puedes entrar en la Oficina de Stock: puerta de abajo a la derecha del patio."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Turno de noche",
+            "accion": "turno-noche"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "¡Gracias!"
+          }
+        ]
+      }
+    },
+    "lucia_ronda": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "Hola, soy Lucía, responsable de calidad. Rafa acaba de descargar y algo huele raro."
+        },
+        {
+          "quien": "lucia",
+          "texto": "He marcado con «?» 5 bultos. Inspecciónalos con A y vuelve a contarme qué has visto."
+        }
+      ]
+    },
+    "lucia_reto_m31": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "¿Lo ves? Humedad, cajas que faltan, etiquetas sin lote, una fuga... Así no entra nada."
+        },
+        {
+          "quien": "lucia",
+          "texto": "Vamos con el Control de Llegadas: yo lo hago una vez y luego tú. Después, la prueba."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M3.1"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M3.1"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "lucia_reto_m32": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "Ahora, La Oficina de Papeles: albarán, certificado de análisis, FDS y registro de entrada."
+        },
+        {
+          "quien": "lucia",
+          "texto": "Sin papeles completos, aquí no entra ni un frasco."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M3.2"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M3.2"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "lucia_ve_rafa": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "Las entradas ya están bajo control. Ahora toca lo que sale."
+        },
+        {
+          "quien": "lucia",
+          "texto": "Rafa espera junto al camión de SALIDA, a la derecha. Tiene prisa, como siempre."
+        }
+      ]
+    },
+    "lucia_reto_m34": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "Último encargo: El Escáner. Alfanuméricos, códigos de barras, QR y RFID."
+        },
+        {
+          "quien": "lucia",
+          "texto": "Te enseño a elegir cada uno y a cazar los códigos mal hechos."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M3.4"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M3.4"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "lucia_despues": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "Recuerda: sin pictograma no significa sin riesgo. Y el código, de 6 a 8 caracteres en mayúsculas."
+        },
+        {
+          "quien": "lucia",
+          "texto": "Vuelve cuando quieras practicar."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir M3.1",
+            "accion": "mision:M3.1"
+          },
+          {
+            "texto": "Repetir M3.2",
+            "accion": "mision:M3.2"
+          },
+          {
+            "texto": "Repetir M3.4",
+            "accion": "mision:M3.4"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "rafa_espera": {
+      "lineas": [
+        {
+          "quien": "rafa",
+          "texto": "¡Buenas! Soy Rafa. Traigo y llevo de todo, siempre con prisa."
+        },
+        {
+          "quien": "rafa",
+          "texto": "Cuando Lucía acabe contigo, ven a verme, que tengo un envío por preparar."
+        }
+      ]
+    },
+    "rafa_reto_m33": {
+      "lineas": [
+        {
+          "quien": "rafa",
+          "texto": "¡Por fin! Necesito el pedido listo: embalado, con sus papeles y bien etiquetado."
+        },
+        {
+          "quien": "rafa",
+          "texto": "Y no me lo llevo hasta que alguien competente firme la salida. Normas son normas."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡A embalar!",
+            "accion": "mision:M3.3"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M3.3"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "rafa_despues": {
+      "lineas": [
+        {
+          "quien": "rafa",
+          "texto": "Inflamable, envase UN. Tóxico, doble protección. ¡Ya hablas como un transportista!"
+        },
+        {
+          "quien": "rafa",
+          "texto": "Nos vemos en el próximo envío."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir M3.3",
+            "accion": "mision:M3.3"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "valdes_reto_p3": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Inspector Valdés. Vengo a revisar la recepción y la expedición."
+        },
+        {
+          "quien": "valdes",
+          "texto": "12 preguntas de la UD3, sin matraces. Necesita un 70 % para el Sello de Logística."
+        },
+        {
+          "quien": "valdes",
+          "texto": "¿Empezamos?"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Adelante!",
+            "accion": "mision:P3"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Todavía no"
+          }
+        ]
+      }
+    },
+    "valdes_sello_3": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Recepción y expedición conformes. Aquí tiene su Sello de Logística."
+        },
+        {
+          "quien": "valdes",
+          "texto": "La trazabilidad empieza en este muelle. No lo olvide."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir la pre-auditoría",
+            "accion": "mision:P3"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "bulto_humedad": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Caja con manchas de humedad y el cartón blando.\nInspección visual: humedad, roturas o deformaciones = incidencia."
+        }
+      ]
+    },
+    "bulto_conteo": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "El albarán dice 12 frascos. En el palé hay 10.\nSe cuenta y se compara siempre con el albarán."
+        }
+      ]
+    },
+    "bulto_etiqueta": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Etiqueta sin número de lote ni caducidad.\nLa etiqueta debe ser completa: lote, caducidad, composición y avisos."
+        }
+      ]
+    },
+    "bulto_fuga": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Un garrafón de ácido gotea.\nEPI puesto, contener, neutralizar con bicarbonato y separar."
+        }
+      ]
+    },
+    "bulto_golpe": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Caja aplastada por un lado.\nDeformación: se anota la incidencia antes de aceptar nada."
+        }
+      ]
+    },
+    "cartel_recepcion": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "RECEPCIÓN\n1 Preparar · 2 Inspeccionar · 3 Contar\n4 Etiqueta · 5 Registrar"
+        }
+      ]
+    },
+    "cartel_codigos": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "CÓDIGOS\nInterno: 6-8 caracteres, en MAYÚSCULAS.\nBarras: zona de silencio de 3 mm."
+        }
+      ]
+    },
+    "cartel_cuarentena": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "CUARENTENA\nProducto no conforme: separado e identificado\nhasta resolver la incidencia."
+        }
+      ]
+    },
+    "ruiz_z4_empieza": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Esta es la Oficina de Stock, {nombre}. El laboratorio de análisis clínicos ha crecido... y el almacén no."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Incompatibles juntos, sin señales, sin control de temperatura y un inventario a mano."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Lucía te espera junto a las baldas. Sergio, el informático, en el ordenador."
+        }
+      ]
+    },
+    "ruiz_z4_sigue": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Lucía te enseña colores, clima y señales. Sergio, el inventario y la informática."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Ojo: la UD4 usa colores distintos a la UD2. Mira la carpeta de Expedientes del archivo."
+        }
+      ]
+    },
+    "ruiz_z4_fin": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Sello de Gestión, {nombre}! Cuatro de cinco."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Ya puedes entrar en el Taller de Envasado: puerta de abajo del patio."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Turno de noche",
+            "accion": "turno-noche"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "¡Gracias!"
+          }
+        ]
+      }
+    },
+    "lucia_z4_ronda": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "¡Hola otra vez! Ahora me toca poner orden en este almacén."
+        },
+        {
+          "quien": "lucia",
+          "texto": "He marcado con «?» 5 problemas. Míralos con A y vuelve."
+        }
+      ]
+    },
+    "lucia_reto_m41": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "¿Ves el desastre? Empezamos por pintar el almacén con el código de colores de la UD4."
+        },
+        {
+          "quien": "lucia",
+          "texto": "Cuidado: no es el mismo que el de la UD2. Primero lo practicas, luego la prueba."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡A pintar!",
+            "accion": "mision:M4.1"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M4.1"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "lucia_reto_m42": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "Ahora, El Panel de Clima: temperatura, humedad, ventilación y dónde va cada producto."
+        },
+        {
+          "quien": "lucia",
+          "texto": "El termohigrómetro de la pared no miente."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M4.2"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M4.2"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "lucia_reto_m43": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "Toca señalizar: cada señal con su forma, su color y su altura."
+        },
+        {
+          "quien": "lucia",
+          "texto": "Y después, ronda de caducidades con el semáforo."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M4.3"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M4.3"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "lucia_ve_sergio": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "El almacén ya se entiende de un vistazo. Ahora hay que contarlo todo."
+        },
+        {
+          "quien": "lucia",
+          "texto": "Sergio te espera en el ordenador, abajo a la derecha."
+        }
+      ]
+    },
+    "lucia_z4_despues": {
+      "lineas": [
+        {
+          "quien": "lucia",
+          "texto": "Recuerda: la extracción manda sobre el color. Y el semáforo: verde, amarillo, naranja, rojo."
+        },
+        {
+          "quien": "lucia",
+          "texto": "Vuelve cuando quieras practicar."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir M4.1",
+            "accion": "mision:M4.1"
+          },
+          {
+            "texto": "Repetir M4.2",
+            "accion": "mision:M4.2"
+          },
+          {
+            "texto": "Repetir M4.3",
+            "accion": "mision:M4.3"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "sergio_espera": {
+      "lineas": [
+        {
+          "quien": "sergio",
+          "texto": "Hola, soy Sergio, el informático. Este inventario a mano me da escalofríos."
+        },
+        {
+          "quien": "sergio",
+          "texto": "Cuando Lucía acabe contigo, ven y lo arreglamos."
+        }
+      ]
+    },
+    "sergio_reto_m44": {
+      "lineas": [
+        {
+          "quien": "sergio",
+          "texto": "¡Por fin! Primero, el Recuento: tipos de inventario, trazabilidad, mínimos y máximos."
+        },
+        {
+          "quien": "sergio",
+          "texto": "Si cuadra el stock, pasamos al ordenador."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M4.4"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M4.4"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "sergio_reto_m45": {
+      "lineas": [
+        {
+          "quien": "sergio",
+          "texto": "Ahora, mi ordenador: hoja de cálculo, el programa SGA y defender el servidor."
+        },
+        {
+          "quien": "sergio",
+          "texto": "Nada de contraseñas en un pósit, ¿eh?"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M4.5"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M4.5"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "sergio_despues": {
+      "lineas": [
+        {
+          "quien": "sergio",
+          "texto": "Copias diarias de datos y semanales de configuración, en sitios separados. ¡Y probadas!"
+        },
+        {
+          "quien": "sergio",
+          "texto": "Vuelve cuando quieras."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir M4.4",
+            "accion": "mision:M4.4"
+          },
+          {
+            "texto": "Repetir M4.5",
+            "accion": "mision:M4.5"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "valdes_reto_p4": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Inspector Valdés. Vengo a revisar la gestión del almacén."
+        },
+        {
+          "quien": "valdes",
+          "texto": "12 preguntas de la UD4, sin matraces. Necesita un 70 % para el Sello de Gestión."
+        },
+        {
+          "quien": "valdes",
+          "texto": "¿Empezamos?"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Adelante!",
+            "accion": "mision:P4"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Todavía no"
+          }
+        ]
+      }
+    },
+    "valdes_sello_4": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Almacenamiento, señalización e inventario conformes. Aquí tiene su Sello de Gestión."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Un almacén que no se cuenta no se controla."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir la pre-auditoría",
+            "accion": "mision:P4"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "z4_incompat": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Un ácido fuerte y una base fuerte en la misma balda amarilla.\nMismo color no significa que puedan ir juntos."
+        }
+      ]
+    },
+    "z4_clima": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "El termohigrómetro marca 29 °C y 78 % de humedad.\nNadie lo revisa: no tiene registro ni alarma."
+        }
+      ]
+    },
+    "z4_sinsenal": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Ni una señal en todo el almacén.\nNadie sabe qué hay en cada zona ni por dónde salir."
+        }
+      ]
+    },
+    "z4_caducado": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Un frasco caducado hace un año, en primera fila.\nNo lleva ninguna etiqueta de aviso."
+        }
+      ]
+    },
+    "z4_inventario": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Inventario a mano, lleno de tachones.\nLos números no cuadran con lo que hay en las baldas."
+        }
+      ]
+    },
+    "cartel_tablon": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "TABLÓN DE SEÑALES\nPeligro: triángulo amarillo · Prohibición: círculo rojo\nObligación: círculo azul · Evacuación: verde"
+        }
+      ]
+    },
+    "cartel_clima": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "TERMOHIGRÓMETRO (calibrado)\nObjetivo UD4: 15-25 °C y humedad del 45-65 %."
+        }
+      ]
+    },
+    "expedientes": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "EXPEDIENTES CONTRADICTORIOS\nDatos que no cuadran entre unidades.\nPregúntale al profe cuál vale en el examen."
+        },
+        {
+          "quien": "narrador",
+          "texto": "COLORES · UD2: amarillo oxidantes, azul salud.\nUD4 1.1: amarillo corrosivos y tóxicos, azul especiales.\nUD4 3.2: amarillo oxidantes, azul tóxicos."
+        },
+        {
+          "quien": "narrador",
+          "texto": "TEMPERATURA · UD1: 17-27 °C · UD4: 15-25 °C.\nHUMEDAD · UD1: 50-70 % · UD4: 45-65 %."
+        },
+        {
+          "quien": "narrador",
+          "texto": "AIRE · UD2 y UD4: 6 renovaciones/h · UD5: 6-10.\nROTACIÓN · UD1: PEPE · UD4: FIFO · UD5: FEFO."
+        },
+        {
+          "quien": "narrador",
+          "texto": "ARMARIOS DE INFLAMABLES · en la UD1 aparecen\nRF-15 y tipo 90. En las preguntas, el juego\nsiempre dice de qué unidad habla."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Ya se lo pregunté",
+            "accion": "flag:contradicciones_ok"
+          },
+          {
+            "texto": "Aún no"
+          }
+        ]
+      }
+    },
+    "ruiz_z5_empieza": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "El Taller de Envasado, {nombre}. Tenemos un principio activo nuevo, muy sensible a la humedad y a la luz."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Hay que enviarlo a otros países y algunos envases de plástico han fallado."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Carmen, la jefa del taller, te espera en la mesa."
+        }
+      ]
+    },
+    "ruiz_z5_sigue": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Carmen te enseña materiales, cierres y limpieza. Marta, la seguridad y el etiquetado."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Cuando acabes, Valdés vendrá a por el último sello."
+        }
+      ]
+    },
+    "ruiz_z5_fin": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Los cinco sellos, {nombre}! La Torre de Auditoría ya está abierta."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Está arriba del todo en el patio. Valdés te espera allí para la auditoría final."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Turno de noche",
+            "accion": "turno-noche"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "¡Gracias!"
+          }
+        ]
+      }
+    },
+    "carmen_ronda": {
+      "lineas": [
+        {
+          "quien": "carmen",
+          "texto": "Hola, soy Carmen, jefa del taller. Aquí se envasa y se etiqueta todo."
+        },
+        {
+          "quien": "carmen",
+          "texto": "He marcado con «?» 5 cosas que han salido mal. Míralas y vuelve."
+        }
+      ]
+    },
+    "carmen_reto_m51": {
+      "lineas": [
+        {
+          "quien": "carmen",
+          "texto": "¿Lo ves? Hay que elegir bien el material. Vamos al Banco de Materiales."
+        },
+        {
+          "quien": "carmen",
+          "texto": "Vidrio, plásticos y metales: cada uno con sus fuerzas y sus pegas."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M5.1"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M5.1"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "carmen_reto_m52": {
+      "lineas": [
+        {
+          "quien": "carmen",
+          "texto": "Ahora, Cierres y Tapones: tipos de envase, cierres y adhesivos."
+        },
+        {
+          "quien": "carmen",
+          "texto": "Un buen frasco con un mal tapón no sirve de nada."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M5.2"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M5.2"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "carmen_reto_m53": {
+      "lineas": [
+        {
+          "quien": "carmen",
+          "texto": "Vamos al Lavadero y al Autoclave: limpiar, esterilizar y vigilar las variables."
+        },
+        {
+          "quien": "carmen",
+          "texto": "121 °C no es un número cualquiera."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M5.3"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M5.3"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "carmen_ve_marta": {
+      "lineas": [
+        {
+          "quien": "carmen",
+          "texto": "Envases listos. Falta lo más visible: la etiqueta y la seguridad."
+        },
+        {
+          "quien": "carmen",
+          "texto": "Marta te espera en el vestuario, a la derecha."
+        }
+      ]
+    },
+    "carmen_despues": {
+      "lineas": [
+        {
+          "quien": "carmen",
+          "texto": "Autoclave a 121 °C, calor seco a 160-180 °C. Y nunca un solo proveedor."
+        },
+        {
+          "quien": "carmen",
+          "texto": "Vuelve cuando quieras practicar."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir M5.1",
+            "accion": "mision:M5.1"
+          },
+          {
+            "texto": "Repetir M5.2",
+            "accion": "mision:M5.2"
+          },
+          {
+            "texto": "Repetir M5.3",
+            "accion": "mision:M5.3"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "marta_z5_espera": {
+      "lineas": [
+        {
+          "quien": "marta",
+          "texto": "¡Hola de nuevo! Estoy revisando los EPI del vestuario."
+        },
+        {
+          "quien": "marta",
+          "texto": "Cuando Carmen acabe contigo, ven: nadie entra a la sala de llenado sin equiparse."
+        }
+      ]
+    },
+    "marta_reto_m54": {
+      "lineas": [
+        {
+          "quien": "marta",
+          "texto": "La Imprenta de Etiquetas: pictogramas, frases H y P y palabra de advertencia."
+        },
+        {
+          "quien": "marta",
+          "texto": "Y luego te equipas: mascarilla, filtro, gafas y guantes."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Vamos!",
+            "accion": "mision:M5.4"
+          },
+          {
+            "texto": "Practicar otra vez",
+            "accion": "practica:M5.4"
+          },
+          {
+            "texto": "Ahora no"
+          }
+        ]
+      }
+    },
+    "marta_z5_despues": {
+      "lineas": [
+        {
+          "quien": "marta",
+          "texto": "PELIGRO para lo más grave, ATENCIÓN para lo menos. Y FFP3 si es tóxico."
+        },
+        {
+          "quien": "marta",
+          "texto": "Vuelve cuando quieras."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir M5.4",
+            "accion": "mision:M5.4"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "valdes_reto_p5": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Inspector Valdés. Última pre-auditoría: envasado y etiquetado."
+        },
+        {
+          "quien": "valdes",
+          "texto": "12 preguntas de la UD5, sin matraces. Necesita un 70 % para el Sello de Envasado."
+        },
+        {
+          "quien": "valdes",
+          "texto": "¿Empezamos?"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Adelante!",
+            "accion": "mision:P5"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Todavía no"
+          }
+        ]
+      }
+    },
+    "valdes_sello_5": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Envasado y etiquetado conformes. Aquí tiene su Sello de Envasado."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Con los cinco sellos le espero en la Torre de Auditoría."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Repetir la pre-auditoría",
+            "accion": "mision:P5"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "z5_permeable": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Bote de plástico con el polvo apelmazado.\nHa entrado humedad: los plásticos son algo permeables."
+        }
+      ]
+    },
+    "z5_etiqueta": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Etiqueta recién impresa: sin pictogramas\nni palabra de advertencia."
+        }
+      ]
+    },
+    "z5_tapon": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Tapón flojo: al volcar el frasco, gotea.\nNadie hizo el ensayo de fugas."
+        }
+      ]
+    },
+    "z5_sucio": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Frascos «limpios» con restos blancos en el fondo.\nFaltó el enjuague final con agua destilada."
+        }
+      ]
+    },
+    "z5_guantes": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Guantes rotos colgados para reutilizarlos.\nCon exposición continua se cambian cada 2-4 h."
+        }
+      ]
+    },
+    "cartel_autoclave": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "AUTOCLAVE · 121 °C durante 15-20 min.\nEl tiempo cuenta cuando TODA la carga\nha llegado a la temperatura."
+        }
+      ]
+    },
+    "cartel_ghs": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "GHS · 9 pictogramas de peligro.\nPELIGRO: lo más grave · ATENCIÓN: lo menos grave."
+        }
+      ]
+    },
+    "valdes_torre_1": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Bienvenid{o/a} a la Torre, {nombre}. Esta es la auditoría final: tres fases."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Fase 1, revisión documental: 10 preguntas de recepción y normativa. Necesita un 70 %."
+        },
+        {
+          "quien": "valdes",
+          "texto": "¿Empezamos?"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Adelante!",
+            "accion": "mision:T1"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Todavía no"
+          }
+        ]
+      }
+    },
+    "valdes_torre_busca": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Documentación conforme. Fase 2: inspección de instalaciones."
+        },
+        {
+          "quien": "valdes",
+          "texto": "He dejado 10 fallos marcados con «?» en esta sala. Encuéntrelos todos y vuelva."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Tiene 90 segundos. El reloj empieza al examinar el primero."
+        }
+      ]
+    },
+    "valdes_torre_2": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Los 10 fallos, bien vistos. Ahora, 10 preguntas de instalaciones, clasificación y almacenamiento."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Un 70 % para pasar a la fase final."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Adelante!",
+            "accion": "mision:T2"
+          },
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Todavía no"
+          }
+        ]
+      }
+    },
+    "valdes_torre_3": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "Fase 3: el interrogatorio final. Como el examen real: 40 preguntas, 60 minutos."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Sin pistas. No le diré si acierta hasta el final. Necesita un 70 %."
+        },
+        {
+          "quien": "valdes",
+          "texto": "¿Preparad{o/a}?"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "¡Adelante!",
+            "accion": "mision:T3"
+          },
+          {
+            "texto": "Todavía no"
+          }
+        ]
+      }
+    },
+    "valdes_torre_fin": {
+      "lineas": [
+        {
+          "quien": "valdes",
+          "texto": "{nombre}, el laboratorio cumple. Aquí tiene su certificado ISO 17025."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Le queda abierta la Auditoría infinita: simulacros de examen siempre distintos."
+        },
+        {
+          "quien": "valdes",
+          "texto": "Su meta: un 80 % en dos auditorías seguidas antes del 15 de enero."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Auditoría infinita",
+            "accion": "mision:AUD"
+          },
+          {
+            "texto": "Turno de noche",
+            "accion": "turno-noche"
+          },
+          {
+            "texto": "Adiós"
+          }
+        ]
+      }
+    },
+    "ruiz_torre": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "Respira, {nombre}. Todo lo que te va a preguntar ya lo has practicado."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Si fallas una fase, repásala con el Manual y vuelve a intentarlo."
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Manual del técnico",
+            "accion": "manual"
+          },
+          {
+            "texto": "Gracias"
+          }
+        ]
+      }
+    },
+    "ruiz_torre_fin": {
+      "lineas": [
+        {
+          "quien": "ruiz",
+          "texto": "¡Lo has conseguido, {nombre}! Almacén en Crisis... resuelto."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Un juego de VIZKA. Diseño y estudio: Daniel Segado Vizcaíno."
+        },
+        {
+          "quien": "ruiz",
+          "texto": "Ahora, Turno de noche cada día y Auditoría infinita. ¡A por el examen!"
+        }
+      ],
+      "eleccion": {
+        "opciones": [
+          {
+            "texto": "Turno de noche",
+            "accion": "turno-noche"
+          },
+          {
+            "texto": "¡Gracias!"
+          }
+        ]
+      }
+    },
+    "cartel_torre": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "TORRE DE AUDITORÍA · ISO 17025\nFase 1 documental · Fase 2 instalaciones\nFase 3 interrogatorio final (40 preguntas, 60 min)"
+        }
+      ]
+    },
+    "insp_01": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Extintor tapado por cajas.\nLos equipos de emergencia deben estar siempre accesibles."
+        }
+      ]
+    },
+    "insp_02": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Estantería con un volátil en la balda más alta.\nLos volátiles van en las baldas bajas."
+        }
+      ]
+    },
+    "insp_03": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Un oxidante junto a un disolvente inflamable.\nDe las combinaciones más peligrosas del almacén."
+        }
+      ]
+    },
+    "insp_04": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Armario de inflamables con la puerta abierta.\nDebe permanecer cerrado."
+        }
+      ]
+    },
+    "insp_05": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Lavaojos bloqueado por un carro.\nTiene que estar libre para usarlo al momento."
+        }
+      ]
+    },
+    "insp_06": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "El termohigrómetro marca 31 °C.\nSegún la UD4, el rango es 15-25 °C."
+        }
+      ]
+    },
+    "insp_07": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Ácido fuerte y base fuerte en la misma balda.\nBarrera física o al menos 3 m de separación."
+        }
+      ]
+    },
+    "insp_08": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Registro de entradas sin lote ni caducidad.\nSin esos datos no hay trazabilidad."
+        }
+      ]
+    },
+    "insp_09": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Caja de reactivo caducado sin etiqueta roja.\nLo caducado se señala y se retira."
+        }
+      ]
+    },
+    "insp_10": {
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "La señal verde de evacuación está tapada.\nLa ruta de salida debe verse desde todo el almacén."
+        }
+      ]
+    },
+    "tubi_reloj": {
+      "lineas": [
+        {
+          "quien": "tubi",
+          "texto": "¡Se acabó el tiempo! No pasa nada: los «?» vuelven a su sitio."
+        },
+        {
+          "quien": "tubi",
+          "texto": "Recuerda la ruta y prueba otra vez. Mientras lees, el reloj se para."
+        }
+      ]
+    }
+  }
+}

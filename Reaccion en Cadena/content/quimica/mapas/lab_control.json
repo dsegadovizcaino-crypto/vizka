@@ -1,0 +1,182 @@
+{
+ "id": "lab_control",
+ "nombre": "Sala de Control",
+ "musica": "misterio",
+ "leyenda": {
+  ".": "suelo_lab",
+  "M": "muro",
+  "E": "estanteria",
+  "C": "campana",
+  "c": "consola",
+  "B": "balanza",
+  "b": "mesa",
+  "D": "deposito_planta",
+  "R": "reactor",
+  "T": "cartel_lab",
+  "x": "extintor",
+  "l": "lavaojos",
+  "S": "salida"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMM",
+  "MEE...cc.....C.......EEM",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..................DD..M",
+  "M..........R...........M",
+  "M......................M",
+  "M.......T..............M",
+  "M......................M",
+  "M.bBb..............cc..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "Mx....................lM",
+  "MMMMMMMMMMMSSMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 11,
+  "y": 14,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "ramon",
+   "personaje": "ramon",
+   "x": 10,
+   "y": 12,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!flag:z5_intro",
+     "id": "ramon_z5_intro"
+    },
+    {
+     "si": "flag:sello_5",
+     "id": "ramon_z5_fin"
+    },
+    {
+     "si": "mision:M5.4",
+     "id": "ramon_z5_montero"
+    },
+    {
+     "si": "mision:M5.3",
+     "id": "ramon_z5_m54"
+    },
+    {
+     "si": "mision:M5.2",
+     "id": "ramon_z5_m53"
+    },
+    {
+     "si": "mision:M5.1",
+     "id": "ramon_z5_m52"
+    },
+    {
+     "id": "ramon_z5_m51"
+    }
+   ]
+  },
+  {
+   "id": "montero",
+   "personaje": "montero",
+   "x": 14,
+   "y": 13,
+   "dir": "izquierda",
+   "si": "mision:M5.4",
+   "dialogos": [
+    {
+     "si": "mision:P5",
+     "id": "montero_p5_ok"
+    },
+    {
+     "id": "montero_p5"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 3,
+   "y": 10,
+   "dialogo": "est_m51",
+   "marca": true,
+   "alternativa": {
+    "si": "!flag:z5_intro",
+    "dialogo": "est_cerrado_m51"
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "dialogo": "est_m52",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M5.1",
+    "dialogo": "est_cerrado_m52"
+   }
+  },
+  {
+   "x": 19,
+   "y": 10,
+   "dialogo": "est_m53",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M5.2",
+    "dialogo": "est_cerrado_m53"
+   }
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "dialogo": "est_m54",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M5.3",
+    "dialogo": "est_cerrado_m54"
+   }
+  },
+  {
+   "x": 8,
+   "y": 8,
+   "dialogo": "z5_cartel"
+  },
+  {
+   "x": 22,
+   "y": 14,
+   "dialogo": "z1_lavaojos"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 14,
+    "y": 20,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 15,
+    "y": 20,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.3,
+  "misiones": [
+   "M5.1",
+   "M5.2",
+   "M5.3",
+   "M5.4"
+  ]
+ }
+}

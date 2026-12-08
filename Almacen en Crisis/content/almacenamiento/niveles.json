@@ -1,0 +1,1222 @@
+{
+  "zonas": [
+    {
+      "id": "Z1",
+      "nombre": "El Almacén Abandonado",
+      "unidad": 1,
+      "misiones": [
+        "M1.1",
+        "M1.2",
+        "M1.3",
+        "M1.4",
+        "M1.5",
+        "M1.6",
+        "M1.7",
+        "P1"
+      ]
+    },
+    {
+      "id": "Z2",
+      "nombre": "La Sala de Clasificación",
+      "unidad": 2,
+      "misiones": [
+        "M2.1",
+        "M2.2",
+        "M2.3",
+        "M2.4",
+        "P2"
+      ]
+    },
+    {
+      "id": "Z3",
+      "nombre": "El Muelle de Carga",
+      "unidad": 3,
+      "misiones": [
+        "M3.1",
+        "M3.2",
+        "M3.3",
+        "M3.4",
+        "P3"
+      ]
+    },
+    {
+      "id": "Z4",
+      "nombre": "La Oficina de Stock",
+      "unidad": 4,
+      "misiones": [
+        "M4.1",
+        "M4.2",
+        "M4.3",
+        "M4.4",
+        "M4.5",
+        "P4"
+      ]
+    },
+    {
+      "id": "Z5",
+      "nombre": "El Taller de Envasado",
+      "unidad": 5,
+      "misiones": [
+        "M5.1",
+        "M5.2",
+        "M5.3",
+        "M5.4",
+        "P5"
+      ]
+    }
+  ],
+  "misiones": [
+    {
+      "id": "M0",
+      "nombre": "El laboratorio destrozado",
+      "preguntas": {
+        "ids": [
+          "UD1-1.1-002",
+          "UD1-1.1-007",
+          "UD1-1.1-001",
+          "UD1-1.1-008",
+          "UD1-1.2-001",
+          "UD1-1.2-002",
+          "UD1-1.2-005",
+          "UD1-2.1-001",
+          "UD1-2.1-002",
+          "UD1-2.2-001",
+          "UD1-2.2-005",
+          "UD1-2.3-001",
+          "UD1-2.3-004"
+        ],
+        "max": 10
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud1-transporte",
+        "ud1-decretos",
+        "ud1-itc",
+        "ud1-inflamables",
+        "ud1-luz",
+        "ud1-revisiones"
+      ]
+    },
+    {
+      "id": "M1.1",
+      "nombre": "El Archivo de Don Aurelio",
+      "preguntas": {
+        "ids": [
+          "UD1-1-001",
+          "UD1-1-002",
+          "UD1-1-003",
+          "UD1-1-004",
+          "UD1-1.1-003",
+          "UD1-1.1-004",
+          "UD1-1.1-009",
+          "UD1-1.1-010",
+          "UD1-1.1-005",
+          "UD1-1.1-006",
+          "UD1-1.2-003",
+          "UD1-1.2-004",
+          "UD1-1.2-006",
+          "UD1-1.2-007",
+          "UD1-1.3-001",
+          "UD1-1.3-004",
+          "UD1-1.3-005",
+          "UD1-1.3-006",
+          "UD1-1.3-002",
+          "UD1-1.3-003"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud1-normas",
+        "ud1-reglamentos",
+        "ud1-ambito",
+        "ud1-itc2",
+        "ud1-lprl",
+        "ud1-leyes-trabajo"
+      ],
+      "minijuegos": [
+        "mj-itc-a",
+        "mj-itc-b",
+        "mj-normas"
+      ]
+    },
+    {
+      "id": "M1.2",
+      "nombre": "Ronda de Inspección",
+      "preguntas": {
+        "ids": [
+          "UD1-2-001",
+          "UD1-2-002",
+          "UD1-2-003",
+          "UD1-2-004",
+          "UD1-2.1-003",
+          "UD1-2.1-004",
+          "UD1-2.1-006",
+          "UD1-2.1-008",
+          "UD1-2.1-005",
+          "UD1-2.1-007",
+          "UD1-2.1-009",
+          "UD1-2.2-002",
+          "UD1-2.2-003",
+          "UD1-2.2-004",
+          "UD1-2.2-006",
+          "UD1-2.2-007",
+          "UD1-2.3-002",
+          "UD1-2.3-003",
+          "UD1-2.3-005",
+          "UD1-2.3-006",
+          "UD1-2.3-007"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud1-tecnico",
+        "ud1-riesgos",
+        "ud1-acceso",
+        "ud1-ventilacion",
+        "ud1-pas",
+        "ud1-registros"
+      ],
+      "minijuegos": [
+        "mj-pas",
+        "mj-revisiones"
+      ]
+    },
+    {
+      "id": "M1.3",
+      "nombre": "Planos de Salas",
+      "preguntas": {
+        "ids": [
+          "UD1-3-001",
+          "UD1-3-002",
+          "UD1-3-003",
+          "UD1-3-004",
+          "UD1-3.1-002",
+          "UD1-3.1-003",
+          "UD1-3.1-004",
+          "UD1-3.1-001",
+          "UD1-3.1-005",
+          "UD1-3.1-006",
+          "UD1-3.1-007",
+          "UD1-3.1-008",
+          "UD1-3.2-001",
+          "UD1-3.2-002",
+          "UD1-3.2-004",
+          "UD1-3.2-005",
+          "UD1-3.2-014",
+          "UD1-3.2-007",
+          "UD1-3.2-008",
+          "UD1-3.2-009",
+          "UD1-3.2-010",
+          "UD1-3.2-011",
+          "UD1-3.2-012",
+          "UD1-3.2-013",
+          "UD1-3.2-003",
+          "UD1-3.2-006",
+          "UD1-3.2-015",
+          "UD1-3.3-001",
+          "UD1-3.3-002",
+          "UD1-3.3-003",
+          "UD1-3.3-004",
+          "UD1-3.3-005",
+          "UD1-3.3-006",
+          "UD1-3.3-007",
+          "UD1-3.3-008"
+        ],
+        "max": 14
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud1-salas",
+        "ud1-tipos-sala",
+        "ud1-sala-interior",
+        "ud1-familias",
+        "ud1-conservar",
+        "ud1-colocar",
+        "ud1-zonas",
+        "ud1-zona-fria"
+      ],
+      "minijuegos": [
+        "mj-donde-va"
+      ]
+    },
+    {
+      "id": "M1.4",
+      "nombre": "Modo Obra",
+      "preguntas": {
+        "ids": [
+          "UD1-4-001",
+          "UD1-4-002",
+          "UD1-4-003",
+          "UD1-4-004",
+          "UD1-4.1-001",
+          "UD1-4.1-003",
+          "UD1-4.1-004",
+          "UD1-4.1-005",
+          "UD1-4.1-008",
+          "UD1-4.1-002",
+          "UD1-4.1-006",
+          "UD1-4.1-007",
+          "UD1-4.1-009",
+          "UD1-4.1-010",
+          "UD1-4.2-001",
+          "UD1-4.2-002",
+          "UD1-4.2-003",
+          "UD1-4.2-004",
+          "UD1-4.2-005",
+          "UD1-4.2-010",
+          "UD1-4.2-006",
+          "UD1-4.2-007",
+          "UD1-4.2-008",
+          "UD1-4.2-009",
+          "UD1-4.3-001",
+          "UD1-4.3-002",
+          "UD1-4.3-003",
+          "UD1-4.3-009",
+          "UD1-4.3-004",
+          "UD1-4.3-005",
+          "UD1-4.3-006",
+          "UD1-4.3-007",
+          "UD1-4.3-008"
+        ],
+        "max": 14
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud1-planificar",
+        "ud1-obra",
+        "ud1-recinto",
+        "ud1-cortafuegos",
+        "ud1-luz-normas",
+        "ud1-clima",
+        "ud1-frases-p"
+      ],
+      "minijuegos": [
+        "mj-obra"
+      ]
+    },
+    {
+      "id": "M1.5",
+      "nombre": "El Plano del Flujo",
+      "preguntas": {
+        "ids": [
+          "UD1-5-001",
+          "UD1-5-002",
+          "UD1-5-003",
+          "UD1-5-004",
+          "UD1-5.1-003",
+          "UD1-5.1-001",
+          "UD1-5.1-002",
+          "UD1-5.1-004",
+          "UD1-5.1-005",
+          "UD1-5.1-006",
+          "UD1-5.2-001",
+          "UD1-5.2-002",
+          "UD1-5.2-003",
+          "UD1-5.2-004",
+          "UD1-5.2-005",
+          "UD1-5.3-001",
+          "UD1-5.3-002",
+          "UD1-5.3-003",
+          "UD1-5.3-004",
+          "UD1-5.4-001",
+          "UD1-5.4-002",
+          "UD1-5.4-003",
+          "UD1-5.4-004",
+          "UD1-5.4-005",
+          "UD1-5.4-006",
+          "UD1-5.5-001",
+          "UD1-5.5-002",
+          "UD1-5.5-003",
+          "UD1-5.5-004",
+          "UD1-5.5-005",
+          "UD1-5.5-006"
+        ],
+        "max": 14
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud1-recepcion",
+        "ud1-cuarentena",
+        "ud1-mezclar",
+        "ud1-temporal",
+        "ud1-terminados",
+        "ud1-trazabilidad"
+      ],
+      "minijuegos": [
+        "mj-flujo"
+      ]
+    },
+    {
+      "id": "M1.6",
+      "nombre": "Reorganización Total",
+      "preguntas": {
+        "ids": [
+          "UD1-6-001",
+          "UD1-6-002",
+          "UD1-6-003",
+          "UD1-6-004",
+          "UD1-6.1-001",
+          "UD1-6.1-002",
+          "UD1-6.1-003",
+          "UD1-6.1-006",
+          "UD1-6.1-009",
+          "UD1-6.1-004",
+          "UD1-6.1-005",
+          "UD1-6.1-007",
+          "UD1-6.1-008",
+          "UD1-6.2-001",
+          "UD1-6.2-002",
+          "UD1-6.2-003",
+          "UD1-6.2-004",
+          "UD1-6.2-005",
+          "UD1-6.2-006",
+          "UD1-6.3-001",
+          "UD1-6.3-002",
+          "UD1-6.3-003",
+          "UD1-6.3-004",
+          "UD1-6.3-005",
+          "UD1-6.3-006",
+          "UD1-6.3-007"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud1-gestion",
+        "ud1-islas",
+        "ud1-limites",
+        "ud1-inventario",
+        "ud1-emergencias"
+      ],
+      "minijuegos": [
+        "mj-estanterias",
+        "mj-derrame"
+      ]
+    },
+    {
+      "id": "M1.7",
+      "nombre": "El Catálogo de Armarios",
+      "preguntas": {
+        "ids": [
+          "UD1-7-001",
+          "UD1-7-002",
+          "UD1-7-003",
+          "UD1-7-004",
+          "UD1-7.1-001",
+          "UD1-7.1-002",
+          "UD1-7.1-003",
+          "UD1-7.1-004",
+          "UD1-7.1-005",
+          "UD1-7.1-006",
+          "UD1-7.2-001",
+          "UD1-7.2-002",
+          "UD1-7.2-003",
+          "UD1-7.2-004",
+          "UD1-7.2-005",
+          "UD1-7.2-006"
+        ],
+        "max": 10
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud1-sistemas",
+        "ud1-armarios",
+        "ud1-armarios-uso"
+      ],
+      "minijuegos": [
+        "mj-armarios"
+      ]
+    },
+    {
+      "id": "P1",
+      "nombre": "Pre-auditoría: las instalaciones",
+      "preguntas": {
+        "unidad": 1,
+        "max": 15
+      },
+      "aprobado": 0.7,
+      "recompensa": 10,
+      "premio": "sello_1"
+    },
+    {
+      "id": "M2.1",
+      "nombre": "Sistemas de Orden",
+      "preguntas": {
+        "ids": [
+          "UD2-1-001",
+          "UD2-1-002",
+          "UD2-1-003",
+          "UD2-1-004",
+          "UD2-1.1-001",
+          "UD2-1.1-002",
+          "UD2-1.1-003",
+          "UD2-1.1-004",
+          "UD2-1.1-008",
+          "UD2-1.1-009",
+          "UD2-1.1-005",
+          "UD2-1.1-006",
+          "UD2-1.1-007",
+          "UD2-1.2-001",
+          "UD2-1.2-002",
+          "UD2-1.2-003",
+          "UD2-1.2-004",
+          "UD2-1.2-005",
+          "UD2-1.2-009",
+          "UD2-1.2-011",
+          "UD2-1.2-006",
+          "UD2-1.2-007",
+          "UD2-1.2-008",
+          "UD2-1.2-010",
+          "UD2-1.3-001",
+          "UD2-1.3-002",
+          "UD2-1.3-003",
+          "UD2-1.3-004",
+          "UD2-1.3-008",
+          "UD2-1.3-005",
+          "UD2-1.3-006",
+          "UD2-1.3-007"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud2-clasificar",
+        "ud2-sistemas",
+        "ud2-estabilidad",
+        "ud2-colores",
+        "ud2-colores-uso",
+        "ud2-codigos",
+        "ud2-auditoria-id"
+      ]
+    },
+    {
+      "id": "M2.2",
+      "nombre": "Niveles de Peligro",
+      "preguntas": {
+        "ids": [
+          "UD2-2-001",
+          "UD2-2-002",
+          "UD2-2-003",
+          "UD2-2-004",
+          "UD2-2.1-001",
+          "UD2-2.1-002",
+          "UD2-2.1-007",
+          "UD2-2.1-008",
+          "UD2-2.1-003",
+          "UD2-2.1-004",
+          "UD2-2.1-005",
+          "UD2-2.1-006",
+          "UD2-2.1-009",
+          "UD2-2.2-002",
+          "UD2-2.2-003",
+          "UD2-2.2-004",
+          "UD2-2.2-005",
+          "UD2-2.2-006",
+          "UD2-2.2-009",
+          "UD2-2.2-001",
+          "UD2-2.2-007",
+          "UD2-2.2-008",
+          "UD2-2.2-010",
+          "UD2-2.2-011",
+          "UD2-2.3-001",
+          "UD2-2.3-002",
+          "UD2-2.3-003",
+          "UD2-2.3-004",
+          "UD2-2.3-005",
+          "UD2-2.3-009",
+          "UD2-2.3-006",
+          "UD2-2.3-007",
+          "UD2-2.3-008",
+          "UD2-2.3-010"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud2-ghs",
+        "ud2-categorias",
+        "ud2-fds-h",
+        "ud2-cantidades",
+        "ud2-limites",
+        "ud2-protecciones",
+        "ud2-salud"
+      ]
+    },
+    {
+      "id": "M2.3",
+      "nombre": "El Laboratorio de Reacciones",
+      "preguntas": {
+        "ids": [
+          "UD2-3-001",
+          "UD2-3-002",
+          "UD2-3-003",
+          "UD2-3-004",
+          "UD2-3.1-001",
+          "UD2-3.1-002",
+          "UD2-3.1-003",
+          "UD2-3.1-005",
+          "UD2-3.1-006",
+          "UD2-3.1-008",
+          "UD2-3.1-009",
+          "UD2-3.1-014",
+          "UD2-3.1-004",
+          "UD2-3.1-007",
+          "UD2-3.1-010",
+          "UD2-3.1-013",
+          "UD2-3.1-011",
+          "UD2-3.1-012"
+        ],
+        "max": 10
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud2-incompat",
+        "ud2-parejas",
+        "ud2-guardar-react",
+        "ud2-multiplicadores"
+      ]
+    },
+    {
+      "id": "M2.4",
+      "nombre": "La Cámara de Bioseguridad",
+      "preguntas": {
+        "ids": [
+          "UD2-3.2-001",
+          "UD2-3.2-002",
+          "UD2-3.2-003",
+          "UD2-3.2-004",
+          "UD2-3.2-005",
+          "UD2-3.2-006",
+          "UD2-3.2-007",
+          "UD2-3.2-008",
+          "UD2-3.2-014",
+          "UD2-3.2-009",
+          "UD2-3.2-010",
+          "UD2-3.2-011",
+          "UD2-3.2-012",
+          "UD2-3.2-013",
+          "UD2-3.3-001",
+          "UD2-3.3-002",
+          "UD2-3.3-003",
+          "UD2-3.3-004",
+          "UD2-3.3-005",
+          "UD2-3.3-006",
+          "UD2-3.3-007",
+          "UD2-3.3-008",
+          "UD2-3.3-009",
+          "UD2-3.3-010",
+          "UD2-3.3-011",
+          "UD2-3.3-012",
+          "UD2-3.3-013"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud2-grupos",
+        "ud2-bio-guardar",
+        "ud2-microbios",
+        "ud2-muestras",
+        "ud2-codigo-muestra",
+        "ud2-ordenar-muestras"
+      ]
+    },
+    {
+      "id": "P2",
+      "nombre": "Pre-auditoría: la clasificación",
+      "preguntas": {
+        "unidad": 2,
+        "max": 12
+      },
+      "aprobado": 0.7,
+      "recompensa": 10,
+      "premio": "sello_2"
+    },
+    {
+      "id": "M3.1",
+      "nombre": "Control de Llegadas",
+      "preguntas": {
+        "ids": [
+          "UD3-1-001",
+          "UD3-1-002",
+          "UD3-1-003",
+          "UD3-1-004",
+          "UD3-1.1-001",
+          "UD3-1.1-002",
+          "UD3-1.1-003",
+          "UD3-1.1-004",
+          "UD3-1.1-005",
+          "UD3-1.1-006",
+          "UD3-1.2-001",
+          "UD3-1.2-003",
+          "UD3-1.2-005",
+          "UD3-1.2-002",
+          "UD3-1.2-004",
+          "UD3-1.2-006",
+          "UD3-1.3-001",
+          "UD3-1.3-002",
+          "UD3-1.3-003",
+          "UD3-1.3-004"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud3-recibir",
+        "ud3-protocolo",
+        "ud3-verificar",
+        "ud3-sellar",
+        "ud3-seguridad"
+      ]
+    },
+    {
+      "id": "M3.2",
+      "nombre": "La Oficina de Papeles",
+      "preguntas": {
+        "ids": [
+          "UD3-2-001",
+          "UD3-2-002",
+          "UD3-2-003",
+          "UD3-2-004",
+          "UD3-2.1-001",
+          "UD3-2.1-002",
+          "UD3-2.1-003",
+          "UD3-2.1-004",
+          "UD3-2.1-005",
+          "UD3-2.2-001",
+          "UD3-2.2-002",
+          "UD3-2.2-003",
+          "UD3-2.2-004",
+          "UD3-2.2-005",
+          "UD3-2.2-006",
+          "UD3-2.2-007",
+          "UD3-2.3-002",
+          "UD3-2.3-003",
+          "UD3-2.3-004",
+          "UD3-2.3-001",
+          "UD3-2.3-005",
+          "UD3-2.3-006",
+          "UD3-2.3-007"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud3-papeles",
+        "ud3-documentos",
+        "ud3-fds",
+        "ud3-registro",
+        "ud3-registro-uso"
+      ]
+    },
+    {
+      "id": "M3.3",
+      "nombre": "Preparar el Envío",
+      "preguntas": {
+        "ids": [
+          "UD3-3-001",
+          "UD3-3-002",
+          "UD3-3-003",
+          "UD3-3-004",
+          "UD3-3.1-001",
+          "UD3-3.1-002",
+          "UD3-3.1-003",
+          "UD3-3.1-004",
+          "UD3-3.1-005",
+          "UD3-3.2-001",
+          "UD3-3.2-002",
+          "UD3-3.2-003",
+          "UD3-3.2-004",
+          "UD3-3.2-005",
+          "UD3-3.2-006",
+          "UD3-3.2-007",
+          "UD3-3.2-008",
+          "UD3-3.3-001",
+          "UD3-3.3-002",
+          "UD3-3.3-003",
+          "UD3-3.3-004",
+          "UD3-3.3-005"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud3-salida",
+        "ud3-docs-salida",
+        "ud3-capas",
+        "ud3-especiales",
+        "ud3-verif-final"
+      ]
+    },
+    {
+      "id": "M3.4",
+      "nombre": "El Escáner",
+      "preguntas": {
+        "ids": [
+          "UD3-4-001",
+          "UD3-4-002",
+          "UD3-4-003",
+          "UD3-4-004",
+          "UD3-4.1-003",
+          "UD3-4.1-006",
+          "UD3-4.1-001",
+          "UD3-4.1-002",
+          "UD3-4.1-004",
+          "UD3-4.1-005",
+          "UD3-4.2-001",
+          "UD3-4.2-002",
+          "UD3-4.2-003",
+          "UD3-4.2-004",
+          "UD3-4.2-005",
+          "UD3-4.2-006",
+          "UD3-4.2-007",
+          "UD3-4.3-001",
+          "UD3-4.3-002",
+          "UD3-4.3-007",
+          "UD3-4.3-008",
+          "UD3-4.3-003",
+          "UD3-4.3-004",
+          "UD3-4.3-005",
+          "UD3-4.3-006"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud3-codificar",
+        "ud3-alfanum",
+        "ud3-alfanum-reglas",
+        "ud3-barras",
+        "ud3-escaner",
+        "ud3-avanzados",
+        "ud3-rfid"
+      ]
+    },
+    {
+      "id": "P3",
+      "nombre": "Pre-auditoría: la logística",
+      "preguntas": {
+        "unidad": 3,
+        "max": 12
+      },
+      "aprobado": 0.7,
+      "recompensa": 10,
+      "premio": "sello_3"
+    },
+    {
+      "id": "M4.1",
+      "nombre": "Pintar el Almacén",
+      "preguntas": {
+        "ids": [
+          "UD4-1-001",
+          "UD4-1-002",
+          "UD4-1-003",
+          "UD4-1.1-001",
+          "UD4-1.1-002",
+          "UD4-1.1-003",
+          "UD4-1.1-004",
+          "UD4-1.1-005",
+          "UD4-1.2-001",
+          "UD4-1.2-002",
+          "UD4-1.2-003",
+          "UD4-1.2-004",
+          "UD4-1.2-005",
+          "UD4-1.2-006",
+          "UD4-1.2-007",
+          "UD4-1.3-001",
+          "UD4-1.3-002",
+          "UD4-1.3-003",
+          "UD4-1.3-004"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud4-para-que",
+        "ud4-colores",
+        "ud4-bandas",
+        "ud4-mantener",
+        "ud4-criterios"
+      ]
+    },
+    {
+      "id": "M4.2",
+      "nombre": "El Panel de Clima",
+      "preguntas": {
+        "ids": [
+          "UD4-2-001",
+          "UD4-2.1-001",
+          "UD4-2.1-002",
+          "UD4-2.1-003",
+          "UD4-2.1-004",
+          "UD4-2.1-005",
+          "UD4-2.1-006",
+          "UD4-2.1-007",
+          "UD4-2.1-008",
+          "UD4-2.1-009",
+          "UD4-2.2-001",
+          "UD4-2.2-002",
+          "UD4-2.2-003",
+          "UD4-2.2-004",
+          "UD4-2.2-005",
+          "UD4-2.3-001",
+          "UD4-2.3-002",
+          "UD4-2.3-003",
+          "UD4-2.3-004",
+          "UD4-2.3-005"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud4-clima",
+        "ud4-efectos",
+        "ud4-ubicar",
+        "ud4-peligros",
+        "ud4-seguimiento"
+      ]
+    },
+    {
+      "id": "M4.3",
+      "nombre": "Señales y Caducidades",
+      "preguntas": {
+        "ids": [
+          "UD4-3-001",
+          "UD4-3.1-001",
+          "UD4-3.1-002",
+          "UD4-3.1-003",
+          "UD4-3.1-004",
+          "UD4-3.2-001",
+          "UD4-3.2-002",
+          "UD4-3.2-003",
+          "UD4-3.2-004",
+          "UD4-3.2-005",
+          "UD4-3.2-006",
+          "UD4-3.2-007",
+          "UD4-3.3-001",
+          "UD4-3.3-002",
+          "UD4-3.3-003",
+          "UD4-3.3-004",
+          "UD4-3.3-005",
+          "UD4-3.3-006",
+          "UD4-3.3-007"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud4-senales",
+        "ud4-zonas",
+        "ud4-rotulos",
+        "ud4-caducidad",
+        "ud4-obsoletos"
+      ]
+    },
+    {
+      "id": "M4.4",
+      "nombre": "Recuento",
+      "preguntas": {
+        "ids": [
+          "UD4-4-001",
+          "UD4-4.1-001",
+          "UD4-4.1-002",
+          "UD4-4.1-003",
+          "UD4-4.1-004",
+          "UD4-4.1-005",
+          "UD4-4.2-001",
+          "UD4-4.2-002",
+          "UD4-4.2-003",
+          "UD4-4.2-004",
+          "UD4-4.3-001",
+          "UD4-4.3-002",
+          "UD4-4.3-003",
+          "UD4-4.3-004"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud4-inventarios",
+        "ud4-recuento",
+        "ud4-traza",
+        "ud4-registro",
+        "ud4-stock"
+      ]
+    },
+    {
+      "id": "M4.5",
+      "nombre": "El Ordenador de Sergio",
+      "preguntas": {
+        "ids": [
+          "UD4-5-001",
+          "UD4-5.1-001",
+          "UD4-5.1-002",
+          "UD4-5.1-003",
+          "UD4-5.1-004",
+          "UD4-5.1-005",
+          "UD4-5.1-006",
+          "UD4-5.2-001",
+          "UD4-5.2-002",
+          "UD4-5.2-003",
+          "UD4-5.3-001",
+          "UD4-5.3-002",
+          "UD4-5.3-003",
+          "UD4-5.3-004",
+          "UD4-5.2-004",
+          "UD4-5.2-005"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud4-excel",
+        "ud4-excel2",
+        "ud4-wms",
+        "ud4-ciber"
+      ]
+    },
+    {
+      "id": "P4",
+      "nombre": "Pre-auditoría: la gestión",
+      "preguntas": {
+        "unidad": 4,
+        "max": 12
+      },
+      "aprobado": 0.7,
+      "recompensa": 10,
+      "premio": "sello_4"
+    },
+    {
+      "id": "M5.1",
+      "nombre": "El Banco de Materiales",
+      "preguntas": {
+        "ids": [
+          "UD5-1-001",
+          "UD5-1.1-001",
+          "UD5-1.1-002",
+          "UD5-1.1-003",
+          "UD5-1.1-004",
+          "UD5-1.1-005",
+          "UD5-1.1-006",
+          "UD5-1.2-001",
+          "UD5-1.2-002",
+          "UD5-1.2-003",
+          "UD5-1.3-001",
+          "UD5-1.3-002",
+          "UD5-1.3-003",
+          "UD5-1.3-004",
+          "UD5-1.3-005",
+          "UD5-1.2-004",
+          "UD5-1.2-005"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud5-materiales",
+        "ud5-barrera",
+        "ud5-elegir",
+        "ud5-compat",
+        "ud5-degradar"
+      ]
+    },
+    {
+      "id": "M5.2",
+      "nombre": "Cierres y Tapones",
+      "preguntas": {
+        "ids": [
+          "UD5-2-001",
+          "UD5-2.1-001",
+          "UD5-2.1-002",
+          "UD5-2.1-003",
+          "UD5-2.1-004",
+          "UD5-2.1-005",
+          "UD5-2.2-001",
+          "UD5-2.2-002",
+          "UD5-2.2-003",
+          "UD5-2.2-004",
+          "UD5-2.2-005",
+          "UD5-2.3-001",
+          "UD5-2.3-002",
+          "UD5-2.3-003",
+          "UD5-2.3-004",
+          "UD5-2.3-005"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud5-envases",
+        "ud5-forma",
+        "ud5-cierres",
+        "ud5-cierres2",
+        "ud5-adhesivos",
+        "ud5-juntas"
+      ]
+    },
+    {
+      "id": "M5.3",
+      "nombre": "Lavadero y Autoclave",
+      "preguntas": {
+        "ids": [
+          "UD5-3-001",
+          "UD5-3.1-001",
+          "UD5-3.1-002",
+          "UD5-3.1-003",
+          "UD5-3.1-004",
+          "UD5-3.1-005",
+          "UD5-3.2-001",
+          "UD5-3.2-002",
+          "UD5-3.2-003",
+          "UD5-3.2-004",
+          "UD5-3.2-005",
+          "UD5-3.2-006",
+          "UD5-3.3-001",
+          "UD5-3.3-002",
+          "UD5-3.3-003",
+          "UD5-3.3-004"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud5-lavar",
+        "ud5-detergente",
+        "ud5-esteril",
+        "ud5-indicador",
+        "ud5-variables"
+      ]
+    },
+    {
+      "id": "M5.4",
+      "nombre": "La Imprenta de Etiquetas",
+      "preguntas": {
+        "ids": [
+          "UD5-4-001",
+          "UD5-4.1-001",
+          "UD5-4.1-002",
+          "UD5-4.1-003",
+          "UD5-4.1-004",
+          "UD5-4.1-005",
+          "UD5-4.1-006",
+          "UD5-4.1-007",
+          "UD5-4.1-008",
+          "UD5-4.1-009",
+          "UD5-4.2-001",
+          "UD5-4.2-002",
+          "UD5-4.2-003",
+          "UD5-4.2-004",
+          "UD5-4.2-005",
+          "UD5-4-002",
+          "UD5-4.3-001",
+          "UD5-4.3-002",
+          "UD5-4.3-003",
+          "UD5-4.3-004",
+          "UD5-4.3-005",
+          "UD5-4.3-006",
+          "UD5-4.3-007",
+          "UD5-4.3-008",
+          "UD5-4.3-009"
+        ],
+        "max": 12
+      },
+      "vidas": 5,
+      "recompensa": 5,
+      "practica": [
+        "ud5-pictos",
+        "ud5-frasesH",
+        "ud5-frasesP",
+        "ud5-palabra",
+        "ud5-conservar",
+        "ud5-fechas",
+        "ud5-respira",
+        "ud5-guantes",
+        "ud5-taller"
+      ]
+    },
+    {
+      "id": "P5",
+      "nombre": "Pre-auditoría: el envasado",
+      "preguntas": {
+        "unidad": 5,
+        "max": 12
+      },
+      "aprobado": 0.7,
+      "recompensa": 10,
+      "premio": "sello_5"
+    },
+    {
+      "id": "T1",
+      "nombre": "Torre 1: revisión documental",
+      "preguntas": {
+        "unidades": [
+          3,
+          1
+        ],
+        "max": 10
+      },
+      "aprobado": 0.7,
+      "recompensa": 10
+    },
+    {
+      "id": "T2",
+      "nombre": "Torre 2: inspección",
+      "preguntas": {
+        "unidades": [
+          1,
+          2,
+          4
+        ],
+        "max": 10
+      },
+      "aprobado": 0.7,
+      "recompensa": 10
+    },
+    {
+      "id": "T3",
+      "nombre": "Torre 3: interrogatorio final",
+      "preguntas": {
+        "max": 40
+      },
+      "examen": true,
+      "aprobado": 0.7,
+      "recompensa": 30,
+      "premio": "certificado"
+    },
+    {
+      "id": "AUD",
+      "nombre": "Auditoría infinita",
+      "preguntas": {
+        "max": 40
+      },
+      "examen": true,
+      "aprobado": 0.8
+    }
+  ]
+}

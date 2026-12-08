@@ -1,0 +1,203 @@
+{
+ "id": "sala_b5",
+ "nombre": "Banco 5 · el detergente retenido",
+ "musica": "detergente",
+ "leyenda": {
+  ".": "suelo_b5",
+  "M": "muro",
+  "S": "salida",
+  "e": "estanteria_muro",
+  "x": "extintor_muro",
+  "l": "lavaojos_muro",
+  "b": "banco",
+  "A": "bidon_detergente",
+  "B": "burbujas",
+  "C": "banco_ordenador",
+  "D": "banco_rotacional",
+  "E": "banco_ostwald",
+  "F": "banco_tensiometro",
+  "G": "banco_manual",
+  "H": "banco_hoppler",
+  "I": "banco_balanza",
+  "J": "atril_auditoria",
+  "Z": "carpeta_lote"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMM",
+  "MMeeMMxMMMMMMMMMMlMMeeMM",
+  "MAAB.................AAM",
+  "M......................M",
+  "M..bCb..bDb..bEb..bFb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..bGb..bHb..bIb..bEb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..bbb.......bZb..bJb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "MMMMMMMMMMMSSMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 11,
+  "y": 15,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "victor",
+   "personaje": "victor",
+   "x": 14,
+   "y": 14,
+   "dir": "izquierda",
+   "dialogos": [
+    {
+     "si": "!mision:M1.1",
+     "id": "victor_cerrado"
+    },
+    {
+     "si": "mision:M5.3&!flag:pista_5",
+     "id": "victor_pista"
+    },
+    {
+     "si": "flag:sello_5",
+     "id": "victor_fin"
+    },
+    {
+     "si": "!flag:b5_intro",
+     "id": "victor_intro"
+    },
+    {
+     "si": "mision:M5.5",
+     "id": "victor_p5"
+    },
+    {
+     "si": "mision:M5.4",
+     "id": "victor_m55"
+    },
+    {
+     "si": "mision:M5.3",
+     "id": "victor_m54"
+    },
+    {
+     "si": "mision:M5.2",
+     "id": "victor_m53"
+    },
+    {
+     "si": "mision:M5.1",
+     "id": "victor_m52"
+    },
+    {
+     "id": "victor_m51"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 4,
+   "y": 4,
+   "dialogo": "est_m51",
+   "marca": true,
+   "alternativa": {
+    "si": "!flag:b5_intro",
+    "dialogo": "est_cerrado_intro_b5"
+   }
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "dialogo": "est_m52",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M5.1",
+    "dialogo": "est_cerrado_m52"
+   }
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "dialogo": "est_m53",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M5.2",
+    "dialogo": "est_cerrado_m53"
+   }
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "dialogo": "est_m54",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M5.3",
+    "dialogo": "est_cerrado_m54"
+   }
+  },
+  {
+   "x": 4,
+   "y": 8,
+   "dialogo": "est_m55",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M5.4",
+    "dialogo": "est_cerrado_m55"
+   }
+  },
+  {
+   "x": 19,
+   "y": 12,
+   "dialogo": "est_p5",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M5.5",
+    "dialogo": "est_cerrado_p5"
+   }
+  },
+  {
+   "x": 14,
+   "y": 12,
+   "dialogo": "carpeta_b5",
+   "alternativa": {
+    "si": "!mision:M5.3",
+    "dialogo": "carpeta_b5_cerrada"
+   }
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 16,
+   "destino": {
+    "mapa": "lab_qc",
+    "x": 13,
+    "y": 16,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 12,
+   "y": 16,
+   "destino": {
+    "mapa": "lab_qc",
+    "x": 13,
+    "y": 16,
+    "dir": "arriba"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.3,
+  "misiones": [
+   "M5.1",
+   "M5.2",
+   "M5.3",
+   "M5.4",
+   "M5.5"
+  ]
+ }
+}

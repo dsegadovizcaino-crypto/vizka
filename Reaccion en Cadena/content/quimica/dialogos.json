@@ -1,0 +1,2125 @@
+{
+ "personajes": {
+  "ferrer": {
+   "nombre": "Dr. Ferrer",
+   "apariencia": {
+    "piel": "#e8b48a",
+    "pelo": "#b8b8c4",
+    "ropa": "#f4f4f4",
+    "pantalon": "#2a3a5a",
+    "gafas": false
+   }
+  },
+  "tubi": {
+   "nombre": "Tubi",
+   "apariencia": {
+    "plantilla": "tubo",
+    "liquido": "#4fd17a"
+   }
+  },
+  "montero": {
+   "nombre": "Insp. Montero",
+   "apariencia": {
+    "piel": "#d9a57a",
+    "pelo": "#2a1e1a",
+    "peloLargo": true,
+    "ropa": "#3a4250",
+    "pantalon": "#2a2f3a",
+    "gafas": false
+   }
+  },
+  "nuria": {
+   "nombre": "Nuria",
+   "apariencia": {
+    "piel": "#f0c8a0",
+    "pelo": "#6a2a6a",
+    "peloLargo": true,
+    "ropa": "#4f8bef",
+    "pantalon": "#2a3a5a"
+   }
+  },
+  "oscar": {
+   "nombre": "Óscar",
+   "apariencia": {
+    "piel": "#c98a5e",
+    "pelo": "#1a1a1a",
+    "ropa": "#2e9e5b",
+    "pantalon": "#3a3a48"
+   }
+  },
+  "bea": {
+   "nombre": "Bea",
+   "apariencia": {
+    "piel": "#f2c6a0",
+    "pelo": "#d8a040",
+    "peloLargo": true,
+    "ropa": "#f4f4f4",
+    "pantalon": "#5a3a6a"
+   }
+  },
+  "victor": {
+   "nombre": "Víctor",
+   "apariencia": {
+    "piel": "#a8714a",
+    "pelo": "#2a1a10",
+    "ropa": "#e88a2e",
+    "pantalon": "#3a4a6a",
+    "gafas": false
+   }
+  },
+  "ramon": {
+   "nombre": "Ramón",
+   "apariencia": {
+    "piel": "#e8c09a",
+    "pelo": "#e8e8ee",
+    "ropa": "#3a4a6a",
+    "pantalon": "#2a2a38",
+    "gafas": false
+   }
+  },
+  "iris": {
+   "nombre": "Iris",
+   "apariencia": {
+    "piel": "#8a5a3a",
+    "pelo": "#1a1010",
+    "peloLargo": true,
+    "ropa": "#2e7a9e",
+    "pantalon": "#3a3a48"
+   }
+  }
+ },
+ "dialogos": {
+  "ferrer_intro": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡Por fin, {nombre}! Soy el Dr. Gael Ferrer, director de la Planta Química Nexo."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Anoche el reactor R-101 casi sufre una fuga térmica. La producción está parada."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "En 30 días llega la Inspectora Montero, y cada departamento tiene un problema sin resolver."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Empieza por el Laboratorio de Inorgánica (Z1), abajo a la izquierda. Nuria te espera allí."
+    }
+   ],
+   "accion": "flag:ferrer_presentado"
+  },
+  "ferrer_espera": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "El Laboratorio de Inorgánica (Z1) está abajo a la izquierda. ¡Nuria te espera!"
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Víctor, Bea y Ramón tienen aquí un banco de pruebas con otras herramientas."
+    }
+   ]
+  },
+  "ferrer_sello1": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡El Sello de Análisis! La planta vuelve a tener luz en la Zona 1."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Ya puedes entrar en la Zona 2, el Laboratorio de Orgánica: arriba a la izquierda. Óscar te espera."
+    }
+   ]
+  },
+  "ferrer_sello2": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡Sello de Calidad Orgánica! Ya van dos zonas en marcha."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Ya puedes entrar en la Zona 3, el Laboratorio de Disoluciones: arriba a la derecha. Bea te espera."
+    }
+   ]
+  },
+  "ferrer_sello3": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡Sello de Disoluciones! Ya van tres zonas en marcha."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Ya puedes entrar en la Zona 4, la Nave de Reacciones: abajo a la derecha. Víctor te espera."
+    }
+   ]
+  },
+  "ferrer_sello4": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡Sello de Reacciones! Ya van cuatro zonas en marcha."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Ya puedes entrar en la Zona 5, la Sala de Control: abajo, en el centro. Ramón te espera."
+    }
+   ]
+  },
+  "ferrer_sello5": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡Sello de Proceso! Ya van cinco zonas en marcha."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "¡Ya puedes subir a la torre del reactor R-101: arriba, en el centro! Montero te espera."
+    }
+   ]
+  },
+  "primero_sello4": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "La Sala de Control abre con el Sello de Reacciones de la Zona 4."
+    }
+   ]
+  },
+  "primero_sello3": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "La Nave de Reacciones abre con el Sello de Disoluciones de la Zona 3."
+    }
+   ]
+  },
+  "primero_sello2": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "El Laboratorio de Disoluciones abre con el Sello de Calidad Orgánica de la Zona 2."
+    }
+   ]
+  },
+  "primero_sello1": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "El Laboratorio de Orgánica abre con el Sello de Análisis de la Zona 1."
+    }
+   ]
+  },
+  "tubi": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "¡Hola otra vez! Soy Tubi. Nos han trasladado a la planta química."
+    },
+    {
+     "quien": "tubi",
+     "texto": "Muévete con las flechas. Mira hacia algo o alguien y pulsa A (tecla Z o Intro)."
+    },
+    {
+     "quien": "tubi",
+     "texto": "Con B (tecla X o Esc) abres el menú: Ficha, Manual del técnico y Turno de noche."
+    },
+    {
+     "quien": "tubi",
+     "texto": "Primero se practica sin perder nada. Las preguntas llegan después."
+    }
+   ]
+  },
+  "primero_ferrer": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "Primero preséntate al Dr. Ferrer: está en el centro de la explanada."
+    }
+   ]
+  },
+  "bea_menu": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "¡Hola! Soy Bea, de disoluciones. ¿Practicamos con la bureta?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "¡Vamos!",
+      "accion": "mision:E4"
+     },
+     {
+      "texto": "Practicar otra vez",
+      "accion": "practica:E4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "victor_menu": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Víctor, jefe de turno de la nave. ¿Ajustamos unas ecuaciones?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "¡Vamos!",
+      "accion": "mision:E3"
+     },
+     {
+      "texto": "Practicar otra vez",
+      "accion": "practica:E3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "ramon_menu": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "Soy Ramón, de la sala de control. Te enseño a leer un P&ID."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "¡Vamos!",
+      "accion": "mision:E5"
+     },
+     {
+      "texto": "Practicar otra vez",
+      "accion": "practica:E5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "cartel_banco": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "BANCO DE PRUEBAS. Herramientas que aún no tienen zona: ajustar, valorar y trazar."
+    }
+   ]
+  },
+  "nuria_z1_intro": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "¡Hola, {nombre}! Soy Nuria. En tratamiento de aguas ha aparecido un sólido blanco y cristalino."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Con ácido suelta un gas y forma un precipitado. Hay que saber qué es antes de que llegue Montero."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Cada puesto del laboratorio es un paso de la investigación. Empieza por la balanza, a la izquierda."
+    }
+   ],
+   "accion": "flag:z1_intro"
+  },
+  "nuria_z1_m11": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Primero, la balanza: pesamos la muestra y pasamos de gramos a moles."
+    }
+   ]
+  },
+  "nuria_z1_m12": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "El gas que suelta con ácido nos dirá mucho. ¡A la cámara de gases, arriba a la izquierda!"
+    }
+   ]
+  },
+  "nuria_z1_m13": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Para entender la muestra hay que entender el átomo. Las vitrinas del museo te esperan."
+    }
+   ]
+  },
+  "nuria_z1_m14": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "¡Ahora la tabla del suelo! El cartel está a su izquierda. Puedes pisarla, no muerde."
+    }
+   ]
+  },
+  "nuria_z1_m15": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "El panel de tendencias, arriba a la derecha: radio, ionización, afinidad..."
+    }
+   ]
+  },
+  "nuria_z1_m16": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Ya sospechamos qué hay. Hay que nombrarlo bien: ve al taller de nombres, a la derecha."
+    }
+   ]
+  },
+  "nuria_z1_m17": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Último paso: la fragua de enlaces, abajo a la derecha. Allí lo identificaremos."
+    }
+   ]
+  },
+  "nuria_z1_montero": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "¡Lo tenemos! Es carbonato de calcio, CaCO₃: iónico, blanco y poco soluble."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Con ácido suelta CO₂: ese era el gas. Ahora, la Inspectora Montero quiere revisarlo todo."
+    }
+   ]
+  },
+  "nuria_z1_fin": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "¡Sello de Análisis conseguido! Esta zona ya brilla otra vez."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Puedes repetir cualquier puesto cuando quieras. Y no olvides el Turno de noche."
+    }
+   ]
+  },
+  "montero_p1": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Inspectora Montero, seguridad industrial. Vengo a comprobar su análisis."
+    },
+    {
+     "quien": "montero",
+     "texto": "Pre-auditoría de la Zona 1: 15 preguntas de la UD1. Necesito un 70 %. ¿Empezamos?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P1"
+     },
+     {
+      "texto": "Todavía no"
+     }
+    ]
+   }
+  },
+  "montero_ok": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Sello de Análisis concedido. ¿Quiere repetir la pre-auditoría para practicar?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Repetirla",
+      "accion": "mision:P1"
+     },
+     {
+      "texto": "No, gracias"
+     }
+    ]
+   }
+  },
+  "est_m11": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "LA BALANZA DE AVOGADRO. Gramos, moles, partículas y litros. (UD1 · 1)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m12": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "LA CÁMARA DE GASES. Presión, volumen y temperatura. (UD1 · 2)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m13": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "EL MUSEO DE LOS ÁTOMOS. Modelos y configuración electrónica. (UD1 · 3)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m14": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "LA TABLA VIVA. Grupos, períodos y familias. (UD1 · 4)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m15": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "TENDENCIAS. Radio, ionización, afinidad y electronegatividad. (UD1 · 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.5"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m16": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "EL TALLER DE NOMBRES. Formulación inorgánica. (UD1 · 6)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.6"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.6"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m17": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "LA FRAGUA DE ENLACES. Iónico, covalente y metálico. (UD1 · 7)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.7"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.7"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m11": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Antes, habla con Nuria: está junto a la entrada."
+    }
+   ]
+  },
+  "est_cerrado_m12": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «La Balanza de Avogadro»."
+    }
+   ]
+  },
+  "est_cerrado_m13": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «La Cámara de Gases»."
+    }
+   ]
+  },
+  "est_cerrado_m14": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «El Museo de los Átomos»."
+    }
+   ]
+  },
+  "est_cerrado_m15": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «La Tabla Viva»."
+    }
+   ]
+  },
+  "est_cerrado_m16": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Tendencias»."
+    }
+   ]
+  },
+  "est_cerrado_m17": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «El Taller de Nombres»."
+    }
+   ]
+  },
+  "z1_campana": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Campana extractora. Aquí se manipulan los ácidos: nunca fuera de ella."
+    }
+   ]
+  },
+  "z1_lavaojos": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Lavaojos y extintor. Antes de trabajar, mira siempre dónde están."
+    }
+   ]
+  },
+  "oscar_z2_intro": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "¡Hola, {nombre}! Soy Óscar, de control de calidad de disolventes."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Un lote de acetato de etilo de un proveedor nuevo huele raro y se sale de especificación."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Sospecho de impurezas orgánicas. Empieza por el modelo de bolas de abajo a la izquierda."
+    }
+   ],
+   "accion": "flag:z2_intro"
+  },
+  "oscar_z2_m21": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Primero, el carbono: el modelo de bolas, abajo a la izquierda."
+    }
+   ]
+  },
+  "oscar_z2_m22": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Para hablar de impurezas hay que nombrarlas bien. ¡A la pizarra, arriba!"
+    }
+   ]
+  },
+  "oscar_z2_m23": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Ahora los enlaces: el modelo grande de la izquierda. Unos giran y otros no."
+    }
+   ]
+  },
+  "oscar_z2_m24": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Hora de investigar: la gradilla de tubos, arriba a la derecha. ¡Ensayos!"
+    }
+   ]
+  },
+  "oscar_z2_m25": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Última prueba: la arena de mecanismos, abajo a la derecha."
+    }
+   ]
+  },
+  "oscar_z2_montero": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "¡Ya está! Lleva ácido acético, de la hidrólisis del éster, y acetaldehído del etanol oxidado."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Así no vale para síntesis farmacéutica. La Inspectora Montero quiere revisarlo."
+    }
+   ]
+  },
+  "oscar_z2_fin": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "¡Sello de Calidad Orgánica! El laboratorio vuelve a funcionar."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Puedes repetir cualquier puesto cuando quieras. Y no olvides el Turno de noche."
+    }
+   ]
+  },
+  "montero_p2": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Volvemos a vernos. Vengo a revisar su informe del lote."
+    },
+    {
+     "quien": "montero",
+     "texto": "Pre-auditoría de la Zona 2: 15 preguntas de la UD2. Necesito un 70 %. ¿Empezamos?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P2"
+     },
+     {
+      "texto": "Todavía no"
+     }
+    ]
+   }
+  },
+  "montero_p2_ok": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Sello de Calidad Orgánica concedido. ¿Quiere repetir la pre-auditoría?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Repetirla",
+      "accion": "mision:P2"
+     },
+     {
+      "texto": "No, gracias"
+     }
+    ]
+   }
+  },
+  "est_m21": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "EL CARBONO CAMALEÓN. Configuración, hibridación y cadenas. (UD2 · 1)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m22": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "BAUTIZO IUPAC. Nomenclatura orgánica. (UD2 · 2)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m23": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "ENLACES DE CARBONO. Simple, doble, triple y heteroátomos. (UD2 · 3)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m24": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "DETECTIVE DE GRUPOS. Funciones, ensayos y riesgos. (UD2 · 4)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m25": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "LA ARENA DE MECANISMOS. Sustitución, eliminación, adición y redox. (UD2 · 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.5"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m21": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Antes, habla con Óscar: está junto a la entrada."
+    }
+   ]
+  },
+  "est_cerrado_m22": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «El Carbono Camaleón»."
+    }
+   ]
+  },
+  "est_cerrado_m23": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Bautizo IUPAC»."
+    }
+   ]
+  },
+  "est_cerrado_m24": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Enlaces de Carbono»."
+    }
+   ]
+  },
+  "est_cerrado_m25": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Detective de Grupos»."
+    }
+   ]
+  },
+  "z2_lote": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Lote de acetato de etilo del proveedor nuevo. Etiqueta: «olor anómalo, en cuarentena»."
+    }
+   ]
+  },
+  "z2_espectro": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Espectrómetro IR. Cada grupo funcional deja sus bandas, como una huella."
+    }
+   ]
+  },
+  "bea_z3_intro": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "¡Hola, {nombre}! Soy Bea, de disoluciones. Aquí todo se mide dos veces."
+    },
+    {
+     "quien": "bea",
+     "texto": "Esta semana me piden 500 mL de HCl 0,1 M, un tampón de pH 7,0 y patrones de NaCl."
+    },
+    {
+     "quien": "bea",
+     "texto": "Y valorar una sosa con un patrón primario. Empieza por la balanza, abajo a la izquierda."
+    }
+   ],
+   "accion": "flag:z3_intro"
+  },
+  "bea_z3_m31": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Primero, la balanza de abajo a la izquierda: ¿qué es una disolución?"
+    }
+   ]
+  },
+  "bea_z3_m32": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Ahora el banco de propiedades: el panel de arriba a la izquierda."
+    }
+   ]
+  },
+  "bea_z3_m33": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Mi calculadora, a la izquierda: la cámara. ¡Aquí se calcula todo!"
+    }
+   ]
+  },
+  "bea_z3_m34": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "A pesar y medir: la vitrina de material, arriba a la derecha."
+    }
+   ]
+  },
+  "bea_z3_m35": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Manos a la obra: las mesas de la derecha. ¡Ácido sobre agua!"
+    }
+   ]
+  },
+  "bea_z3_m36": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Ahora la bureta: la fragua de abajo a la derecha, con el agitador."
+    }
+   ]
+  },
+  "bea_z3_m37": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "El armario de patrones está en el centro de la sala."
+    }
+   ]
+  },
+  "bea_z3_m38": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Seguridad: la campana de arriba, en medio. Ponte las gafas."
+    }
+   ]
+  },
+  "bea_z3_m39": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Último puesto: orden y limpieza, la mesa de abajo a la izquierda."
+    }
+   ]
+  },
+  "bea_z3_montero": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "¡Todo listo! Tenemos HCl 0,1 M, tampón, patrones y una sosa valorada."
+    },
+    {
+     "quien": "bea",
+     "texto": "Las disoluciones ya son de fiar. La Inspectora Montero quiere verlo."
+    }
+   ]
+  },
+  "bea_z3_fin": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "¡Sello de Disoluciones! Con esto el laboratorio de aguas ya puede calibrar."
+    },
+    {
+     "quien": "bea",
+     "texto": "Repite los puestos cuando quieras. Y el Turno de noche, cada día."
+    }
+   ]
+  },
+  "montero_p3": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Vengo a revisar sus disoluciones y sus registros."
+    },
+    {
+     "quien": "montero",
+     "texto": "Pre-auditoría de la Zona 3: 15 preguntas de la UD3. Necesito un 70 %. ¿Empezamos?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P3"
+     },
+     {
+      "texto": "Todavía no"
+     }
+    ]
+   }
+  },
+  "montero_p3_ok": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Sello de Disoluciones concedido. ¿Quiere repetir la pre-auditoría?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Repetirla",
+      "accion": "mision:P3"
+     },
+     {
+      "texto": "No, gracias"
+     }
+    ]
+   }
+  },
+  "est_m31": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "QUÉ ES UNA DISOLUCIÓN. Tipos y solubilidad. (UD3 · 1)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m32": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "EL BANCO DE PROPIEDADES. Coligativas, pH y densidad. (UD3 · 2)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m33": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "LA CALCULADORA DE BEA. Concentraciones y diluciones. (UD3 · 3)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m34": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PESAR Y MEDIR. Balanza, material y errores. (UD3 · 4)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m35": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "MANOS A LA OBRA. Preparar disoluciones. (UD3 · 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.5"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m36": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "LA BURETA. Valoraciones. (UD3 · 6)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.6"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.6"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m37": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "EL ARMARIO DE PATRONES. Primarios y secundarios. (UD3 · 7)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.7"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.7"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m38": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "SEGURIDAD ANTE TODO. EPI, FDS y residuos. (UD3 · 8)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.8"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.8"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m39": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "ORDEN Y LIMPIEZA. Área, lavado y etiquetas. (UD3 · 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.9"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.9"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m31": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Antes, habla con Bea: está junto a la entrada."
+    }
+   ]
+  },
+  "est_cerrado_m32": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Qué es una disolución»."
+    }
+   ]
+  },
+  "est_cerrado_m33": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «El Banco de Propiedades»."
+    }
+   ]
+  },
+  "est_cerrado_m34": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «La Calculadora de Bea»."
+    }
+   ]
+  },
+  "est_cerrado_m35": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Pesar y Medir»."
+    }
+   ]
+  },
+  "est_cerrado_m36": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Manos a la Obra»."
+    }
+   ]
+  },
+  "est_cerrado_m37": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «La Bureta»."
+    }
+   ]
+  },
+  "est_cerrado_m38": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «El Armario de Patrones»."
+    }
+   ]
+  },
+  "est_cerrado_m39": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Seguridad Ante Todo»."
+    }
+   ]
+  },
+  "z3_cartel": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Registro de la sala: HCl 0,1 M, tampón pH 7,0, patrones de NaCl y NaOH por valorar."
+    }
+   ]
+  },
+  "victor_z4_intro": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "¡Hola, {nombre}! Soy Víctor, de reacciones. Aquí se ajusta todo antes de producir."
+    },
+    {
+     "quien": "victor",
+     "texto": "Un lote salió defectuoso: rendimiento bajo, calor de más y depósitos oxidados."
+    },
+    {
+     "quien": "victor",
+     "texto": "Vamos a revisarlo paso a paso. Empieza por la balanza, abajo a la izquierda."
+    }
+   ],
+   "accion": "flag:z4_intro"
+  },
+  "victor_z4_m41": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Empieza por la balanza de abajo a la izquierda: las cuentas tienen que cuadrar."
+    }
+   ]
+  },
+  "victor_z4_m42": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Ahora el termostato del equilibrio: la consola de arriba a la izquierda."
+    }
+   ]
+  },
+  "victor_z4_m43": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "A medir el calor: el calorímetro, abajo a la derecha. ¡Ácido sobre agua!"
+    }
+   ]
+  },
+  "victor_z4_m44": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Último puesto: los depósitos oxidados, a la derecha. Pilas, cubas y óxido."
+    }
+   ]
+  },
+  "victor_z4_montero": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "¡Resuelto! Faltaba reactivo limitante, la refrigeración fallaba y no había ánodos de zinc."
+    },
+    {
+     "quien": "victor",
+     "texto": "Ya está todo corregido. La Inspectora Montero quiere revisarlo."
+    }
+   ]
+  },
+  "victor_z4_fin": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "¡Sello de Reacciones! El lote vuelve a salir bien."
+    },
+    {
+     "quien": "victor",
+     "texto": "Repite los puestos cuando quieras. Y el Turno de noche, cada día."
+    }
+   ]
+  },
+  "montero_p4": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Vengo a revisar el lote defectuoso y sus cálculos."
+    },
+    {
+     "quien": "montero",
+     "texto": "Pre-auditoría de la Zona 4: 15 preguntas de la UD4, al menos 5 de cálculo. Necesito un 70 %. ¿Empezamos?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P4"
+     },
+     {
+      "texto": "Todavía no"
+     }
+    ]
+   }
+  },
+  "montero_p4_ok": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Sello de Reacciones concedido. ¿Quiere repetir la pre-auditoría?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Repetirla",
+      "accion": "mision:P4"
+     },
+     {
+      "texto": "No, gracias"
+     }
+    ]
+   }
+  },
+  "est_m41": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CUENTAS QUE CUADRAN. Ajuste y estequiometría. (UD4 · 1)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M4.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M4.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m42": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "EL TERMOSTATO. Velocidad y equilibrio. (UD4 · 2)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M4.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M4.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m43": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "EL CALORÍMETRO. Termoquímica. (UD4 · 3)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M4.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M4.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m44": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PILAS, CUBAS Y ÓXIDO. Electroquímica. (UD4 · 4)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M4.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M4.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m41": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Antes, habla con Víctor: está junto a la entrada."
+    }
+   ]
+  },
+  "est_cerrado_m42": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Cuentas que Cuadran>>."
+    }
+   ]
+  },
+  "est_cerrado_m43": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «El Termostato>>."
+    }
+   ]
+  },
+  "est_cerrado_m44": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «El Calorímetro>>."
+    }
+   ]
+  },
+  "z4_cartel": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Parte del lote: rendimiento 62 %, temperatura alta y depósitos con óxido."
+    }
+   ]
+  },
+  "ramon_z5_intro": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "¡Hola, {nombre}! Soy Ramón, de la sala de control. Aquí se lee la planta entera."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Hay que revisar la documentación de un proceso: planos sin leyenda y un intercambiador dudoso."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Empieza por la balanza, abajo a la izquierda."
+    }
+   ],
+   "accion": "flag:z5_intro"
+  },
+  "ramon_z5_m51": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "Empieza por la balanza de abajo a la izquierda: de la química del laboratorio a la de la planta."
+    }
+   ]
+  },
+  "ramon_z5_m52": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "Ahora las grandes recetas: la consola de arriba a la izquierda."
+    }
+   ]
+  },
+  "ramon_z5_m53": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "A leer planos sin leyenda: la consola de abajo a la derecha."
+    }
+   ]
+  },
+  "ramon_z5_m54": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "Último puesto: los equipos de la ronda, a la derecha. ¡Cuidado con la cavitación!"
+    }
+   ]
+  },
+  "ramon_z5_montero": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "¡Informe listo! Planos leídos, equipos identificados y el intercambiador, revisado."
+    },
+    {
+     "quien": "ramon",
+     "texto": "La Inspectora Montero quiere comprobarlo."
+    }
+   ]
+  },
+  "ramon_z5_fin": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "¡Sello de Proceso! Ya se entiende la planta de punta a punta."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Repite los puestos cuando quieras. Y el Turno de noche, cada día."
+    }
+   ]
+  },
+  "montero_p5": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Vengo a revisar el informe del proceso y sus planos."
+    },
+    {
+     "quien": "montero",
+     "texto": "Pre-auditoría de la Zona 5: 15 preguntas de la UD5. Necesito un 70 %. ¿Empezamos?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P5"
+     },
+     {
+      "texto": "Todavía no"
+     }
+    ]
+   }
+  },
+  "montero_p5_ok": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Sello de Proceso concedido. ¿Quiere repetir la pre-auditoría?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Repetirla",
+      "accion": "mision:P5"
+     },
+     {
+      "texto": "No, gracias"
+     }
+    ]
+   }
+  },
+  "est_m51": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PLANTA Y LABORATORIO. Química industrial y verde. (UD5 · 1)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M5.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M5.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m52": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "LAS GRANDES RECETAS. Procesos de fabricación. (UD5 · 2)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M5.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M5.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m53": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PLANOS SIN LEYENDA. Diagramas y simbología. (UD5 · 3)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M5.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M5.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m54": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "LA RONDA DE EQUIPOS. Equipos y eficiencia. (UD5 · 4)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M5.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M5.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m51": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Antes, habla con Ramón: está junto a la entrada."
+    }
+   ]
+  },
+  "est_cerrado_m52": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Planta y Laboratorio»."
+    }
+   ]
+  },
+  "est_cerrado_m53": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Las Grandes Recetas»."
+    }
+   ]
+  },
+  "est_cerrado_m54": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina «Planos sin Leyenda»."
+    }
+   ]
+  },
+  "z5_cartel": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Documentación del proceso: BFD, PFD y P&ID. Falta la leyenda."
+    }
+   ]
+  },
+  "pista_reactivo": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Albarán: el reactivo llegó al 90 % de pureza, no al 98 %. La carga se calculó mal."
+    }
+   ]
+  },
+  "pista_intercambiador": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Registro: el intercambiador E-101 estaba ensuciado. No evacuaba el calor."
+    }
+   ]
+  },
+  "pista_bomba": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Parte: la bomba de refrigeración hacía ruido de gravilla. Cavitaba."
+    }
+   ]
+  },
+  "montero_torre_intro": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "El R-101 vuelve a calentarse. Hay tres pistas en la sala: balanza, consola y depósito."
+    },
+    {
+     "quien": "montero",
+     "texto": "Léelas todas y sabremos qué falló."
+    }
+   ]
+  },
+  "montero_r1": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Reactivo impuro, intercambiador sucio y bomba cavitando. Empieza por el puesto de la izquierda."
+    }
+   ]
+  },
+  "montero_r2": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Bien. Ahora hay que recalcular la carga: el puesto de la derecha."
+    }
+   ]
+  },
+  "montero_r3": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "El reactor está estable. Falta mi inspección."
+    },
+    {
+     "quien": "montero",
+     "texto": "Inspección final: 40 preguntas, 60 minutos, sin pistas. Necesito un 70 %. ¿Empezamos?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la inspección",
+      "accion": "mision:R3"
+     },
+     {
+      "texto": "Todavía no"
+     }
+    ]
+   }
+  },
+  "montero_torre_fin": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "¡Reactor estabilizado y planta en marcha! ¿Qué quiere hacer?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Ver los créditos",
+      "accion": "creditos"
+     },
+     {
+      "texto": "Auditoría final",
+      "accion": "mision:AUD"
+     },
+     {
+      "texto": "Auditoría infinita",
+      "accion": "mision:AUDI"
+     },
+     {
+      "texto": "Nada ahora"
+     }
+    ]
+   }
+  },
+  "est_r1": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "¿QUÉ HAY DENTRO? 10 preguntas de UD1 y UD2. ¡Mantén fría la barra!"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la fase",
+      "accion": "mision:R1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_r2": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "RECALCULAR LA CARGA. 10 preguntas de UD3 y UD4, 5 de cálculo. B: calculadora."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la fase",
+      "accion": "mision:R2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_r1": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Antes, lee las tres pistas de la sala."
+    }
+   ]
+  },
+  "est_cerrado_r2": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero estabiliza «¿Qué hay dentro?»."
+    }
+   ]
+  },
+  "ferrer_jefe": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡El R-101 está estable! La planta vuelve a funcionar entera."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Repite la Auditoría final cuando quieras: es el simulacro del examen."
+    }
+   ]
+  },
+  "primero_reactor": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "La torre del reactor abre con los 5 Sellos de Conformidad."
+    }
+   ]
+  },
+  "puerta_zona": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Departamento cerrado. Se abrirá más adelante."
+    }
+   ]
+  },
+  "puerta_reactor": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Torre del reactor R-101. Solo se abre con los 5 Sellos de Conformidad."
+    }
+   ]
+  },
+  "puerta_tienda": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Almacén de Reactivos: cerrado por inventario. ¡Vuelve pronto!"
+    }
+   ]
+  }
+ }
+}

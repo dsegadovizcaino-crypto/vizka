@@ -1,0 +1,188 @@
+{
+  "id": "torre",
+  "nombre": "Torre de Auditoría",
+  "tiles": [
+    "###H############B###",
+    "#......EEEEEE......#",
+    "#..................#",
+    "#X.......aa.......e#",
+    "#....C...aa...C....#",
+    "#e.......aa.......A#",
+    "#........aa........#",
+    "#b.......aa.......c#",
+    "#....C...aa...C....#",
+    "#i.......aa.......e#",
+    "#........aa........#",
+    "#O.......aa.......S#",
+    "#....C...aa...C....#",
+    "#........aa........#",
+    "#........aa........#",
+    "#########DD#########"
+  ],
+  "leyenda": {
+    "#": "muro",
+    ".": "suelo_torre",
+    "a": "alfombra",
+    "C": "columna",
+    "E": "estrado",
+    "D": "puerta_int",
+    "e": "estanteria",
+    "b": "bidon",
+    "i": "armario_inf",
+    "X": "extintor",
+    "O": "lavaojos",
+    "A": "archivo",
+    "H": "termohigro",
+    "c": "caja",
+    "S": "senal",
+    "B": "tablon"
+  },
+  "inicio": {
+    "x": 9,
+    "y": 14,
+    "dir": "arriba"
+  },
+  "npcs": [
+    {
+      "id": "valdes",
+      "personaje": "valdes",
+      "x": 10,
+      "y": 2,
+      "dir": "abajo",
+      "dialogos": [
+        {
+          "si": "!mision:T1",
+          "id": "valdes_torre_1"
+        },
+        {
+          "si": "!leidos:insp_:10",
+          "id": "valdes_torre_busca"
+        },
+        {
+          "si": "!mision:T2",
+          "id": "valdes_torre_2"
+        },
+        {
+          "si": "!mision:T3",
+          "id": "valdes_torre_3"
+        },
+        {
+          "id": "valdes_torre_fin"
+        }
+      ]
+    },
+    {
+      "id": "ruiz",
+      "personaje": "ruiz",
+      "x": 7,
+      "y": 13,
+      "dir": "derecha",
+      "dialogos": [
+        {
+          "si": "!mision:T3",
+          "id": "ruiz_torre"
+        },
+        {
+          "id": "ruiz_torre_fin"
+        }
+      ]
+    }
+  ],
+  "carteles": [
+    {
+      "x": 1,
+      "y": 3,
+      "dialogo": "insp_01",
+      "marca": true
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "dialogo": "insp_02",
+      "marca": true
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "dialogo": "insp_03",
+      "marca": true
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "dialogo": "insp_04",
+      "marca": true
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "dialogo": "insp_05",
+      "marca": true
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "dialogo": "insp_06",
+      "marca": true
+    },
+    {
+      "x": 18,
+      "y": 3,
+      "dialogo": "insp_07",
+      "marca": true
+    },
+    {
+      "x": 18,
+      "y": 5,
+      "dialogo": "insp_08",
+      "marca": true
+    },
+    {
+      "x": 18,
+      "y": 7,
+      "dialogo": "insp_09",
+      "marca": true
+    },
+    {
+      "x": 18,
+      "y": 11,
+      "dialogo": "insp_10",
+      "marca": true
+    },
+    {
+      "x": 16,
+      "y": 0,
+      "dialogo": "cartel_torre"
+    }
+  ],
+  "puertas": [
+    {
+      "x": 9,
+      "y": 15,
+      "destino": {
+        "mapa": "patio",
+        "x": 17,
+        "y": 8,
+        "dir": "abajo"
+      }
+    },
+    {
+      "x": 10,
+      "y": 15,
+      "destino": {
+        "mapa": "patio",
+        "x": 18,
+        "y": 8,
+        "dir": "abajo"
+      }
+    }
+  ],
+  "etiquetas": [],
+  "contrarreloj": {
+    "prefijo": "insp_",
+    "segundos": 90,
+    "si": "mision:T1",
+    "dialogoTiempo": "tubi_reloj"
+  },
+  "musica": "solemne"
+}

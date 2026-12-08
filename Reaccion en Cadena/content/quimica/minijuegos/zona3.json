@@ -1,0 +1,484 @@
+{
+ "minijuegos": [
+  {
+   "id": "z3-curva",
+   "tipo": "elegir",
+   "titulo": "Curva de solubilidad",
+   "quien": "bea",
+   "intro": "¿Qué le pasa al soluto al cambiar la temperatura?",
+   "fin": "¡Curva dominada!",
+   "opciones": [
+    "Se disuelve más",
+    "Precipita",
+    "Se disuelve menos",
+    "Casi igual"
+   ],
+   "casos": [
+    {
+     "texto": "Calientas KNO₃",
+     "icono": "termometro",
+     "correcta": "Se disuelve más",
+     "porque": "El KNO₃ sube mucho con la T."
+    },
+    {
+     "texto": "Enfrías KNO₃ saturado",
+     "icono": "termometro",
+     "correcta": "Precipita",
+     "porque": "Baja la solubilidad: sobra y precipita."
+    },
+    {
+     "texto": "Calientas agua con CO₂",
+     "icono": "gas",
+     "correcta": "Se disuelve menos",
+     "porque": "Los gases salen al calentar."
+    },
+    {
+     "texto": "Calientas NaCl",
+     "icono": "termometro",
+     "correcta": "Casi igual",
+     "porque": "El NaCl apenas cambia con la T."
+    },
+    {
+     "texto": "Calientas CaSO₄",
+     "icono": "termometro",
+     "correcta": "Se disuelve menos",
+     "porque": "Solubilidad retrógrada."
+    },
+    {
+     "texto": "Enfrías agua con CO₂",
+     "icono": "gas",
+     "correcta": "Se disuelve más",
+     "porque": "Más frío, más gas disuelto."
+    }
+   ]
+  },
+  {
+   "id": "z3-mezclas",
+   "tipo": "memoria",
+   "titulo": "Mezclas y estados",
+   "quien": "bea",
+   "intro": "Empareja cada mezcla con su tipo.",
+   "fin": "¡Mezclas clasificadas!",
+   "parejas": [
+    {
+     "a": "Aire",
+     "b": "Gas-gas"
+    },
+    {
+     "a": "Bronce",
+     "b": "Sólido-sólido"
+    },
+    {
+     "a": "Etanol-agua",
+     "b": "Líq.-líq."
+    },
+    {
+     "a": "Refresco",
+     "b": "Gas-líq."
+    },
+    {
+     "a": "Salmuera",
+     "b": "Sól.-líq."
+    }
+   ]
+  },
+  {
+   "id": "z3-calibrar",
+   "tipo": "ordenar",
+   "titulo": "Calibrar el pH-metro",
+   "quien": "bea",
+   "intro": "Ordena el procedimiento de calibración.",
+   "fin": "¡pH-metro calibrado!",
+   "pasos": [
+    {
+     "texto": "Enjuagar y secar el electrodo",
+     "porque": "Siempre se empieza con el electrodo limpio."
+    },
+    {
+     "texto": "Medir el tampón pH 7,00",
+     "porque": "El punto medio primero."
+    },
+    {
+     "texto": "Enjuagar entre tampones",
+     "porque": "Evita arrastrar el anterior."
+    },
+    {
+     "texto": "Medir el tampón pH 4,00",
+     "porque": "Segundo punto, ácido."
+    },
+    {
+     "texto": "Medir el tampón pH 9,21",
+     "porque": "Tercer punto, básico."
+    },
+    {
+     "texto": "Medir la muestra",
+     "porque": "Con el aparato ya calibrado."
+    }
+   ]
+  },
+  {
+   "id": "z3-unidades",
+   "tipo": "memoria",
+   "titulo": "Unidades de concentración",
+   "quien": "bea",
+   "intro": "Empareja cada magnitud con su definición.",
+   "fin": "¡Unidades al día!",
+   "parejas": [
+    {
+     "a": "M",
+     "b": "mol / L"
+    },
+    {
+     "a": "Molalidad",
+     "b": "mol / kg"
+    },
+    {
+     "a": "N",
+     "b": "M · z"
+    },
+    {
+     "a": "% m/v",
+     "b": "g / 100 mL"
+    },
+    {
+     "a": "% v/v",
+     "b": "mL / 100 mL"
+    }
+   ]
+  },
+  {
+   "id": "z3-material",
+   "tipo": "elegir",
+   "titulo": "El material justo",
+   "quien": "bea",
+   "intro": "¿Qué material pide cada tarea?",
+   "fin": "¡Material elegido!",
+   "opciones": [
+    "Matraz",
+    "Pipeta aforada",
+    "Probeta",
+    "Bureta"
+   ],
+   "casos": [
+    {
+     "texto": "Preparar 250 mL exactos",
+     "icono": "frasco",
+     "correcta": "Matraz",
+     "porque": "El matraz contiene volumen exacto."
+    },
+    {
+     "texto": "Tomar 25,00 mL exactos",
+     "icono": "frasco",
+     "correcta": "Pipeta aforada",
+     "porque": "Toma volumen exacto."
+    },
+    {
+     "texto": "Medir ~50 mL deprisa",
+     "icono": "frasco",
+     "correcta": "Probeta",
+     "porque": "Es aproximada."
+    },
+    {
+     "texto": "Valorar gota a gota",
+     "icono": "frasco",
+     "correcta": "Bureta",
+     "porque": "Dosifica con precisión."
+    },
+    {
+     "texto": "Enrasar a la marca",
+     "icono": "frasco",
+     "correcta": "Matraz",
+     "porque": "La marca del aforo."
+    },
+    {
+     "texto": "Alícuota de 10,00 mL",
+     "icono": "frasco",
+     "correcta": "Pipeta aforada",
+     "porque": "Exacta."
+    }
+   ]
+  },
+  {
+   "id": "z3-pasos-solido",
+   "tipo": "ordenar",
+   "titulo": "Preparar desde un sólido",
+   "quien": "bea",
+   "intro": "Ordena los pasos de la preparación.",
+   "fin": "¡Disolución lista!",
+   "pasos": [
+    {
+     "texto": "Calcular los gramos",
+     "porque": "Primero se calcula."
+    },
+    {
+     "texto": "Pesar por diferencia",
+     "porque": "Así no se pierde soluto."
+    },
+    {
+     "texto": "Disolver en 20–30 % de agua",
+     "porque": "Poco volumen, para disolver bien."
+    },
+    {
+     "texto": "Pasar al matraz con arrastres",
+     "porque": "Transferencia cuantitativa."
+    },
+    {
+     "texto": "Enrasar gota a gota",
+     "porque": "A la marca, con el ojo a su altura."
+    },
+    {
+     "texto": "Mezclar con 20 inversiones",
+     "porque": "Homogeneizar y tapar."
+    }
+   ]
+  },
+  {
+   "id": "z3-pasos-acido",
+   "tipo": "ordenar",
+   "titulo": "Diluir un ácido",
+   "quien": "bea",
+   "intro": "Ordena: ¡ácido sobre agua!",
+   "fin": "¡Dilución segura!",
+   "pasos": [
+    {
+     "texto": "Poner agua en el matraz",
+     "porque": "Primero el agua, siempre."
+    },
+    {
+     "texto": "Añadir el ácido sobre el agua",
+     "porque": "Ácido sobre agua, nunca al revés."
+    },
+    {
+     "texto": "Dejar enfriar",
+     "porque": "La dilución desprende calor."
+    },
+    {
+     "texto": "Enrasar gota a gota",
+     "porque": "Ya a temperatura ambiente."
+    },
+    {
+     "texto": "Mezclar y etiquetar",
+     "porque": "Y anotar en el registro."
+    }
+   ]
+  },
+  {
+   "id": "z3-indicador",
+   "tipo": "elegir",
+   "titulo": "El indicador adecuado",
+   "quien": "bea",
+   "intro": "¿Qué indicador va con cada valoración?",
+   "fin": "¡Indicadores listos!",
+   "opciones": [
+    "Fenolftaleína",
+    "Rojo de metilo",
+    "Almidón",
+    "Negro de eriocromo T"
+   ],
+   "casos": [
+    {
+     "texto": "Ácido débil con base fuerte",
+     "icono": "tubo",
+     "correcta": "Fenolftaleína",
+     "porque": "Vira entre pH 8,2 y 10."
+    },
+    {
+     "texto": "Base débil con ácido fuerte",
+     "icono": "tubo",
+     "correcta": "Rojo de metilo",
+     "porque": "Vira entre pH 4,2 y 6,2."
+    },
+    {
+     "texto": "Valoración con yodo",
+     "icono": "tubo",
+     "correcta": "Almidón",
+     "porque": "Almidón + yodo: azul."
+    },
+    {
+     "texto": "Dureza con EDTA",
+     "icono": "gota",
+     "correcta": "Negro de eriocromo T",
+     "porque": "Se usa con tampón."
+    },
+    {
+     "texto": "Incoloro a rosa",
+     "icono": "tubo",
+     "correcta": "Fenolftaleína",
+     "porque": "Su viraje."
+    },
+    {
+     "texto": "De rojo a amarillo",
+     "icono": "tubo",
+     "correcta": "Rojo de metilo",
+     "porque": "Su viraje."
+    }
+   ]
+  },
+  {
+   "id": "z3-primario",
+   "tipo": "elegir",
+   "titulo": "¿Patrón primario?",
+   "quien": "bea",
+   "intro": "¿Sirve como patrón primario?",
+   "fin": "¡Armario ordenado!",
+   "opciones": [
+    "Sí, primario",
+    "No sirve"
+   ],
+   "casos": [
+    {
+     "texto": "Pureza 99,99 %, estable",
+     "icono": "frasco",
+     "correcta": "Sí, primario",
+     "porque": "Cumple todo."
+    },
+    {
+     "texto": "NaOH (absorbe agua)",
+     "icono": "frasco",
+     "correcta": "No sirve",
+     "porque": "Su masa cambia."
+    },
+    {
+     "texto": "Ftalato ácido de K",
+     "icono": "frasco",
+     "correcta": "Sí, primario",
+     "porque": "Masa molar alta y estable."
+    },
+    {
+     "texto": "HCl concentrado",
+     "icono": "frasco",
+     "correcta": "No sirve",
+     "porque": "Volátil."
+    },
+    {
+     "texto": "Na₂CO₃ anhidro",
+     "icono": "frasco",
+     "correcta": "Sí, primario",
+     "porque": "Estable y sin agua variable."
+    },
+    {
+     "texto": "KMnO₄",
+     "icono": "frasco",
+     "correcta": "No sirve",
+     "porque": "Se descompone."
+    }
+   ]
+  },
+  {
+   "id": "z3-pictos",
+   "tipo": "memoria",
+   "titulo": "Pictogramas GHS",
+   "quien": "bea",
+   "intro": "Empareja cada pictograma con su significado.",
+   "fin": "¡Pictogramas aprendidos!",
+   "parejas": [
+    {
+     "a": "Llama",
+     "b": "Inflamable"
+    },
+    {
+     "a": "Calavera",
+     "b": "Tóxico"
+    },
+    {
+     "a": "Corrosión",
+     "b": "Quema"
+    },
+    {
+     "a": "Exclam.",
+     "b": "Irritante"
+    },
+    {
+     "a": "H300–399",
+     "b": "Salud"
+    }
+   ]
+  },
+  {
+   "id": "z3-residuos",
+   "tipo": "elegir",
+   "titulo": "Cada residuo, a su sitio",
+   "quien": "bea",
+   "intro": "¿A qué contenedor va?",
+   "fin": "¡Residuos segregados!",
+   "opciones": [
+    "Halogenados",
+    "No halogen.",
+    "Metales",
+    "Neutralizar"
+   ],
+   "casos": [
+    {
+     "texto": "Diclorometano usado",
+     "icono": "bidon",
+     "correcta": "Halogenados",
+     "porque": "Lleva cloro."
+    },
+    {
+     "texto": "Acetona usada",
+     "icono": "bidon",
+     "correcta": "No halogen.",
+     "porque": "Sin halógenos."
+    },
+    {
+     "texto": "Cr(VI) en disolución",
+     "icono": "bidon",
+     "correcta": "Metales",
+     "porque": "Metal pesado."
+    },
+    {
+     "texto": "HCl diluido",
+     "icono": "bidon",
+     "correcta": "Neutralizar",
+     "porque": "Poco a poco."
+    },
+    {
+     "texto": "Cloroformo",
+     "icono": "bidon",
+     "correcta": "Halogenados",
+     "porque": "Halogenado."
+    },
+    {
+     "texto": "Etanol usado",
+     "icono": "bidon",
+     "correcta": "No halogen.",
+     "porque": "No halogenado."
+    }
+   ]
+  },
+  {
+   "id": "z3-lavado",
+   "tipo": "ordenar",
+   "titulo": "Lavar el material",
+   "quien": "bea",
+   "intro": "Ordena el lavado del material.",
+   "fin": "¡Material limpio!",
+   "pasos": [
+    {
+     "texto": "Quitar restos y vaciar",
+     "porque": "Primero los restos."
+    },
+    {
+     "texto": "Lavar con detergente y cepillo",
+     "porque": "Cepillo no abrasivo."
+    },
+    {
+     "texto": "Enjuagar con agua del grifo",
+     "porque": "Arrastra el detergente."
+    },
+    {
+     "texto": "Enjuagar con agua destilada",
+     "porque": "Más pura."
+    },
+    {
+     "texto": "Prueba de la gota",
+     "porque": "Película uniforme = limpio."
+    },
+    {
+     "texto": "Secar al aire y guardar",
+     "porque": "Sin calor y invertido."
+    }
+   ]
+  }
+ ]
+}

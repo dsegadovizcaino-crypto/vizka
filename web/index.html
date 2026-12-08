@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F5FD6">
+  <title>VIZKA · Juegos retro para aprender</title>
+  <meta name="description" content="VIZKA: RPG retro de 16 bits para estudiar asignaturas de laboratorio aprendiendo haciendo. Creados por Daniel Segado Vizcaíno.">
+  <meta property="og:title" content="VIZKA · Juegos retro para aprender">
+  <meta property="og:description" content="Tres RPG retro para estudiar FP de laboratorio aprendiendo haciendo. Se juegan en el navegador.">
+  <meta property="og:image" content="vizka-k-192.png">
+  <link rel="icon" type="image/png" href="vizka-k-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --fondo:#14141C; --panel:#1E2030; --borde:#2A2F44; --azul:#1F5FD6; --verde:#146B3A; --texto:#F4F1E8; --suave:#A9ADC1; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--fondo); color:var(--texto); font-family:Inter, system-ui, sans-serif; line-height:1.55; }
+    .envoltura { max-width:980px; margin:0 auto; padding:56px 22px 40px; }
+    header { text-align:center; margin-bottom:44px; }
+    header img.logo { width:292px; max-width:80%; image-rendering:pixelated; }
+    .lema { font-family:"Press Start 2P", monospace; font-size:13px; color:var(--suave); margin:22px 0 10px; letter-spacing:1px; }
+    header p { max-width:620px; margin:0 auto; color:var(--suave); }
+    .cartuchos { display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:22px; }
+    .cartucho { background:var(--panel); border:3px solid var(--borde); border-radius:10px; padding:22px; display:flex; flex-direction:column; box-shadow:0 6px 0 #0c0c12; transition:transform .12s, border-color .12s; }
+    .cartucho:hover { transform:translateY(-3px); border-color:var(--azul); }
+    .num { font-family:"Press Start 2P", monospace; font-size:10px; color:#5FA2FF; }
+    .cartucho h2 { font-family:"Press Start 2P", monospace; font-size:15px; line-height:1.5; margin:12px 0 6px; }
+    .modulo { font-size:13px; color:var(--suave); margin-bottom:12px; }
+    .cartucho p { font-size:14.5px; margin:0 0 16px; flex:1; }
+    .dato { font-size:13px; color:var(--suave); margin-bottom:18px; }
+    .dato b { color:var(--texto); }
+    a.jugar { display:block; text-align:center; text-decoration:none; font-family:"Press Start 2P", monospace; font-size:12px; color:var(--texto); background:var(--azul); padding:14px; border-radius:6px; box-shadow:inset 0 -4px 0 #123f94; }
+    a.jugar:hover { filter:brightness(1.15); }
+    .como { margin:48px 0 0; background:var(--panel); border:3px solid var(--borde); border-radius:10px; padding:22px 26px; }
+    .como h3 { font-family:"Press Start 2P", monospace; font-size:12px; color:#3FBF7F; margin:0 0 12px; }
+    .como ul { margin:0; padding-left:20px; color:var(--suave); font-size:14.5px; }
+    .como li { margin-bottom:6px; }
+    kbd { background:var(--borde); border-radius:4px; padding:1px 6px; font-size:12.5px; color:var(--texto); }
+    footer { text-align:center; color:var(--suave); font-size:13px; margin-top:40px; }
+    footer a { color:#5FA2FF; }
+  </style>
+</head>
+<body>
+  <div class="envoltura">
+    <header>
+      <img class="logo" src="vizka-logo.png" alt="VIZKA">
+      <div class="lema">APRENDER HACIENDO</div>
+      <p>RPG retro de 16 bits para estudiar asignaturas de laboratorio: practicas, resuelves misiones y respondes preguntas en vez de leer apuntes. Se juegan en el navegador, en el ordenador o en el móvil, y funcionan sin conexión.</p>
+    </header>
+
+    <main class="cartuchos">
+      <article class="cartucho">
+        <span class="num">CARTUCHO 01</span>
+        <h2>Almacén en Crisis</h2>
+        <div class="modulo">Almacenamiento y Distribución en el Laboratorio</div>
+        <p>Supera las inspecciones de un almacén de laboratorio, zona a zona: seguridad, clasificación de productos, logística, gestión y envasado.</p>
+        <div class="dato"><b>558</b> preguntas · prácticas · minijuegos</div>
+        <a class="jugar" href="almacen-en-crisis/">▶ JUGAR</a>
+      </article>
+      <article class="cartucho">
+        <span class="num">CARTUCHO 02</span>
+        <h2>Reacción en Cadena</h2>
+        <div class="modulo">Química Aplicada</div>
+        <p>Recorre las zonas de una planta química y resuelve sus misterios: mol y gases, orgánica, disoluciones, valoraciones y la sala de control.</p>
+        <div class="dato"><b>643</b> preguntas · prácticas · minijuegos</div>
+        <a class="jugar" href="reaccion-en-cadena/">▶ JUGAR</a>
+      </article>
+      <article class="cartucho">
+        <span class="num">CARTUCHO 03</span>
+        <h2>Lote Retenido</h2>
+        <div class="modulo">Pruebas Fisicoquímicas</div>
+        <p>Un lote de jarabe ha fallado seis ensayos. Mide densidades, viscosidades e índices de refracción en seis bancos de ensayo y supera la auditoría de acreditación.</p>
+        <div class="dato"><b>592</b> preguntas · mediciones en vivo · minijuegos</div>
+        <a class="jugar" href="lote-retenido/">▶ JUGAR</a>
+      </article>
+    </main>
+
+    <section class="como">
+      <h3>CÓMO SE JUEGA</h3>
+      <ul>
+        <li>Moverse: flechas o <kbd>WASD</kbd> · Aceptar (A): <kbd>Z</kbd>, <kbd>Intro</kbd> o <kbd>Espacio</kbd> · Menú (B): <kbd>X</kbd> o <kbd>Esc</kbd>.</li>
+        <li>En el móvil aparece una cruceta y los botones A y B. Se puede instalar como app desde el navegador.</li>
+        <li>La partida se guarda en tu navegador. Cada cartucho tiene la suya.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Diseño, juegos y marca VIZKA: <b>Daniel Segado Vizcaíno</b>, creados con IA (Claude Code).<br>
+      Arte, sonido y música generados en código. Preguntas redactadas con palabras propias; no incluye material del temario.<br>
+      <a href="https://github.com/dsegadovizcaino-crypto/vizka">Código en GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>

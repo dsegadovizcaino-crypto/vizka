@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1F5FD6" />
+    <title>VIZKA</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/k-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/k-16.png" />
+    <link rel="apple-touch-icon" href="icons/k-192.png" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #14141c; overflow: hidden; touch-action: none; -webkit-user-select: none; user-select: none; }
+      body { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      #juego { display: flex; align-items: center; justify-content: center; flex: 1; width: 100%; }
+      #juego canvas { image-rendering: pixelated; image-rendering: crisp-edges; display: block; }
+      #mando { display: none; }
+      body.tactil #juego { flex: 1; }
+      body.tactil #mando { display: flex; width: 100%; max-width: 520px; height: 170px; justify-content: space-between; align-items: center; padding: 0 22px 18px; box-sizing: border-box; }
+      .cruceta { position: relative; width: 132px; height: 132px; }
+      .cruceta button { position: absolute; width: 44px; height: 44px; }
+      .cruceta [data-boton="arriba"] { left: 44px; top: 0; }
+      .cruceta [data-boton="abajo"] { left: 44px; bottom: 0; }
+      .cruceta [data-boton="izquierda"] { left: 0; top: 44px; }
+      .cruceta [data-boton="derecha"] { right: 0; top: 44px; }
+      .cruceta .centro { position: absolute; left: 44px; top: 44px; width: 44px; height: 44px; background: #2a2f44; }
+      .ab { display: flex; gap: 18px; align-items: center; transform: rotate(-18deg); }
+      .ab button { width: 62px; height: 62px; border-radius: 50%; font: bold 22px monospace; color: #f4f1e8; }
+      button { border: 3px solid #14141c; background: #2a2f44; color: #f4f1e8; font: bold 16px monospace; box-shadow: inset 0 -4px 0 #1b1f2e; touch-action: none; padding: 0; }
+      button.activo { filter: brightness(1.4); box-shadow: none; }
+      .ab [data-boton="a"] { background: #1f5fd6; margin-top: -40px; }
+      .ab [data-boton="b"] { background: #146b3a; }
+      /* Móvil en horizontal: cruceta a la izquierda y A/B a la derecha, a los lados del juego. */
+      @media (orientation: landscape) {
+        body.tactil #mando { position: fixed; inset: 0; max-width: none; height: auto; padding: 0 max(14px, env(safe-area-inset-right)) 0 max(14px, env(safe-area-inset-left)); pointer-events: none; }
+        body.tactil .cruceta, body.tactil .ab { pointer-events: auto; }
+        body.tactil .ab { margin-right: 6px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="juego"></div>
+    <div id="mando" aria-label="Mando táctil">
+      <div class="cruceta">
+        <button data-boton="arriba" aria-label="Arriba">▲</button>
+        <button data-boton="izquierda" aria-label="Izquierda">◀</button>
+        <div class="centro"></div>
+        <button data-boton="derecha" aria-label="Derecha">▶</button>
+        <button data-boton="abajo" aria-label="Abajo">▼</button>
+      </div>
+      <div class="ab">
+        <button data-boton="b" aria-label="B">B</button>
+        <button data-boton="a" aria-label="A">A</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

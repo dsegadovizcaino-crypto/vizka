@@ -1,0 +1,201 @@
+{
+ "id": "taller",
+ "nombre": "Taller de Envasado",
+ "tiles": [
+  "########################",
+  "#......................#",
+  "#......................#",
+  "#.UU.E........eee..II..#",
+  "#......................#",
+  "#........mmmm..........#",
+  "#.LLL.................X#",
+  "#......................#",
+  "#......................#",
+  "#O...............TTTTTT#",
+  "#..........==..........#",
+  "#..c.......==..........#",
+  "#...c......==..........#",
+  "#..........==..........#",
+  "#......................#",
+  "########S##DD##S########"
+ ],
+ "leyenda": {
+  "#": "muro",
+  ".": "suelo",
+  "=": "banda",
+  "D": "puerta_int",
+  "S": "senal",
+  "m": "mesa",
+  "c": "caja",
+  "U": "autoclave",
+  "E": "estufa",
+  "L": "fregadero",
+  "I": "impresora",
+  "T": "taquilla",
+  "e": "estanteria",
+  "O": "lavaojos",
+  "X": "extintor"
+ },
+ "inicio": {
+  "x": 11,
+  "y": 14,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "ruiz",
+   "personaje": "ruiz",
+   "x": 9,
+   "y": 12,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!mision:M5.1",
+     "id": "ruiz_z5_empieza"
+    },
+    {
+     "si": "!mision:P5",
+     "id": "ruiz_z5_sigue"
+    },
+    {
+     "id": "ruiz_z5_fin"
+    }
+   ]
+  },
+  {
+   "id": "carmen",
+   "personaje": "carmen",
+   "x": 13,
+   "y": 6,
+   "dir": "izquierda",
+   "dialogos": [
+    {
+     "si": "!leidos:z5_:5",
+     "id": "carmen_ronda"
+    },
+    {
+     "si": "!mision:M5.1",
+     "id": "carmen_reto_m51"
+    },
+    {
+     "si": "!mision:M5.2",
+     "id": "carmen_reto_m52"
+    },
+    {
+     "si": "!mision:M5.3",
+     "id": "carmen_reto_m53"
+    },
+    {
+     "si": "!mision:M5.4",
+     "id": "carmen_ve_marta"
+    },
+    {
+     "id": "carmen_despues"
+    }
+   ]
+  },
+  {
+   "id": "marta",
+   "personaje": "marta",
+   "x": 19,
+   "y": 11,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!mision:M5.3",
+     "id": "marta_z5_espera"
+    },
+    {
+     "si": "!mision:M5.4",
+     "id": "marta_reto_m54"
+    },
+    {
+     "id": "marta_z5_despues"
+    }
+   ]
+  },
+  {
+   "id": "valdes",
+   "personaje": "valdes",
+   "x": 14,
+   "y": 13,
+   "dir": "izquierda",
+   "si": "mision:M5.4",
+   "dialogos": [
+    {
+     "si": "!mision:P5",
+     "id": "valdes_reto_p5"
+    },
+    {
+     "id": "valdes_sello_5"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 15,
+   "y": 3,
+   "dialogo": "z5_permeable",
+   "marca": true
+  },
+  {
+   "x": 20,
+   "y": 3,
+   "dialogo": "z5_etiqueta",
+   "marca": true
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "dialogo": "z5_tapon",
+   "marca": true
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "dialogo": "z5_sucio",
+   "marca": true
+  },
+  {
+   "x": 18,
+   "y": 9,
+   "dialogo": "z5_guantes",
+   "marca": true
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "dialogo": "cartel_autoclave"
+  },
+  {
+   "x": 8,
+   "y": 15,
+   "dialogo": "cartel_ghs"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 15,
+   "destino": {
+    "mapa": "patio",
+    "x": 17,
+    "y": 27,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 15,
+   "destino": {
+    "mapa": "patio",
+    "x": 18,
+    "y": 27,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "musica": "energia"
+}

@@ -1,0 +1,16 @@
+# Material del temario: es de CESUR y nunca se sube
+PDF temario/
+*.pdf
+
+# Copias de seguridad y duplicados locales
+*.zip
+GDD Lote Retenido.md
+
+# Se generan solos
+node_modules/
+dist/
+_site/
+*.log
+
+# Configuración local de Claude Code
+.claude/

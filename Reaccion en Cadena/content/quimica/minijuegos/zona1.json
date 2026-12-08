@@ -1,0 +1,301 @@
+{
+ "minijuegos": [
+  {
+   "id": "z1-unidades",
+   "tipo": "memoria",
+   "titulo": "Cada magnitud, su unidad",
+   "quien": "nuria",
+   "intro": "Empareja cada magnitud con su unidad.",
+   "fin": "¡Unidades en su sitio!",
+   "parejas": [
+    {
+     "a": "Cantidad",
+     "b": "mol"
+    },
+    {
+     "a": "Masa molar",
+     "b": "g/mol"
+    },
+    {
+     "a": "Vol. molar",
+     "b": "L/mol"
+    },
+    {
+     "a": "Masa molec.",
+     "b": "u"
+    },
+    {
+     "a": "N_A",
+     "b": "6,022·10²³"
+    }
+   ]
+  },
+  {
+   "id": "z1-leyes",
+   "tipo": "memoria",
+   "titulo": "Leyes de los gases",
+   "quien": "nuria",
+   "intro": "Cada ley con su fórmula.",
+   "fin": "¡Leyes dominadas!",
+   "parejas": [
+    {
+     "a": "Boyle",
+     "b": "P₁V₁=P₂V₂"
+    },
+    {
+     "a": "Charles",
+     "b": "V₁/T₁=V₂/T₂"
+    },
+    {
+     "a": "Gas ideal",
+     "b": "PV = nRT"
+    },
+    {
+     "a": "Dalton",
+     "b": "Suma de parciales"
+    },
+    {
+     "a": "Kelvin",
+     "b": "°C + 273"
+    }
+   ]
+  },
+  {
+   "id": "z1-linea-tiempo",
+   "tipo": "ordenar",
+   "titulo": "Línea del tiempo",
+   "quien": "nuria",
+   "intro": "Ordena los modelos del más antiguo al actual.",
+   "fin": "¡El museo está en orden!",
+   "pasos": [
+    {
+     "texto": "Dalton (1803): esfera maciza",
+     "porque": "Dalton fue el primero: esferas macizas."
+    },
+    {
+     "texto": "Thomson (1897): pudín de pasas",
+     "porque": "Thomson añade cargas: el pudín (1897)."
+    },
+    {
+     "texto": "Rutherford (1911): el núcleo",
+     "porque": "Rutherford descubre el núcleo (1911)."
+    },
+    {
+     "texto": "Bohr (1913): órbitas fijas",
+     "porque": "Bohr cuantiza las órbitas (1913)."
+    },
+    {
+     "texto": "Cuántico: orbitales",
+     "porque": "El modelo actual usa orbitales (años 20 y 30)."
+    }
+   ]
+  },
+  {
+   "id": "z1-aufbau",
+   "tipo": "ordenar",
+   "titulo": "Orden de llenado",
+   "quien": "nuria",
+   "intro": "Ordena cómo se llenan estas subcapas (Aufbau).",
+   "fin": "¡Aufbau perfecto!",
+   "pasos": [
+    {
+     "texto": "2p",
+     "porque": "Tras 2s va 2p."
+    },
+    {
+     "texto": "3s",
+     "porque": "Tras 2p va 3s."
+    },
+    {
+     "texto": "3p",
+     "porque": "Tras 3s va 3p."
+    },
+    {
+     "texto": "4s",
+     "porque": "Ojo: 4s va ANTES que 3d."
+    },
+    {
+     "texto": "3d",
+     "porque": "3d se llena después de 4s."
+    },
+    {
+     "texto": "4p",
+     "porque": "Tras 3d viene 4p."
+    }
+   ]
+  },
+  {
+   "id": "z1-familias",
+   "tipo": "memoria",
+   "titulo": "Familias de la tabla",
+   "quien": "nuria",
+   "intro": "Empareja cada elemento con su familia.",
+   "fin": "¡Familias reunidas!",
+   "parejas": [
+    {
+     "a": "Na",
+     "b": "Alcalino"
+    },
+    {
+     "a": "Cl",
+     "b": "Halógeno"
+    },
+    {
+     "a": "Ar",
+     "b": "Gas noble"
+    },
+    {
+     "a": "Fe",
+     "b": "Transición"
+    },
+    {
+     "a": "Si",
+     "b": "Metaloide"
+    },
+    {
+     "a": "U",
+     "b": "Actínido"
+    }
+   ]
+  },
+  {
+   "id": "z1-radios",
+   "tipo": "ordenar",
+   "titulo": "De menor a mayor radio",
+   "quien": "nuria",
+   "intro": "Ordena del átomo más pequeño al más grande.",
+   "fin": "¡Tendencia clavada!",
+   "pasos": [
+    {
+     "texto": "F (grupo 17, período 2)",
+     "porque": "El F es el más pequeño: derecha y arriba."
+    },
+    {
+     "texto": "O (grupo 16, período 2)",
+     "porque": "A la izquierda del F: algo mayor."
+    },
+    {
+     "texto": "N (grupo 15, período 2)",
+     "porque": "Más a la izquierda: mayor."
+    },
+    {
+     "texto": "C (grupo 14, período 2)",
+     "porque": "Más a la izquierda: mayor."
+    },
+    {
+     "texto": "Li (grupo 1, período 2)",
+     "porque": "Extremo izquierdo del período 2."
+    },
+    {
+     "texto": "Na (grupo 1, período 3)",
+     "porque": "Debajo del Li: un nivel más."
+    }
+   ]
+  },
+  {
+   "id": "z1-frascos",
+   "tipo": "elegir",
+   "titulo": "Frascos sin etiqueta",
+   "quien": "nuria",
+   "intro": "¿Qué tipo de compuesto es cada frasco?",
+   "fin": "¡Etiquetas puestas!",
+   "opciones": [
+    "Óxido",
+    "Hidruro",
+    "Sal binaria",
+    "Oxoácido",
+    "Oxosal",
+    "Hidróxido"
+   ],
+   "casos": [
+    {
+     "texto": "CaO",
+     "icono": "frasco",
+     "correcta": "Óxido",
+     "porque": "Metal + oxígeno: óxido (básico)."
+    },
+    {
+     "texto": "NaCl",
+     "icono": "frasco",
+     "correcta": "Sal binaria",
+     "porque": "Metal + no metal: sal binaria (-uro)."
+    },
+    {
+     "texto": "H₂SO₄",
+     "icono": "frasco",
+     "correcta": "Oxoácido",
+     "porque": "H + elemento + O: oxoácido."
+    },
+    {
+     "texto": "KNO₃",
+     "icono": "frasco",
+     "correcta": "Oxosal",
+     "porque": "Metal + oxoanión: oxosal (-ato)."
+    },
+    {
+     "texto": "Ca(OH)₂",
+     "icono": "frasco",
+     "correcta": "Hidróxido",
+     "porque": "Lleva OH⁻: hidróxido."
+    },
+    {
+     "texto": "HCl",
+     "icono": "frasco",
+     "correcta": "Hidruro",
+     "porque": "H + no metal: hidruro no metálico."
+    }
+   ]
+  },
+  {
+   "id": "z1-banco",
+   "tipo": "elegir",
+   "titulo": "Banco de pruebas",
+   "quien": "nuria",
+   "intro": "Mira cómo se comporta y di qué enlace tiene.",
+   "fin": "¡Banco superado!",
+   "opciones": [
+    "Iónico",
+    "Covalente",
+    "Metálico"
+   ],
+   "casos": [
+    {
+     "texto": "Conduce en sólido y brilla",
+     "icono": "bombilla",
+     "correcta": "Metálico",
+     "porque": "Conduce en sólido: metálico."
+    },
+    {
+     "texto": "Funde a 800 °C; conduce disuelto",
+     "icono": "llama",
+     "correcta": "Iónico",
+     "porque": "Fusión alta y conduce disuelto: iónico."
+    },
+    {
+     "texto": "Gas que no conduce",
+     "icono": "gas",
+     "correcta": "Covalente",
+     "porque": "Moléculas sin cargas libres: covalente."
+    },
+    {
+     "texto": "Se estira en hilos",
+     "icono": "caja",
+     "correcta": "Metálico",
+     "porque": "Dúctil: enlace metálico."
+    },
+    {
+     "texto": "Frágil: se parte en planos",
+     "icono": "caja",
+     "correcta": "Iónico",
+     "porque": "Cristal iónico: frágil."
+    },
+    {
+     "texto": "Se disuelve en aceite",
+     "icono": "gota",
+     "correcta": "Covalente",
+     "porque": "Apolar: covalente."
+    }
+   ]
+  }
+ ]
+}

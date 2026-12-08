@@ -1,0 +1,757 @@
+{
+ "id": "quimica",
+ "asignatura": "Química Aplicada (1249)",
+ "titulo": "Reacción en Cadena",
+ "presenta": "VIZKA presenta",
+ "cartucho": "Cartucho 02",
+ "examen": {
+  "fecha": "2027-01-15",
+  "hora": "16:00",
+  "numPreguntas": 40,
+  "duracionMin": 60
+ },
+ "srs": {
+  "intervalos": [
+   1,
+   2,
+   4,
+   7,
+   14
+  ],
+  "acortarDesde": "2027-01-08",
+  "factorAcortado": 0.5
+ },
+ "turnoNoche": {
+  "nuevasPorDia": 5
+ },
+ "misiones": {
+  "vidas": 5
+ },
+ "monedas": {
+  "porAcierto": 1,
+  "costePista": 1,
+  "inicial": 3
+ },
+ "umbrales": {
+  "rojo": 50,
+  "naranja": 70,
+  "amarillo": 85
+ },
+ "aspectosJugador": [
+  {
+   "nombre": "Técnico",
+   "femenino": false,
+   "apariencia": {
+    "piel": "#f2c6a0",
+    "pelo": "#5a3a22",
+    "ropa": "#f4f4f4",
+    "pantalon": "#3a4a6a",
+    "gafas": true
+   }
+  },
+  {
+   "nombre": "Técnica",
+   "femenino": true,
+   "apariencia": {
+    "piel": "#f2c6a0",
+    "pelo": "#3a2418",
+    "peloLargo": true,
+    "ropa": "#f4f4f4",
+    "pantalon": "#3a4a6a",
+    "gafas": true
+   }
+  },
+  {
+   "nombre": "Técnico",
+   "femenino": false,
+   "apariencia": {
+    "piel": "#a8714a",
+    "pelo": "#1e1612",
+    "ropa": "#f4f4f4",
+    "pantalon": "#2f5a4a",
+    "gafas": true
+   }
+  },
+  {
+   "nombre": "Técnica",
+   "femenino": true,
+   "apariencia": {
+    "piel": "#c98e64",
+    "pelo": "#b8462e",
+    "peloLargo": true,
+    "ropa": "#f4f4f4",
+    "pantalon": "#5a3a6a",
+    "gafas": true
+   }
+  }
+ ],
+ "textos": {
+  "gameOver": "GAME OVER",
+  "gameOverSub": "Fuga térmica",
+  "vidas": "Matraces",
+  "monedas": "Presupuesto",
+  "turnoNoche": "Turno de noche",
+  "ficha": "Ficha del técnico",
+  "pista": "Tubi te ayuda: quita dos opciones incorrectas.",
+  "ayudante": "tubi",
+  "manual": "Manual del técnico",
+  "sinPracticar": "Primero haz una misión: aún no has practicado nada."
+ },
+ "practica": {
+  "aciertosSeguidos": 3
+ },
+ "cobertura": {
+  "apartado": 4,
+  "introduccion": 2
+ },
+ "unidades": [
+  {
+   "num": 1,
+   "nombre": "Elementos y compuestos inorgánicos",
+   "peso": 16.5,
+   "objetivo": 126,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Mol"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Concepto de mol y número de Avogadro"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Masa molar y cálculos mol-masa"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Relación mol-volumen en gases"
+    },
+    {
+     "id": "1.4",
+     "titulo": "Composición porcentual y fórmulas químicas"
+    },
+    {
+     "id": "2",
+     "titulo": "Leyes de los gases perfectos"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Ley de Boyle-Mariotte"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Ley de Charles-Gay Lussac"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Ecuación de estado de gases ideales"
+    },
+    {
+     "id": "2.4",
+     "titulo": "Mezclas de gases y presiones parciales"
+    },
+    {
+     "id": "3",
+     "titulo": "Átomo y modelos atómicos"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Modelos atómicos clásicos"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Modelo atómico de Bohr"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Modelo cuántico actual"
+    },
+    {
+     "id": "3.4",
+     "titulo": "Configuración electrónica"
+    },
+    {
+     "id": "4",
+     "titulo": "Tipos de elementos químicos. La tabla periódica"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Construcción de la tabla periódica"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Grupos y períodos"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Metales, no metales y metaloides"
+    },
+    {
+     "id": "4.4",
+     "titulo": "Elementos de transición y tierras raras"
+    },
+    {
+     "id": "5",
+     "titulo": "Propiedades periódicas"
+    },
+    {
+     "id": "5.1",
+     "titulo": "Radio atómico e iónico"
+    },
+    {
+     "id": "5.2",
+     "titulo": "Energía de ionización"
+    },
+    {
+     "id": "5.3",
+     "titulo": "Afinidad electrónica"
+    },
+    {
+     "id": "5.4",
+     "titulo": "Electronegatividad"
+    },
+    {
+     "id": "6",
+     "titulo": "Nomenclatura y formulación inorgánica"
+    },
+    {
+     "id": "6.1",
+     "titulo": "Compuestos binarios"
+    },
+    {
+     "id": "6.2",
+     "titulo": "Oxoácidos y oxosales"
+    },
+    {
+     "id": "6.3",
+     "titulo": "Hidróxidos y sales ácidas"
+    },
+    {
+     "id": "6.4",
+     "titulo": "Nomenclatura de coordinación"
+    },
+    {
+     "id": "7",
+     "titulo": "Enlace químico. Tipos de enlace"
+    },
+    {
+     "id": "7.1",
+     "titulo": "Enlace iónico"
+    },
+    {
+     "id": "7.2",
+     "titulo": "Enlace covalente"
+    },
+    {
+     "id": "7.3",
+     "titulo": "Enlace metálico"
+    },
+    {
+     "id": "7.4",
+     "titulo": "Técnicas de identificación y seguridad"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "nombre": "Funciones orgánicas",
+   "peso": 20.3,
+   "objetivo": 120,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Estructura y propiedades del átomo de carbono"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Configuración electrónica del carbono"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Hibridación sp³, sp² y sp"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Capacidad de concatenación"
+    },
+    {
+     "id": "1.4",
+     "titulo": "Tetravalencia del carbono"
+    },
+    {
+     "id": "2",
+     "titulo": "Nomenclatura y formulación orgánica"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Reglas básicas de nomenclatura IUPAC"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Nomenclatura de hidrocarburos insaturados"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Nomenclatura de compuestos aromáticos"
+    },
+    {
+     "id": "2.4",
+     "titulo": "Nomenclatura de grupos funcionales"
+    },
+    {
+     "id": "3",
+     "titulo": "Enlaces de carbono"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Enlace simple C-C"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Enlace doble C=C"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Enlace triple C≡C"
+    },
+    {
+     "id": "3.4",
+     "titulo": "Enlaces carbono-heteroátomo"
+    },
+    {
+     "id": "4",
+     "titulo": "Análisis de las principales funciones orgánicas"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Funciones oxigenadas"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Funciones nitrogenadas"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Técnicas de identificación de grupos funcionales"
+    },
+    {
+     "id": "4.4",
+     "titulo": "Riesgos y prevención en compuestos orgánicos"
+    },
+    {
+     "id": "5",
+     "titulo": "Principales reacciones orgánicas"
+    },
+    {
+     "id": "5.1",
+     "titulo": "Reacciones de sustitución"
+    },
+    {
+     "id": "5.2",
+     "titulo": "Reacciones de eliminación"
+    },
+    {
+     "id": "5.3",
+     "titulo": "Reacciones de adición"
+    },
+    {
+     "id": "5.4",
+     "titulo": "Reacciones de oxidación-reducción orgánica"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "nombre": "Mezclas y disoluciones",
+   "peso": 26.1,
+   "objetivo": 158,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Disoluciones"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Concepto de disolución, soluto y disolvente"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Tipos de disoluciones"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Solubilidad y factores que la afectan"
+    },
+    {
+     "id": "1.4",
+     "titulo": "Proceso de disolución a nivel molecular"
+    },
+    {
+     "id": "2",
+     "titulo": "Propiedades de las disoluciones"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Propiedades coligativas"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Conductividad eléctrica"
+    },
+    {
+     "id": "2.3",
+     "titulo": "pH y propiedades ácido-base"
+    },
+    {
+     "id": "2.4",
+     "titulo": "Densidad y propiedades físicas"
+    },
+    {
+     "id": "3",
+     "titulo": "Cálculo de concentraciones"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Concentraciones físicas"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Concentraciones químicas"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Conversiones entre unidades"
+    },
+    {
+     "id": "3.4",
+     "titulo": "Diluciones y mezclas"
+    },
+    {
+     "id": "4",
+     "titulo": "Medidas de masas y volúmenes"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Balanzas analíticas y técnicas de pesada"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Material volumétrico de precisión"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Técnicas de medida volumétrica"
+    },
+    {
+     "id": "4.4",
+     "titulo": "Control de errores y exactitud"
+    },
+    {
+     "id": "5",
+     "titulo": "Preparación de disoluciones"
+    },
+    {
+     "id": "5.1",
+     "titulo": "Preparación a partir de soluto sólido"
+    },
+    {
+     "id": "5.2",
+     "titulo": "Preparación por dilución"
+    },
+    {
+     "id": "5.3",
+     "titulo": "Selección de material y reactivos"
+    },
+    {
+     "id": "5.4",
+     "titulo": "Procedimientos normalizados (PON)"
+    },
+    {
+     "id": "6",
+     "titulo": "Valoración de disoluciones"
+    },
+    {
+     "id": "6.1",
+     "titulo": "Fundamentos de valoraciones"
+    },
+    {
+     "id": "6.2",
+     "titulo": "Técnicas de valoración"
+    },
+    {
+     "id": "6.3",
+     "titulo": "Cálculos de valoración"
+    },
+    {
+     "id": "7",
+     "titulo": "Sustancias patrón"
+    },
+    {
+     "id": "7.1",
+     "titulo": "Características de patrones primarios"
+    },
+    {
+     "id": "7.2",
+     "titulo": "Preparación de patrones secundarios"
+    },
+    {
+     "id": "7.3",
+     "titulo": "Conservación y almacenamiento"
+    },
+    {
+     "id": "8",
+     "titulo": "Normas de calidad, salud laboral y protección ambiental"
+    },
+    {
+     "id": "8.1",
+     "titulo": "Equipos de protección individual"
+    },
+    {
+     "id": "8.2",
+     "titulo": "Fichas de seguridad de reactivos"
+    },
+    {
+     "id": "8.3",
+     "titulo": "Gestión de residuos químicos"
+    },
+    {
+     "id": "9",
+     "titulo": "Orden y limpieza durante las fases del proceso"
+    },
+    {
+     "id": "9.1",
+     "titulo": "Preparación del área de trabajo"
+    },
+    {
+     "id": "9.2",
+     "titulo": "Limpieza de material de vidrio"
+    },
+    {
+     "id": "9.3",
+     "titulo": "Etiquetado e identificación"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "nombre": "Reacciones químicas",
+   "peso": 17.5,
+   "objetivo": 105,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Ley de Lavoisier, reacciones y estequiometría"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Conservación de la masa y ajuste de ecuaciones"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Clasificación de las reacciones químicas"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Pureza de reactivos y reactivo limitante"
+    },
+    {
+     "id": "1.4",
+     "titulo": "Cálculos estequiométricos: masa, moles y volumen"
+    },
+    {
+     "id": "1.5",
+     "titulo": "Reacciones en disolución: estequiometría volumétrica"
+    },
+    {
+     "id": "2",
+     "titulo": "Velocidad de reacción y equilibrio químico"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Velocidad de reacción: concepto y expresión"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Factores que afectan a la velocidad"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Equilibrio químico y constante de equilibrio"
+    },
+    {
+     "id": "2.4",
+     "titulo": "Principio de Le Chatelier"
+    },
+    {
+     "id": "2.5",
+     "titulo": "Equilibrios ácido-base y de solubilidad"
+    },
+    {
+     "id": "3",
+     "titulo": "Termoquímica"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Entalpía y calor de reacción"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Ley de Hess y entalpías de formación"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Calorimetría"
+    },
+    {
+     "id": "3.4",
+     "titulo": "Calor en la preparación de disoluciones"
+    },
+    {
+     "id": "3.5",
+     "titulo": "Aplicaciones industriales de la termoquímica"
+    },
+    {
+     "id": "4",
+     "titulo": "Electroquímica"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Reacciones redox: oxidación, reducción y ajuste"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Pilas galvánicas y potencial de celda"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Electrólisis: fundamentos y aplicaciones"
+    },
+    {
+     "id": "4.4",
+     "titulo": "Corrosión electroquímica y protección"
+    },
+    {
+     "id": "4.5",
+     "titulo": "Riesgos en reacciones redox y electroquímica"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "nombre": "Procesos de producción química",
+   "peso": 19.6,
+   "objetivo": 115,
+   "apartados": [
+    {
+     "id": "1",
+     "titulo": "Química de laboratorio y química industrial"
+    },
+    {
+     "id": "1.1",
+     "titulo": "Laboratorio frente a industria"
+    },
+    {
+     "id": "1.2",
+     "titulo": "Sectores y subsectores de la industria química"
+    },
+    {
+     "id": "1.3",
+     "titulo": "Productos de la industria química básica"
+    },
+    {
+     "id": "1.4",
+     "titulo": "Química verde y sostenibilidad"
+    },
+    {
+     "id": "1.5",
+     "titulo": "Seguridad y medioambiente en la industria"
+    },
+    {
+     "id": "2",
+     "titulo": "Procesos de fabricación más usuales"
+    },
+    {
+     "id": "2.1",
+     "titulo": "Proceso de contacto (ácido sulfúrico)"
+    },
+    {
+     "id": "2.2",
+     "titulo": "Proceso Haber-Bosch (amoniaco)"
+    },
+    {
+     "id": "2.3",
+     "titulo": "Proceso cloro-álcali y electrólisis industrial"
+    },
+    {
+     "id": "2.4",
+     "titulo": "Procesos petroquímicos: craqueo y reformado"
+    },
+    {
+     "id": "2.5",
+     "titulo": "Obtención de una sustancia en el laboratorio"
+    },
+    {
+     "id": "3",
+     "titulo": "Diagramas de flujo y simbología"
+    },
+    {
+     "id": "3.1",
+     "titulo": "Tipos de diagramas: BFD, PFD y P&ID"
+    },
+    {
+     "id": "3.2",
+     "titulo": "Simbología normalizada de equipos"
+    },
+    {
+     "id": "3.3",
+     "titulo": "Simbología de instrumentación y control"
+    },
+    {
+     "id": "3.4",
+     "titulo": "Lectura e interpretación de diagramas"
+    },
+    {
+     "id": "3.5",
+     "titulo": "Elaboración de diagramas sencillos"
+    },
+    {
+     "id": "4",
+     "titulo": "Equipos industriales"
+    },
+    {
+     "id": "4.1",
+     "titulo": "Reactores químicos industriales"
+    },
+    {
+     "id": "4.2",
+     "titulo": "Equipos de separación"
+    },
+    {
+     "id": "4.3",
+     "titulo": "Intercambiadores de calor"
+    },
+    {
+     "id": "4.4",
+     "titulo": "Bombas y compresores"
+    },
+    {
+     "id": "4.5",
+     "titulo": "Eficiencia energética y sostenibilidad"
+    }
+   ]
+  }
+ ],
+ "creditos": [
+  "La planta Nexo vuelve a funcionar.",
+  "El R-101 está estable.",
+  "Los 5 sellos brillan.",
+  "",
+  "Dr. Ferrer · Tubi · Nuria · Óscar",
+  "Bea · Víctor · Ramón · Montero",
+  "",
+  "Química Aplicada · módulo 1249",
+  "Gracias, {nombre}.",
+  "Ahora, a por el examen."
+ ]
+}

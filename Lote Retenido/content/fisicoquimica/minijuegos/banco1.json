@@ -1,0 +1,689 @@
+{
+ "minijuegos": [
+  {
+   "quien": "ferrer",
+   "id": "b1-equipos-mj",
+   "tipo": "memoria",
+   "titulo": "Equipo y su uso",
+   "intro": "Empareja cada equipo con su uso.",
+   "fin": "¡Banco equipado!",
+   "parejas": [
+    {
+     "a": "pH-metro",
+     "b": "Mide el pH"
+    },
+    {
+     "a": "Densímetro",
+     "b": "Mide ρ"
+    },
+    {
+     "a": "Pipeta",
+     "b": "Dosifica"
+    },
+    {
+     "a": "Balanza",
+     "b": "Pesa"
+    },
+    {
+     "a": "Capilar",
+     "b": "Punto fusión"
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-averia-mj",
+   "tipo": "ordenar",
+   "titulo": "Protocolo de avería",
+   "intro": "Ordena los pasos ante una avería.",
+   "fin": "¡Avería bajo control!",
+   "pasos": [
+    {
+     "texto": "Documentar el problema",
+     "porque": "Primero se anota qué pasa y cuándo."
+    },
+    {
+     "texto": "Aplicar el árbol de diagnóstico",
+     "porque": "Se acotan causas, de lo fácil a lo difícil."
+    },
+    {
+     "texto": "Reparar solo lo menor",
+     "porque": "Solo lo que entra en tu competencia."
+    },
+    {
+     "texto": "Escalar si excede tu competencia",
+     "porque": "Si no lo resuelves, llama al servicio técnico."
+    },
+    {
+     "texto": "Registrar la intervención",
+     "porque": "Todo queda en la hoja de vida del equipo."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-jerarquia-mj",
+   "tipo": "ordenar",
+   "titulo": "Medidas preventivas",
+   "intro": "Ordena la jerarquía, de la mejor a la última.",
+   "fin": "¡Jerarquía en su sitio!",
+   "pasos": [
+    {
+     "texto": "Eliminar el riesgo",
+     "porque": "Lo primero es suprimir el peligro."
+    },
+    {
+     "texto": "Reducirlo en origen",
+     "porque": "Si no se elimina, se reduce en el origen."
+    },
+    {
+     "texto": "Protección colectiva",
+     "porque": "Después, protección para todos: campana."
+    },
+    {
+     "texto": "Protección individual (EPI)",
+     "porque": "El EPI es lo último: protege a uno solo."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-fuerzas-mj",
+   "tipo": "ordenar",
+   "titulo": "Fuerzas entre moléculas",
+   "intro": "Ordénalas de menor a mayor intensidad.",
+   "fin": "¡Fuerzas ordenadas!",
+   "pasos": [
+    {
+     "texto": "London (dispersión)",
+     "porque": "La más débil: aparece en todas."
+    },
+    {
+     "texto": "Dipolo-dipolo",
+     "porque": "Más intensa que London: moléculas polares."
+    },
+    {
+     "texto": "Enlace de hidrógeno",
+     "porque": "La mayor: H unido a O, N o F."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-prop-mj",
+   "tipo": "memoria",
+   "titulo": "Magnitud y unidad",
+   "intro": "Empareja cada magnitud con su unidad.",
+   "fin": "¡Unidades correctas!",
+   "parejas": [
+    {
+     "a": "Densidad",
+     "b": "g/cm³"
+    },
+    {
+     "a": "Calor Q",
+     "b": "J"
+    },
+    {
+     "a": "ρ relativa",
+     "b": "Sin unidad"
+    },
+    {
+     "a": "Cond. elec.",
+     "b": "S/m"
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-fases-mj",
+   "tipo": "elegir",
+   "titulo": "Condiciones de fase",
+   "intro": "Elige el concepto de cada caso.",
+   "fin": "¡Diagrama dominado!",
+   "opciones": [
+    "Punto triple",
+    "Punto crítico",
+    "Liofilización",
+    "Supercrítico"
+   ],
+   "casos": [
+    {
+     "texto": "3 fases a la vez",
+     "icono": "rombo",
+     "correcta": "Punto triple",
+     "porque": "Sólido, líquido y gas coexisten: triple."
+    },
+    {
+     "texto": "Límite líquido-gas",
+     "icono": "termometro",
+     "correcta": "Punto crítico",
+     "porque": "Por encima ya no se distingue líquido de gas."
+    },
+    {
+     "texto": "Secar sublimando hielo",
+     "icono": "frio",
+     "correcta": "Liofilización",
+     "porque": "Opera bajo el punto triple: sublima el hielo."
+    },
+    {
+     "texto": "Fluido entre líquido y gas",
+     "icono": "gas",
+     "correcta": "Supercrítico",
+     "porque": "Sobre el punto crítico: fluido supercrítico."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-coli-mj",
+   "tipo": "memoria",
+   "titulo": "Efecto del soluto",
+   "intro": "Empareja cada propiedad con su efecto.",
+   "fin": "¡Coligativas claras!",
+   "parejas": [
+    {
+     "a": "P de vapor",
+     "b": "Baja"
+    },
+    {
+     "a": "Ebullición",
+     "b": "Sube"
+    },
+    {
+     "a": "Congelación",
+     "b": "Desciende"
+    },
+    {
+     "a": "Kc agua",
+     "b": "1,86"
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-dunoy-mj",
+   "tipo": "ordenar",
+   "titulo": "Anillo de Du Noüy",
+   "intro": "Ordena el ensayo de tensión superficial.",
+   "fin": "¡Tensión medida!",
+   "pasos": [
+    {
+     "texto": "Limpiar el anillo y la cubeta",
+     "porque": "Una traza de grasa falsea la tensión."
+    },
+    {
+     "texto": "Calibrar con agua destilada",
+     "porque": "Se valida el equipo antes de la serie."
+    },
+    {
+     "texto": "Termostatizar la muestra",
+     "porque": "La tensión baja con la temperatura."
+    },
+    {
+     "texto": "Sumergir el anillo en el líquido",
+     "porque": "El anillo debe tocar el líquido."
+    },
+    {
+     "texto": "Tirar y leer la fuerza al soltarse",
+     "porque": "La fuerza de desprendimiento da la tensión."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-giro-mj",
+   "tipo": "elegir",
+   "titulo": "Gira o no gira",
+   "intro": "Elige cómo gira la luz cada sustancia.",
+   "fin": "¡Polarímetro dominado!",
+   "opciones": [
+    "Dextrógira",
+    "Levógira",
+    "Sin giro"
+   ],
+   "casos": [
+    {
+     "texto": "R-(+)-limoneno",
+     "icono": "frasco",
+     "correcta": "Dextrógira",
+     "porque": "El signo (+) indica giro a la derecha."
+    },
+    {
+     "texto": "L-mentol, −49,0°",
+     "icono": "frasco",
+     "correcta": "Levógira",
+     "porque": "Signo negativo: giro a la izquierda."
+    },
+    {
+     "texto": "Mezcla racémica",
+     "icono": "frasco",
+     "correcta": "Sin giro",
+     "porque": "Los giros opuestos se cancelan."
+    },
+    {
+     "texto": "Sacarosa, +66,5°",
+     "icono": "frasco",
+     "correcta": "Dextrógira",
+     "porque": "Sacarosa: giro positivo, dextrógira."
+    },
+    {
+     "texto": "Fructosa natural",
+     "icono": "frasco",
+     "correcta": "Levógira",
+     "porque": "⚠ La fructosa natural es levógira (≈ −92°)."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-almacen-mj",
+   "tipo": "clasificar",
+   "titulo": "¿Dónde se guarda?",
+   "intro": "Lleva cada reactivo a su sitio con ←→ y suéltalo con A.",
+   "fin": "¡Almacén en orden!",
+   "grupos": [
+    "Oscuro",
+    "Frío",
+    "Desecador"
+   ],
+   "items": [
+    {
+     "texto": "Reactivo fotosensible",
+     "grupo": 0,
+     "porque": "Si la luz lo degrada: armario oscuro o vidrio topacio."
+    },
+    {
+     "texto": "Se estropea con la luz",
+     "grupo": 0,
+     "porque": "La luz lo degrada: va al armario oscuro."
+    },
+    {
+     "texto": "Reactivo termolábil",
+     "grupo": 1,
+     "porque": "Termolábil: el calor lo degrada. Va refrigerado."
+    },
+    {
+     "texto": "Se degrada con el calor",
+     "grupo": 1,
+     "porque": "Lo que el calor degrada se guarda en frío."
+    },
+    {
+     "texto": "Sustancia higroscópica",
+     "grupo": 2,
+     "porque": "Higroscópica: chupa humedad del aire. Al desecador."
+    },
+    {
+     "texto": "Absorbe agua del aire",
+     "grupo": 2,
+     "porque": "Si absorbe humedad, se guarda en el desecador."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-calib-mj",
+   "tipo": "clasificar",
+   "titulo": "¿Calibrar o verificar?",
+   "intro": "Calibrar compara con un patrón. Verificar comprueba límites.",
+   "fin": "¡Metrología clara!",
+   "grupos": [
+    "Calibrar",
+    "Verificar"
+   ],
+   "items": [
+    {
+     "texto": "Lectura frente a patrón",
+     "grupo": 0,
+     "porque": "Relacionar la lectura con un patrón es calibrar."
+    },
+    {
+     "texto": "Calcula el ajuste",
+     "grupo": 0,
+     "porque": "Los parámetros de ajuste salen de la calibración."
+    },
+    {
+     "texto": "Patrón primario",
+     "grupo": 0,
+     "porque": "Los patrones primarios, máxima precisión, calibran."
+    },
+    {
+     "texto": "Patrón con trazabilidad",
+     "grupo": 0,
+     "porque": "La calibración pide un patrón trazable."
+    },
+    {
+     "texto": "Sigue estable",
+     "grupo": 1,
+     "porque": "Confirmar que el equipo sigue estable es verificar."
+    },
+    {
+     "texto": "Dentro de los límites",
+     "grupo": 1,
+     "porque": "Verificar: comprobar que sigue dentro de límites."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-intruso-mj",
+   "tipo": "intruso",
+   "titulo": "El intruso de PRL",
+   "intro": "De cada cuatro, uno sobra. ¿Cuál? Elígelo con A.",
+   "fin": "¡Ojo de prevencionista!",
+   "rondas": [
+    {
+     "items": [
+      "Campana extractora",
+      "Ducha de emergencia",
+      "Ventilación localizada",
+      "Guantes"
+     ],
+     "intruso": "Guantes",
+     "porque": "Los guantes son un EPI. Lo demás es protección colectiva."
+    },
+    {
+     "items": [
+      "Etanol",
+      "Acetato de etilo",
+      "Agua con surfactante",
+      "Cloroformo"
+     ],
+     "intruso": "Cloroformo",
+     "porque": "El cloroformo es tradicional. Los otros tres son verdes."
+    },
+    {
+     "items": [
+      "Diclorometano",
+      "Cloroformo usado",
+      "Tetracloruro de carbono",
+      "Etanol usado"
+     ],
+     "intruso": "Etanol usado",
+     "porque": "El etanol no lleva halógenos: va con los no halogenados."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-estados-mj",
+   "tipo": "clasificar",
+   "titulo": "Sólido, líquido o gas",
+   "intro": "Lleva cada rasgo al estado de agregación que le toca.",
+   "fin": "¡Estados dominados!",
+   "grupos": [
+    "Sólido",
+    "Líquido",
+    "Gas"
+   ],
+   "items": [
+    {
+     "texto": "Posiciones fijas, vibran",
+     "grupo": 0,
+     "porque": "En el sólido las partículas solo vibran en su sitio."
+    },
+    {
+     "texto": "Red cristalina regular",
+     "grupo": 0,
+     "porque": "Una red regular es propia del sólido cristalino."
+    },
+    {
+     "texto": "Toma la forma del recipiente",
+     "grupo": 1,
+     "porque": "El líquido toma la forma del recipiente."
+    },
+    {
+     "texto": "Se desplazan en contacto",
+     "grupo": 1,
+     "porque": "En el líquido se tocan pero se desplazan."
+    },
+    {
+     "texto": "Expansión ilimitada",
+     "grupo": 2,
+     "porque": "El gas ocupa todo el volumen que le dejen."
+    },
+    {
+     "texto": "Muy compresible",
+     "grupo": 2,
+     "porque": "Partículas separadas: el gas se comprime mucho."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-formulas-mj",
+   "tipo": "formula",
+   "titulo": "Monta la fórmula",
+   "intro": "Pon cada ficha en su hueco. Sobran fichas: ¡cuidado!",
+   "fin": "¡Fórmulas montadas!",
+   "formulas": [
+    {
+     "nombre": "Densidad",
+     "plantilla": "ρ = _ / _",
+     "huecos": [
+      "m",
+      "V"
+     ],
+     "senuelos": [
+      "T",
+      "c"
+     ],
+     "porque": "Densidad = masa entre volumen: ρ = m / V."
+    },
+    {
+     "nombre": "Calor para calentar",
+     "plantilla": "Q = _ · _ · _",
+     "huecos": [
+      "m",
+      "c",
+      "ΔT"
+     ],
+     "senuelos": [
+      "V",
+      "ρ"
+     ],
+     "porque": "Q = m · c · ΔT: masa, calor específico y salto de T."
+    },
+    {
+     "nombre": "Densidad relativa (sin unidades)",
+     "plantilla": "ρrel = _ / _",
+     "huecos": [
+      "ρ",
+      "ρ H₂O"
+     ],
+     "senuelos": [
+      "m"
+     ],
+     "porque": "Relativa: la densidad entre la del agua. Sin unidades."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-fases2-mj",
+   "tipo": "intruso",
+   "titulo": "El intruso de las fases",
+   "intro": "De cada cuatro, uno sobra. ¿Cuál? Elígelo con A.",
+   "fin": "¡Diagrama de fases dominado!",
+   "rondas": [
+    {
+     "items": [
+      "Coexisten 3 fases",
+      "P y T únicas",
+      "Debajo no hay líquido",
+      "Fluido supercrítico"
+     ],
+     "intruso": "Fluido supercrítico",
+     "porque": "Supercrítico: punto crítico. Lo demás es del triple."
+    },
+    {
+     "items": [
+      "Destilación",
+      "Cristalización",
+      "Liofilización",
+      "Ósmosis inversa"
+     ],
+     "intruso": "Ósmosis inversa",
+     "porque": "Las otras usan cambios de fase; la ósmosis, una membrana."
+    },
+    {
+     "items": [
+      "Hielo seco",
+      "Liofilizar",
+      "Bajo el punto triple",
+      "Hervir agua a 1 atm"
+     ],
+     "intruso": "Hervir agua a 1 atm",
+     "porque": "Hervir es pasar de líquido a vapor. Lo demás es sublimar."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-coliform-mj",
+   "tipo": "formula",
+   "titulo": "Fórmulas coligativas",
+   "intro": "Pon cada ficha en su hueco. Sobran fichas: ¡cuidado!",
+   "fin": "¡Coligativas montadas!",
+   "formulas": [
+    {
+     "nombre": "Crioscopía",
+     "plantilla": "ΔTc = _ · _",
+     "huecos": [
+      "Kc",
+      "m"
+     ],
+     "senuelos": [
+      "M",
+      "T"
+     ],
+     "porque": "ΔTc = Kc · m: constante del disolvente por molalidad."
+    },
+    {
+     "nombre": "Ebulloscopia",
+     "plantilla": "ΔTe = _ · _",
+     "huecos": [
+      "Ke",
+      "m"
+     ],
+     "senuelos": [
+      "Kc",
+      "V"
+     ],
+     "porque": "ΔTe = Ke · m. Ke es la constante de ebullición."
+    },
+    {
+     "nombre": "Presión osmótica",
+     "plantilla": "π = _ · _ · _",
+     "huecos": [
+      "M",
+      "R",
+      "T"
+     ],
+     "senuelos": [
+      "m",
+      "g"
+     ],
+     "porque": "Van't Hoff: π = M · R · T, con la T en kelvin."
+    },
+    {
+     "nombre": "Ley de Raoult",
+     "plantilla": "P = _ · _",
+     "huecos": [
+      "P°",
+      "x"
+     ],
+     "senuelos": [
+      "m",
+      "K"
+     ],
+     "porque": "Raoult: P = P° · x, la fracción molar del disolvente."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-visctens-mj",
+   "tipo": "clasificar",
+   "titulo": "¿Viscosidad o tensión?",
+   "intro": "Cada rasgo va con la propiedad del líquido que le toca.",
+   "fin": "¡Líquidos bajo control!",
+   "grupos": [
+    "Viscosidad",
+    "Tensión"
+   ],
+   "items": [
+    {
+     "texto": "Resistencia a fluir",
+     "grupo": 0,
+     "porque": "La viscosidad es la resistencia de un líquido a fluir."
+    },
+    {
+     "texto": "Los espesantes la suben",
+     "grupo": 0,
+     "porque": "Un espesante hace el líquido más viscoso."
+    },
+    {
+     "texto": "Viscosímetro capilar",
+     "grupo": 0,
+     "porque": "El capilar mide la viscosidad por el tiempo de flujo."
+    },
+    {
+     "texto": "Anillo de Du Noüy",
+     "grupo": 1,
+     "porque": "Du Noüy mide la tensión superficial con un anillo."
+    },
+    {
+     "texto": "Los surfactantes la bajan",
+     "grupo": 1,
+     "porque": "Un detergente baja la tensión superficial."
+    },
+    {
+     "texto": "Baja 0,1 mN/m por °C",
+     "grupo": 1,
+     "porque": "La tensión superficial baja unos 0,1 mN/m por grado."
+    }
+   ]
+  },
+  {
+   "quien": "ferrer",
+   "id": "b1-optica-mj",
+   "tipo": "intruso",
+   "titulo": "El intruso óptico",
+   "intro": "De cada cuatro, uno sobra. ¿Cuál? Elígelo con A.",
+   "fin": "¡Vista de polarímetro!",
+   "rondas": [
+    {
+     "items": [
+      "Sacarosa +66,5°",
+      "Glucosa +52,7°",
+      "R-(+)-limoneno",
+      "L-mentol −49,0°"
+     ],
+     "intruso": "L-mentol −49,0°",
+     "porque": "El L-mentol es levógiro (−). Los otros, dextrógiros (+)."
+    },
+    {
+     "items": [
+      "Agua 1,3330",
+      "n-Hexano 1,3749",
+      "Aire 1,0003",
+      "Sacarosa +66,5°"
+     ],
+     "intruso": "Sacarosa +66,5°",
+     "porque": "+66,5° es un giro específico. Los otros son índices n."
+    },
+    {
+     "items": [
+      "S-(−)-limoneno",
+      "L-mentol",
+      "Fructosa",
+      "Glucosa"
+     ],
+     "intruso": "Glucosa",
+     "porque": "La glucosa es dextrógira (+). Las otras tres, levógiras (−)."
+    }
+   ]
+  }
+ ]
+}

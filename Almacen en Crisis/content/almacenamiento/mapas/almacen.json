@@ -1,0 +1,241 @@
+{
+ "id": "almacen",
+ "nombre": "Almacén Principal",
+ "tiles": [
+  "#######################O##",
+  "#FFFFFF.........RR.KK....#",
+  "#F.......................#",
+  "#F.......HHHH..HHHH......#",
+  "#.......................Z#",
+  "#........................#",
+  "#..mmm...HHHH..HHHH......#",
+  "#.......................c#",
+  "#......................cX#",
+  "Ec======================.#",
+  "#...........==...........#",
+  "#.c.........==...........#",
+  "#.....Mmm...==...........#",
+  "#...........==.....BBB...#",
+  "#..cc.......==...........#",
+  "#...c...c...==..cc....c..#",
+  "#...........==...........#",
+  "##########S#DD############"
+ ],
+ "leyenda": {
+  "#": "muro",
+  ".": "suelo",
+  "=": "banda",
+  "D": "puerta_int",
+  "E": "salida",
+  "F": "archivo",
+  "m": "mesa",
+  "H": "estanteria",
+  "R": "armario_inf",
+  "K": "armario_cor",
+  "O": "lavaojos",
+  "Z": "frigorifico",
+  "X": "extintor",
+  "c": "caja",
+  "M": "mesa_comida",
+  "B": "bidon",
+  "S": "senal"
+ },
+ "inicio": {
+  "x": 12,
+  "y": 16,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "aurelio",
+   "personaje": "aurelio",
+   "x": 4,
+   "y": 4,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!mision:M1.1",
+     "id": "aurelio_reto"
+    },
+    {
+     "id": "aurelio_despues"
+    }
+   ]
+  },
+  {
+   "id": "marta",
+   "personaje": "marta",
+   "x": 21,
+   "y": 10,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!mision:M1.1",
+     "id": "marta_espera"
+    },
+    {
+     "si": "!mision:M1.2&!leidos:fallo_:8",
+     "id": "marta_ronda"
+    },
+    {
+     "si": "!mision:M1.2",
+     "id": "marta_reto_m12"
+    },
+    {
+     "si": "!mision:M1.5",
+     "id": "marta_espera_m16"
+    },
+    {
+     "si": "!mision:M1.6",
+     "id": "marta_reto_m16"
+    },
+    {
+     "id": "marta_despues"
+    }
+   ]
+  },
+  {
+   "id": "ruiz",
+   "personaje": "ruiz",
+   "x": 15,
+   "y": 11,
+   "dir": "izquierda",
+   "dialogos": [
+    {
+     "si": "!mision:M1.2",
+     "id": "ruiz_z1_empieza"
+    },
+    {
+     "si": "!mision:M1.3",
+     "id": "ruiz_reto_m13"
+    },
+    {
+     "si": "!mision:M1.4",
+     "id": "ruiz_reto_m14"
+    },
+    {
+     "si": "!mision:M1.5",
+     "id": "ruiz_reto_m15"
+    },
+    {
+     "si": "!mision:M1.6",
+     "id": "ruiz_ve_marta"
+    },
+    {
+     "si": "!mision:M1.7",
+     "id": "ruiz_reto_m17"
+    },
+    {
+     "si": "!mision:P1",
+     "id": "ruiz_ve_valdes"
+    },
+    {
+     "id": "ruiz_z1_fin"
+    }
+   ]
+  },
+  {
+   "id": "valdes",
+   "personaje": "valdes",
+   "x": 8,
+   "y": 10,
+   "dir": "derecha",
+   "si": "mision:M1.7",
+   "dialogos": [
+    {
+     "si": "!mision:P1",
+     "id": "valdes_reto_p1"
+    },
+    {
+     "id": "valdes_sello_1"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 24,
+   "y": 8,
+   "dialogo": "fallo_extintor",
+   "marca": true
+  },
+  {
+   "x": 10,
+   "y": 17,
+   "dialogo": "fallo_senal",
+   "marca": true
+  },
+  {
+   "x": 15,
+   "y": 3,
+   "dialogo": "fallo_balda",
+   "marca": true
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "dialogo": "fallo_armario",
+   "marca": true
+  },
+  {
+   "x": 24,
+   "y": 4,
+   "dialogo": "fallo_frigo",
+   "marca": true
+  },
+  {
+   "x": 6,
+   "y": 12,
+   "dialogo": "fallo_bocadillo",
+   "marca": true
+  },
+  {
+   "x": 19,
+   "y": 13,
+   "dialogo": "fallo_trasvase",
+   "marca": true
+  },
+  {
+   "x": 1,
+   "y": 9,
+   "dialogo": "fallo_salida",
+   "marca": true
+  }
+ ],
+ "puertas": [
+  {
+   "x": 12,
+   "y": 17,
+   "destino": {
+    "mapa": "patio",
+    "x": 5,
+    "y": 20,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 13,
+   "y": 17,
+   "destino": {
+    "mapa": "patio",
+    "x": 6,
+    "y": 20,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.55,
+  "misiones": [
+   "M1.1",
+   "M1.2",
+   "M1.3",
+   "M1.4",
+   "M1.5",
+   "M1.6",
+   "M1.7"
+  ]
+ },
+ "musica": "misterio"
+}

@@ -1,0 +1,397 @@
+{
+ "minijuegos": [
+  {
+   "quien": "nuria",
+   "id": "b6-luz-mj",
+   "tipo": "memoria",
+   "titulo": "Ley y fórmula",
+   "intro": "Empareja cada ley con su fórmula.",
+   "fin": "¡La luz, en fórmulas!",
+   "parejas": [
+    {
+     "a": "Índice",
+     "b": "n = c / v"
+    },
+    {
+     "a": "Ángulo límite",
+     "b": "sen θc = n₂/n₁"
+    },
+    {
+     "a": "Brewster",
+     "b": "tan θB = n₂/n₁"
+    },
+    {
+     "a": "Fotón",
+     "b": "E = h · ν"
+    },
+    {
+     "a": "Onda",
+     "b": "c = λ · ν"
+    }
+   ]
+  },
+  {
+   "quien": "nuria",
+   "id": "b6-desvio-mj",
+   "tipo": "elegir",
+   "titulo": "¿Qué hace el rayo?",
+   "intro": "Elige qué le pasa al rayo en cada caso.",
+   "fin": "¡Rayos dominados!",
+   "opciones": [
+    "Se acerca",
+    "Se aleja",
+    "Reflexión total"
+   ],
+   "casos": [
+    {
+     "texto": "Del aire al agua",
+     "icono": "gota",
+     "correcta": "Se acerca",
+     "porque": "Pasa a un n mayor: a la normal."
+    },
+    {
+     "texto": "Del agua al aire con 30°",
+     "icono": "gota",
+     "correcta": "Se aleja",
+     "porque": "30° < 48,8° (límite): sale."
+    },
+    {
+     "texto": "Del agua al aire con 60°",
+     "icono": "gota",
+     "correcta": "Reflexión total",
+     "porque": "60° > 48,8°: no puede salir."
+    },
+    {
+     "texto": "Del aire al diamante",
+     "icono": "elemento",
+     "correcta": "Se acerca",
+     "porque": "n = 2,42: se acerca mucho."
+    },
+    {
+     "texto": "Fibra óptica",
+     "icono": "tubo",
+     "correcta": "Reflexión total",
+     "porque": "Guía la luz rebotando dentro."
+    }
+   ]
+  },
+  {
+   "quien": "nuria",
+   "id": "b6-abbe-mj",
+   "tipo": "ordenar",
+   "titulo": "Medir con el Abbe",
+   "intro": "Ordena la medida del índice de refracción.",
+   "fin": "¡n medido!",
+   "pasos": [
+    {
+     "texto": "Limpiar prismas: papel y etanol",
+     "porque": "Sin restos de la muestra anterior."
+    },
+    {
+     "texto": "Calibrar con agua: 1,3330",
+     "porque": "A 20 °C, al empezar la sesión."
+    },
+    {
+     "texto": "Poner 2–4 gotas sin burbujas",
+     "porque": "En el prisma refractante."
+    },
+    {
+     "texto": "Quitar la franja con el Amici",
+     "porque": "El borde debe salir sin color."
+    },
+    {
+     "texto": "Llevar el borde a la cruz",
+     "porque": "Centrado en la retícula."
+    },
+    {
+     "texto": "Leer n y repetir",
+     "porque": "Varias lecturas y la media."
+    }
+   ]
+  },
+  {
+   "quien": "nuria",
+   "id": "b6-refr-mj",
+   "tipo": "elegir",
+   "titulo": "Qué refractómetro",
+   "intro": "Elige el refractómetro de cada caso.",
+   "fin": "¡Refractómetros dominados!",
+   "opciones": [
+    "Abbe",
+    "Pulfrich",
+    "Inmersión",
+    "Digital"
+   ],
+   "casos": [
+    {
+     "texto": "Índice de un vidrio pulido",
+     "icono": "lupa",
+     "correcta": "Pulfrich",
+     "porque": "Un prisma: mide sólidos pulidos."
+    },
+    {
+     "texto": "Medir dentro del tanque",
+     "icono": "deposito",
+     "correcta": "Inmersión",
+     "porque": "La varilla se sumerge en él."
+    },
+    {
+     "texto": "°Brix con T automática",
+     "icono": "pc",
+     "correcta": "Digital",
+     "porque": "CCD y compensación de T."
+    },
+    {
+     "texto": "Aceite, ±0,0001",
+     "icono": "bidon",
+     "correcta": "Abbe",
+     "porque": "El clásico: 1,300–1,700."
+    },
+    {
+     "texto": "Jarabe del lote L-1501",
+     "icono": "frasco",
+     "correcta": "Abbe",
+     "porque": "2–4 gotas entre los prismas."
+    }
+   ]
+  },
+  {
+   "quien": "nuria",
+   "id": "b6-pol-mj",
+   "tipo": "ordenar",
+   "titulo": "Medir con el polarímetro",
+   "intro": "Ordena la medida del giro óptico.",
+   "fin": "¡α medido!",
+   "pasos": [
+    {
+     "texto": "Encender la lámpara de sodio",
+     "porque": "Necesita 5–15 min para estabilizarse."
+    },
+    {
+     "texto": "Medir el cero con el disolvente",
+     "porque": "Se restará a cada lectura."
+    },
+    {
+     "texto": "Llenar el tubo inclinado",
+     "porque": "Hasta rebosar: sin burbujas."
+    },
+    {
+     "texto": "Igualar los dos semicampos",
+     "porque": "En el punto oscuro, no en el claro."
+    },
+    {
+     "texto": "Tres lecturas, por los dos lados",
+     "porque": "Que no difieran más de 0,05°."
+    },
+    {
+     "texto": "Restar el cero y aplicar Biot",
+     "porque": "α = [α] · l · c."
+    }
+   ]
+  },
+  {
+   "quien": "nuria",
+   "id": "b6-giro-mj",
+   "tipo": "elegir",
+   "titulo": "Hacia dónde gira",
+   "intro": "¿Cómo gira cada muestra el plano de la luz?",
+   "fin": "¡Giros dominados!",
+   "opciones": [
+    "Dextrógira",
+    "Levógira",
+    "No gira"
+   ],
+   "casos": [
+    {
+     "texto": "Sacarosa",
+     "icono": "frasco",
+     "correcta": "Dextrógira",
+     "porque": "+66,5°: gira a la derecha."
+    },
+    {
+     "texto": "⚠ Fructosa (UD6)",
+     "icono": "frasco",
+     "correcta": "Levógira",
+     "porque": "⚠ E3: −92,4° en la UD6."
+    },
+    {
+     "texto": "Mezcla racémica",
+     "icono": "molecula",
+     "correcta": "No gira",
+     "porque": "Los enantiómeros se compensan."
+    },
+    {
+     "texto": "Glucosa en equilibrio",
+     "icono": "calendario",
+     "correcta": "Dextrógira",
+     "porque": "+52,7° tras la mutarrotación."
+    },
+    {
+     "texto": "Agua destilada",
+     "icono": "gota",
+     "correcta": "No gira",
+     "porque": "No es ópticamente activa."
+    }
+   ]
+  },
+  {
+   "quien": "nuria",
+   "id": "b6-turb-mj",
+   "tipo": "elegir",
+   "titulo": "Cómo medir",
+   "intro": "Elige cómo medir la turbidez de cada muestra.",
+   "fin": "¡Turbidez a punto!",
+   "opciones": [
+    "Nefelómetro",
+    "Turbidímetro",
+    "Diluir antes"
+   ],
+   "casos": [
+    {
+     "texto": "Agua del grifo",
+     "icono": "gota",
+     "correcta": "Nefelómetro",
+     "porque": "Turbidez baja: a 90°."
+    },
+    {
+     "texto": "Agua de piscina",
+     "icono": "ducha",
+     "correcta": "Nefelómetro",
+     "porque": "Límite de 0,5 NTU: muy baja."
+    },
+    {
+     "texto": "Suspensión muy turbia",
+     "icono": "bidon",
+     "correcta": "Turbidímetro",
+     "porque": "Mucha turbidez: a 0°."
+    },
+    {
+     "texto": "120 NTU en el nefelómetro",
+     "icono": "barras",
+     "correcta": "Diluir antes",
+     "porque": "Más de 40 NTU: diluir y × factor."
+    },
+    {
+     "texto": "Salida de la potabilizadora",
+     "icono": "deposito",
+     "correcta": "Nefelómetro",
+     "porque": "Límite de 0,3 NTU."
+    }
+   ]
+  },
+  {
+   "quien": "nuria",
+   "id": "b6-unid-mj",
+   "tipo": "memoria",
+   "titulo": "Cifra de turbidez",
+   "intro": "Empareja cada caso con su cifra.",
+   "fin": "¡Cifras claras!",
+   "parejas": [
+    {
+     "a": "Grifo",
+     "b": "1 NTU"
+    },
+    {
+     "a": "Salida ETAP",
+     "b": "0,3 NTU"
+    },
+    {
+     "a": "Piscina",
+     "b": "0,5 NTU"
+    },
+    {
+     "a": "Formazina",
+     "b": "400 NTU"
+    },
+    {
+     "a": "ISO 7027",
+     "b": "860 nm"
+    },
+    {
+     "a": "Cervecería",
+     "b": "EBC"
+    }
+   ]
+  },
+  {
+   "quien": "nuria",
+   "id": "b6-epi-mj",
+   "tipo": "elegir",
+   "titulo": "Protección y riesgo",
+   "intro": "Elige la protección de cada riesgo.",
+   "fin": "¡Banco seguro!",
+   "opciones": [
+    "Nitrilo",
+    "Butilo",
+    "Gafas UV",
+    "Vitrina"
+   ],
+   "casos": [
+    {
+     "texto": "Limpiar el prisma con etanol",
+     "icono": "frasco",
+     "correcta": "Nitrilo",
+     "porque": "Nitrilo de 0,1–0,2 mm."
+    },
+    {
+     "texto": "Limpiar con tolueno",
+     "icono": "bidon",
+     "correcta": "Butilo",
+     "porque": "El nitrilo no aguanta el tolueno."
+    },
+    {
+     "texto": "Lámpara UV encendida",
+     "icono": "bombilla",
+     "correcta": "Gafas UV",
+     "porque": "Protegen córnea y retina."
+    },
+    {
+     "texto": "Preparar formazina",
+     "icono": "gas",
+     "correcta": "Vitrina",
+     "porque": "Tóxica: siempre en la vitrina."
+    },
+    {
+     "texto": "Salpicadura de acetona",
+     "icono": "guante",
+     "correcta": "Nitrilo",
+     "porque": "Nitrilo para la acetona."
+    }
+   ]
+  },
+  {
+   "quien": "nuria",
+   "id": "b6-mant-mj",
+   "tipo": "memoria",
+   "titulo": "Equipo y patrón",
+   "intro": "Empareja cada caso con lo suyo.",
+   "fin": "¡Equipos a punto!",
+   "parejas": [
+    {
+     "a": "Abbe",
+     "b": "Agua 1,3330"
+    },
+    {
+     "a": "Polarímetro",
+     "b": "Sacarosa"
+    },
+    {
+     "a": "Turbidímetro",
+     "b": "Formazina"
+    },
+    {
+     "a": "Láser",
+     "b": "60825-1"
+    },
+    {
+     "a": "Avería",
+     "b": "Fuera de servicio"
+    },
+    {
+     "a": "Riesgos",
+     "b": "RD 39/1997"
+    }
+   ]
+  }
+ ]
+}

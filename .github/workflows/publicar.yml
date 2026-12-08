@@ -1,0 +1,67 @@
+# Construye los tres juegos y los publica en GitHub Pages cada vez que se sube un cambio.
+name: Publicar juegos VIZKA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+
+      - name: Construir los tres cartuchos
+        shell: bash
+        run: |
+          set -e
+          mkdir -p _site
+          cp web/index.html _site/
+          cp "Almacen en Crisis/src/art/brand/vizka-logo-8x-transparente.png" _site/vizka-logo.png
+          cp "Almacen en Crisis/src/art/brand/vizka-k-192.png" _site/vizka-k-192.png
+
+          construir() {
+            echo "::group::$1"
+            pushd "$1" > /dev/null
+            # Si el package-lock hecho en Windows no sirve en Linux, se reinstala sin él.
+            if ! (npm ci --no-audit --no-fund && npm run build); then
+              rm -rf node_modules package-lock.json
+              npm install --no-audit --no-fund
+              npm run build
+            fi
+            popd > /dev/null
+            cp -r "$1/dist" "_site/$2"
+            echo "::endgroup::"
+          }
+
+          construir "Almacen en Crisis" almacen-en-crisis
+          construir "Reaccion en Cadena" reaccion-en-cadena
+          construir "Lote Retenido" lote-retenido
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,314 @@
+{
+ "id": "patio",
+ "nombre": "Patio de Laboratorios Nexo",
+ "leyenda": {
+  "#": "seto",
+  ".": "cesped",
+  ",": "cesped2",
+  "=": "camino",
+  "_": "baldosa",
+  "T": "arbol",
+  "*": "flores",
+  "L": "farola",
+  "S": "cartel",
+  "w": "pared",
+  "v": "ventana",
+  "D": "puerta",
+  "a": "tejado_azul",
+  "b": "tejado_verde",
+  "c": "tejado_naranja",
+  "d": "tejado_morado",
+  "e": "tejado_rojo",
+  "g": "tejado_gris",
+  "y": "tejado_amarillo"
+ },
+ "inicio": {
+  "x": 17,
+  "y": 13,
+  "dir": "abajo"
+ },
+ "npcs": [
+  {
+   "id": "ruiz",
+   "personaje": "ruiz",
+   "x": 8,
+   "y": 20,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "mision:M0",
+     "id": "ruiz_despues"
+    },
+    {
+     "si": "flag:ruiz_presentada",
+     "id": "ruiz_reto"
+    },
+    {
+     "id": "ruiz_intro"
+    }
+   ]
+  },
+  {
+   "id": "tubi",
+   "personaje": "tubi",
+   "x": 15,
+   "y": 12,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "id": "tubi"
+    }
+   ]
+  },
+  {
+   "id": "valdes",
+   "personaje": "valdes",
+   "x": 20,
+   "y": 9,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "id": "valdes"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 11,
+   "y": 9,
+   "dialogo": "cartel_pas"
+  },
+  {
+   "x": 24,
+   "y": 9,
+   "dialogo": "cartel_inflamables"
+  },
+  {
+   "x": 19,
+   "y": 19,
+   "dialogo": "cartel_salas"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 5,
+   "y": 19,
+   "dialogo": "puerta_z1",
+   "si": "mision:M0",
+   "destino": {
+    "mapa": "almacen",
+    "x": 12,
+    "y": 16,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 6,
+   "y": 19,
+   "dialogo": "puerta_z1",
+   "si": "mision:M0",
+   "destino": {
+    "mapa": "almacen",
+    "x": 13,
+    "y": 16,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 5,
+   "y": 8,
+   "dialogo": "puerta_z2",
+   "si": "mision:P1",
+   "destino": {
+    "mapa": "sala",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 6,
+   "y": 8,
+   "dialogo": "puerta_z2",
+   "si": "mision:P1",
+   "destino": {
+    "mapa": "sala",
+    "x": 12,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 29,
+   "y": 8,
+   "dialogo": "puerta_z3",
+   "si": "mision:P2",
+   "destino": {
+    "mapa": "muelle",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 30,
+   "y": 8,
+   "dialogo": "puerta_z3",
+   "si": "mision:P2",
+   "destino": {
+    "mapa": "muelle",
+    "x": 12,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 29,
+   "y": 19,
+   "dialogo": "puerta_z4",
+   "si": "mision:P3",
+   "destino": {
+    "mapa": "oficina",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 30,
+   "y": 19,
+   "dialogo": "puerta_z4",
+   "si": "mision:P3",
+   "destino": {
+    "mapa": "oficina",
+    "x": 12,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 17,
+   "y": 26,
+   "dialogo": "puerta_z5",
+   "si": "mision:P4",
+   "destino": {
+    "mapa": "taller",
+    "x": 11,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 18,
+   "y": 26,
+   "dialogo": "puerta_z5",
+   "si": "mision:P4",
+   "destino": {
+    "mapa": "taller",
+    "x": 12,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 17,
+   "y": 7,
+   "dialogo": "puerta_torre",
+   "si": "mision:P1&mision:P2&mision:P3&mision:P4&mision:P5",
+   "destino": {
+    "mapa": "torre",
+    "x": 9,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 18,
+   "y": 7,
+   "dialogo": "puerta_torre",
+   "si": "mision:P1&mision:P2&mision:P3&mision:P4&mision:P5",
+   "destino": {
+    "mapa": "torre",
+    "x": 10,
+    "y": 14,
+    "dir": "arriba"
+   }
+  },
+  {
+   "x": 21,
+   "y": 17,
+   "dialogo": "puerta_tienda"
+  }
+ ],
+ "etiquetas": [
+  {
+   "x": 6,
+   "y": 15,
+   "texto": "ZONA 1"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "texto": "ZONA 2"
+  },
+  {
+   "x": 30,
+   "y": 4,
+   "texto": "ZONA 3"
+  },
+  {
+   "x": 30,
+   "y": 15,
+   "texto": "ZONA 4"
+  },
+  {
+   "x": 18,
+   "y": 23,
+   "texto": "ZONA 5"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "texto": "AUDITORÍA"
+  },
+  {
+   "x": 21.5,
+   "y": 14.5,
+   "texto": "EPI"
+  }
+ ],
+ "tiles": [
+  "####################################",
+  "#.....,.......gggggggg....T.,......#",
+  "#,.......T..,.gggggggg.,..........,#",
+  "#.bbbbbbbb.T..gggggggg..T.cccccccc.#",
+  "#.bbbbbbbb...,gggggggg..,.cccccccc.#",
+  "#.bbbbbbbb....wwwwwwww....cccccccc.#",
+  "#.wwwwwwww.T..wvwwwwvw..T,wwwwwwww.#",
+  "#.wvwwwwvw....wvwDDwvw....wvwwwwvw.#",
+  "#.wvwDDwvw.....,.==.......wvwDDwvw.#",
+  "#....==...,S.....==..,..S....==.,..#",
+  "#...============================...#",
+  "#.T.....L..,____________...L.....T.#",
+  "#.....,.**..____________..**,......#",
+  "#,..........____________..........,#",
+  "#.aaaaaaaa.......==yyyyy..dddddddd.#",
+  "#.aaaaaaaa...***.==yyyyy,.dddddddd.#",
+  "#.aaaaaaaaT..***.==wvwvw..dddddddd.#",
+  "#.wwwwwwww....,..==wwDww.Twwwwwwww.#",
+  "#.wvwwwwvw.......==.,=....wvwwwwvw.#",
+  "#.wvwDDwvw.....,L==S.=....wvwDDwvw.#",
+  "#....==...,......==..=.......==.,..#",
+  "#...============================...#",
+  "#.......L..,=.eeeeeeee,=...L.....,.#",
+  "#.....,.....=.eeeeeeee.=....,......#",
+  "#,T...*.....=.eeeeeeee.=.....*...T,#",
+  "#......,....=.wvwwwwvw.=.....,.....#",
+  "#.,....T....=,wwwDDwww.=,...T......#",
+  "#.......,...============......,....#",
+  "#..,..........,..........,.........#",
+  "####################################"
+ ],
+ "musica": "alegre"
+}

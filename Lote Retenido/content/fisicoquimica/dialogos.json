@@ -1,0 +1,3778 @@
+{
+ "personajes": {
+  "ferrer": {
+   "nombre": "Dr. Ferrer",
+   "apariencia": {
+    "piel": "#e8b48a",
+    "pelo": "#b8b8c4",
+    "ropa": "#f4f4f4",
+    "pantalon": "#2a3a5a",
+    "gafas": false
+   }
+  },
+  "tubi": {
+   "nombre": "Tubi",
+   "apariencia": {
+    "plantilla": "tubo",
+    "liquido": "#4fd17a"
+   }
+  },
+  "montero": {
+   "nombre": "Insp. Montero",
+   "apariencia": {
+    "piel": "#d9a57a",
+    "pelo": "#2a1e1a",
+    "peloLargo": true,
+    "ropa": "#3a4250",
+    "pantalon": "#2a2f3a",
+    "gafas": false
+   }
+  },
+  "nuria": {
+   "nombre": "Nuria",
+   "apariencia": {
+    "piel": "#f0c8a0",
+    "pelo": "#6a2a6a",
+    "peloLargo": true,
+    "ropa": "#4f8bef",
+    "pantalon": "#2a3a5a"
+   }
+  },
+  "oscar": {
+   "nombre": "Óscar",
+   "apariencia": {
+    "piel": "#c98a5e",
+    "pelo": "#1a1a1a",
+    "ropa": "#2e9e5b",
+    "pantalon": "#3a3a48"
+   }
+  },
+  "bea": {
+   "nombre": "Bea",
+   "apariencia": {
+    "piel": "#f2c6a0",
+    "pelo": "#d8a040",
+    "peloLargo": true,
+    "ropa": "#f4f4f4",
+    "pantalon": "#5a3a6a"
+   }
+  },
+  "victor": {
+   "nombre": "Víctor",
+   "apariencia": {
+    "piel": "#a8714a",
+    "pelo": "#2a1a10",
+    "ropa": "#e88a2e",
+    "pantalon": "#3a4a6a",
+    "gafas": false
+   }
+  },
+  "ramon": {
+   "nombre": "Ramón",
+   "apariencia": {
+    "piel": "#e8c09a",
+    "pelo": "#e8e8ee",
+    "ropa": "#3a4a6a",
+    "pantalon": "#2a2a38",
+    "gafas": false
+   }
+  }
+ },
+ "dialogos": {
+  "ferrer_intro": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡Bienvenid{o/a}, {nombre}! Soy el Dr. Ferrer, jefe del laboratorio de control de calidad de Nexo."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Tenemos un problema. El lote L-1501, de jarabe de sacarosa, está retenido: falló seis ensayos."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "°Brix, densidad, humedad, peso molecular, viscosidad y turbidez. Todos fuera de especificación."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Y la semana que viene ENAC viene a auditarnos con la ISO/IEC 17025. La inspectora Montero ya está aquí."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Lo que me quita el sueño: ¿está mal el lote... o lo estamos haciendo mal nosotros?"
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Hay seis salas de ensayo, una por banco. Empieza por la mía, el Banco 1: la puerta azul de arriba a la izquierda."
+    }
+   ],
+   "accion": "flag:qc_intro"
+  },
+  "ferrer_m11": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Las densidades de orina varían entre turnos, el refractómetro lleva meses sin calibrar y los residuos están mezclados. Necesito un plan de mejora."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Cada misión tiene su puesto en esta sala y se abren en orden. Empieza por el primero, arriba a la izquierda."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Y lo del L-1501: nuestro refractómetro dice que su °Brix está alto. Tras la M1.2 lo revisamos."
+    }
+   ]
+  },
+  "ferrer_m12": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Bien. Ahora todos los bancos están abiertos. Sigue con el mantenimiento y la calibración."
+    }
+   ]
+  },
+  "ferrer_m13": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Ahora, prevención de riesgos, ambiente y residuos."
+    }
+   ]
+  },
+  "ferrer_m14": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Toca la estructura de la materia y los estados de agregación."
+    }
+   ]
+  },
+  "ferrer_m15": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Siguiente: propiedades físicas. Densidad, calor, conductividad y magnetismo."
+    }
+   ]
+  },
+  "ferrer_m16": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Ahora, los diagramas de fase."
+    }
+   ]
+  },
+  "ferrer_m17": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Siguen las propiedades coligativas de las disoluciones."
+    }
+   ]
+  },
+  "ferrer_m18": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Casi hemos acabado: las propiedades de los líquidos."
+    }
+   ]
+  },
+  "ferrer_m19": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "La última misión del banco: óptica e isomería."
+    }
+   ]
+  },
+  "ferrer_p1": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Todas las misiones hechas. Ahora, la pre-auditoría en el atril de mi sala: 15 preguntas. Con un 70 % ganas el sello."
+    }
+   ]
+  },
+  "ferrer_fin": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡Sello del Banco 1! El plan de mejora de orden en el laboratorio está en marcha."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Puedes repasar cuando quieras. Y no te olvides del Turno de noche."
+    }
+   ]
+  },
+  "oscar_cerrado": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Aún no puedo atenderte. Habla antes con el Dr. Ferrer y haz la primera misión de su banco."
+    }
+   ]
+  },
+  "oscar_intro": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "¡Hola, {nombre}! Soy Óscar, de caracterización de materiales. Hoy, polímeros para un satélite."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Y Ferrer me ha pasado un encargo: la densidad del L-1501 salió baja. Al acabar la M2.2 lo miramos."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Hay que medir su densidad, calor, conductividad y magnetismo. Cada misión tiene su puesto en mi sala: empieza por el primero."
+    }
+   ],
+   "accion": "flag:b2_intro"
+  },
+  "oscar_m21": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Empieza por la densidad de líquidos y sólidos: picnómetro, aerómetro y Arquímedes."
+    }
+   ]
+  },
+  "oscar_m22": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Bien. Ahora, cómo cambia la densidad con la temperatura."
+    }
+   ]
+  },
+  "oscar_m23": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Sigue la densidad de los gases: leyes y condiciones normales."
+    }
+   ]
+  },
+  "oscar_m24": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Toca el calor: calorimetría y conductividad térmica."
+    }
+   ]
+  },
+  "oscar_m25": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Pasamos a la electricidad básica: Ohm y unidades."
+    }
+   ]
+  },
+  "oscar_m26": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Ahora, a medir la conductividad eléctrica."
+    }
+   ]
+  },
+  "oscar_m27": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Siguen las propiedades magnéticas de los materiales."
+    }
+   ]
+  },
+  "oscar_m28": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Ensayos magnéticos: la balanza de Gouy."
+    }
+   ]
+  },
+  "oscar_m29": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "La última misión del banco: equipos y seguridad."
+    }
+   ]
+  },
+  "oscar_p2": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "Todas las misiones hechas. Ahora, la pre-auditoría en el atril de mi sala: 15 preguntas. Con un 70 % ganas el sello."
+    }
+   ]
+  },
+  "oscar_fin": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "¡Sello del Banco 2! Los materiales del satélite quedan bien caracterizados."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Repasa cuando quieras. Y no te olvides del Turno de noche."
+    }
+   ]
+  },
+  "ramon_cerrado": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "Aún no puedo atenderte. Habla antes con el Dr. Ferrer y haz la primera misión de su banco."
+    }
+   ]
+  },
+  "ramon_intro": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "¡Hola, {nombre}! Soy Ramón, de presión, temperatura y vacío. Hay un sólido que se degrada por encima de 80 °C."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Otra cosa: la humedad del L-1501 salió alta en nuestra estufa. Tras la M3.4 sabremos si fue el jarabe o la estufa."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Hay que purificarlo hasta un 98 % o más. Sublimarlo es la mejor idea. Cada misión tiene su puesto en mi sala: empieza por el primero."
+    }
+   ],
+   "accion": "flag:b3_intro"
+  },
+  "ramon_m31": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "Empieza por los tres equilibrios: líquido-vapor, sólido-líquido y sólido-vapor."
+    }
+   ]
+  },
+  "ramon_m32": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "Bien. Ahora, el diagrama de fases del agua."
+    }
+   ]
+  },
+  "ramon_m33": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "Toca la sublimación como técnica de purificación."
+    }
+   ]
+  },
+  "ramon_m34": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "La última misión del banco: equipos de temperatura y presión."
+    }
+   ]
+  },
+  "ramon_p3": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "Todas las misiones hechas. Ahora, la pre-auditoría en el atril de mi sala: 15 preguntas. Con un 70 % ganas el sello."
+    }
+   ]
+  },
+  "ramon_fin": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "¡Sello del Banco 3! El sólido termolábil queda purificado sin quemarlo."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Repasa cuando quieras. Y no te olvides del Turno de noche."
+    }
+   ]
+  },
+  "bea_cerrado": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Aún no puedo atenderte. Habla antes con el Dr. Ferrer y haz la primera misión de su banco."
+    }
+   ]
+  },
+  "bea_intro": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "¡Hola, {nombre}! Soy Bea, de disoluciones. Nos llegan disoluciones problema con un soluto desconocido."
+    },
+    {
+     "quien": "bea",
+     "texto": "Hay que hallar su peso molecular eligiendo la técnica adecuada: crioscopia, ebulloscopia u osmometría."
+    },
+    {
+     "quien": "bea",
+     "texto": "Y hay más: el crioscopio dio 171 g/mol para el soluto del L-1501. La sacarosa tiene 342. Tras la M4.2 lo revisamos."
+    },
+    {
+     "quien": "bea",
+     "texto": "Primero, lo básico de las propiedades coligativas. Cada misión tiene su puesto en mi sala: empieza por el primero."
+    }
+   ],
+   "accion": "flag:b4_intro"
+  },
+  "bea_m41": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Empieza por los conceptos: Raoult, ΔT = K·m, presión osmótica y la tabla de rangos."
+    }
+   ]
+  },
+  "bea_m42": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Bien. Ahora, a hallar pesos moleculares: ebulloscopia y crioscopia."
+    }
+   ]
+  },
+  "bea_m43": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Toca lo difícil: las disoluciones concentradas y los coeficientes de actividad."
+    }
+   ]
+  },
+  "bea_m44": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Pasamos a la osmometría, para los solutos gigantes."
+    }
+   ]
+  },
+  "bea_m45": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "La última misión del banco: equipos, patrones y seguridad."
+    }
+   ]
+  },
+  "bea_p4": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "Todas las misiones hechas. Ahora, la pre-auditoría en el atril de mi sala: 15 preguntas. Con un 70 % ganas el sello."
+    }
+   ]
+  },
+  "bea_fin": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "¡Sello del Banco 4! El soluto misterioso ya tiene peso molecular."
+    },
+    {
+     "quien": "bea",
+     "texto": "Repasa cuando quieras. Y no te olvides del Turno de noche."
+    }
+   ]
+  },
+  "victor_cerrado": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Aún no puedo atenderte. Habla antes con el Dr. Ferrer y haz la primera misión de su banco."
+    }
+   ]
+  },
+  "victor_intro": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "¡Hola, {nombre}! Soy Víctor, de reología. Tenemos un lote de detergente retenido."
+    },
+    {
+     "quien": "victor",
+     "texto": "Su viscosidad y su tensión superficial se salen de la especificación. Hay que medirlas bien y saber por qué."
+    },
+    {
+     "quien": "victor",
+     "texto": "Por cierto: la viscosidad del L-1501 también salió baja. Tras la M5.3 lo revisamos juntos."
+    },
+    {
+     "quien": "victor",
+     "texto": "Primero, las definiciones y las unidades. Cada misión tiene su puesto en mi sala: empieza por el primero."
+    }
+   ],
+   "accion": "flag:b5_intro"
+  },
+  "victor_m51": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Empieza por lo básico: viscosidad, tensión superficial y sus unidades."
+    }
+   ]
+  },
+  "victor_m52": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Bien. Ahora, las leyes: Newton, fluidos no newtonianos y Poiseuille."
+    }
+   ]
+  },
+  "victor_m53": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Toca medir la viscosidad: capilar, rotacional y caída de bola."
+    }
+   ]
+  },
+  "victor_m54": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Pasamos a la tensión superficial: anillo, placa y tensiómetro."
+    }
+   ]
+  },
+  "victor_m55": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "La última misión del banco: equipos, mantenimiento y seguridad."
+    }
+   ]
+  },
+  "victor_p5": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Todas las misiones hechas. Ahora, la pre-auditoría en el atril de mi sala: 15 preguntas. Con un 70 % ganas el sello."
+    }
+   ]
+  },
+  "victor_fin": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "¡Sello del Banco 5! El detergente ya cumple la especificación."
+    },
+    {
+     "quien": "victor",
+     "texto": "Repasa cuando quieras. Y no te olvides del Turno de noche."
+    }
+   ]
+  },
+  "nuria_cerrado": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Aún no puedo atenderte. Habla antes con el Dr. Ferrer y haz la primera misión de su banco."
+    }
+   ]
+  },
+  "nuria_intro": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "¡Hola, {nombre}! Soy Nuria, de óptica. El lote L-1501 es mío: un jarabe de sacarosa algo turbio."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Hay que medir su índice de refracción, su giro óptico y su turbidez. Y para eso, entender la luz."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Su turbidez salió alta. Tras la M6.4 sabremos si es culpa del jarabe o del turbidímetro."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Primero, cómo se refleja y se refracta la luz. Cada misión tiene su puesto en mi sala: empieza por el primero."
+    }
+   ],
+   "accion": "flag:b6_intro"
+  },
+  "nuria_m61": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Empieza por la luz: reflexión, refracción y ley de Snell."
+    }
+   ]
+  },
+  "nuria_m62": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Bien. Ahora, el refractómetro de Abbe y los °Brix del jarabe."
+    }
+   ]
+  },
+  "nuria_m63": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Toca el polarímetro: el giro óptico y la ley de Biot."
+    }
+   ]
+  },
+  "nuria_m64": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Pasamos a la turbidez: opacímetros, nefelómetros y formazina."
+    }
+   ]
+  },
+  "nuria_m65": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "La última misión del banco: equipos, mantenimiento y seguridad."
+    }
+   ]
+  },
+  "nuria_p6": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Todas las misiones hechas. Ahora, la pre-auditoría en el atril de mi sala: 15 preguntas. Con un 70 % ganas el sello."
+    }
+   ]
+  },
+  "nuria_fin": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "¡Sello del Banco 6! El jarabe ya tiene sus medidas ópticas."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Repasa cuando quieras. Y no te olvides del Turno de noche."
+    }
+   ]
+  },
+  "b_cerrado_intro": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Sala cerrada. Habla antes con el Dr. Ferrer, junto a la entrada."
+    }
+   ]
+  },
+  "b_cerrado": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero completa la misión M1.1 en el Banco 1."
+    }
+   ]
+  },
+  "montero_qc": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Inspectora Montero, auditora de ENAC. Revisaré este laboratorio según la ISO/IEC 17025."
+    },
+    {
+     "quien": "montero",
+     "texto": "Cuando tengas los seis sellos de banco, haré la auditoría. Empieza por el Banco 1."
+    }
+   ]
+  },
+  "montero_s123456": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los seis sellos. La sala de auditoría ya está abierta: la puerta azul de mi derecha."
+    },
+    {
+     "quien": "montero",
+     "texto": "Te espero dentro."
+    }
+   ]
+  },
+  "montero_s12345": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 3, 4 y 5. Anotados. Faltan un banco para la auditoría."
+    }
+   ]
+  },
+  "montero_s12346": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 3, 4 y 6. Anotados. Faltan un banco para la auditoría."
+    }
+   ]
+  },
+  "montero_s12356": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 3, 5 y 6. Anotados. Faltan un banco para la auditoría."
+    }
+   ]
+  },
+  "montero_s12456": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 4, 5 y 6. Anotados. Faltan un banco para la auditoría."
+    }
+   ]
+  },
+  "montero_s13456": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 3, 4, 5 y 6. Anotados. Faltan un banco para la auditoría."
+    }
+   ]
+  },
+  "montero_s23456": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 3, 4, 5 y 6. Anotados. Faltan un banco para la auditoría."
+    }
+   ]
+  },
+  "montero_s1234": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 3 y 4. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1235": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 3 y 5. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1236": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 3 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1245": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 4 y 5. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1246": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 4 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1256": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2, 5 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1345": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 3, 4 y 5. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1346": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 3, 4 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1356": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 3, 5 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1456": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 4, 5 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s2345": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 3, 4 y 5. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s2346": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 3, 4 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s2356": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 3, 5 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s2456": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 4, 5 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s3456": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 3, 4, 5 y 6. Anotados. Faltan dos bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s123": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2 y 3. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s124": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2 y 4. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s125": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2 y 5. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s126": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 2 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s134": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 3 y 4. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s135": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 3 y 5. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s136": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 3 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s145": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 4 y 5. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s146": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 4 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s156": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1, 5 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s234": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 3 y 4. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s235": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 3 y 5. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s236": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 3 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s245": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 4 y 5. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s246": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 4 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s256": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2, 5 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s345": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 3, 4 y 5. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s346": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 3, 4 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s356": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 3, 5 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s456": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 4, 5 y 6. Anotados. Faltan tres bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s12": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1 y 2. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s13": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1 y 3. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s14": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1 y 4. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s15": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1 y 5. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s16": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 1 y 6. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s23": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2 y 3. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s24": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2 y 4. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s25": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2 y 5. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s26": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 2 y 6. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s34": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 3 y 4. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s35": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 3 y 5. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s36": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 3 y 6. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s45": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 4 y 5. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s46": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 4 y 6. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s56": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes los sellos de los Bancos 5 y 6. Anotados. Faltan cuatro bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s1": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes el sello del Banco 1. Anotado. Faltan cinco bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s2": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes el sello del Banco 2. Anotado. Faltan cinco bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s3": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes el sello del Banco 3. Anotado. Faltan cinco bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s4": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes el sello del Banco 4. Anotado. Faltan cinco bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s5": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes el sello del Banco 5. Anotado. Faltan cinco bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_s6": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes el sello del Banco 6. Anotado. Faltan cinco bancos para la auditoría."
+    }
+   ]
+  },
+  "montero_p1": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Tienes todas las misiones del Banco 1. Haz su pre-auditoría en el atril de su sala: 15 preguntas, 70 %."
+    }
+   ]
+  },
+  "qc_salida": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "No puedes irte: el lote L-1501 sigue retenido."
+    }
+   ]
+  },
+  "qc_tablon": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "TABLÓN. Auditoría ENAC · ISO/IEC 17025. Seis bancos de ensayo, seis sellos."
+    }
+   ]
+  },
+  "qc_archivo": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CÁMARA DE RETENIDOS. Lote L-1501 · jarabe de sacarosa · estado: RETENIDO."
+    },
+    {
+     "quien": "narrador",
+     "texto": "Motivo: °Brix alto, densidad baja, humedad alta, peso molecular de 171, viscosidad baja y turbidez alta."
+    }
+   ]
+  },
+  "est_m11": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M1.1 · INSTALACIONES Y EQUIPOS. (UD1 · misión 1 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.1",
+      "si": "!mision:M1.1"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M1.1",
+      "si": "mision:M1.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.1",
+      "si": "mision:M1.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m12": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M1.2 · MANTENIMIENTO. (UD1 · misión 2 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.2",
+      "si": "!mision:M1.2"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M1.2",
+      "si": "mision:M1.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.2",
+      "si": "mision:M1.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m12": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M1.1: «Instalaciones y equipos»."
+    }
+   ]
+  },
+  "est_m13": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M1.3 · PRL Y RESIDUOS. (UD1 · misión 3 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.3",
+      "si": "!mision:M1.3"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M1.3",
+      "si": "mision:M1.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.3",
+      "si": "mision:M1.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m13": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M1.2: «Mantenimiento»."
+    }
+   ]
+  },
+  "est_m14": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M1.4 · ESTRUCTURA Y ESTADOS. (UD1 · misión 4 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.4",
+      "si": "!mision:M1.4"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M1.4",
+      "si": "mision:M1.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.4",
+      "si": "mision:M1.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m14": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M1.3: «PRL y residuos»."
+    }
+   ]
+  },
+  "est_m15": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M1.5 · PROPIEDADES FÍSICAS. (UD1 · misión 5 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.5",
+      "si": "!mision:M1.5"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M1.5",
+      "si": "mision:M1.5"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.5",
+      "si": "mision:M1.5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m15": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M1.4: «Estructura y estados»."
+    }
+   ]
+  },
+  "est_m16": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M1.6 · DIAGRAMAS DE FASE. (UD1 · misión 6 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.6",
+      "si": "!mision:M1.6"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M1.6",
+      "si": "mision:M1.6"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.6",
+      "si": "mision:M1.6"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m16": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M1.5: «Propiedades físicas»."
+    }
+   ]
+  },
+  "est_m17": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M1.7 · COLIGATIVAS. (UD1 · misión 7 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.7",
+      "si": "!mision:M1.7"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M1.7",
+      "si": "mision:M1.7"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.7",
+      "si": "mision:M1.7"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m17": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M1.6: «Diagramas de fase»."
+    }
+   ]
+  },
+  "est_m18": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M1.8 · LÍQUIDOS. (UD1 · misión 8 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.8",
+      "si": "!mision:M1.8"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M1.8",
+      "si": "mision:M1.8"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.8",
+      "si": "mision:M1.8"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m18": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M1.7: «Coligativas»."
+    }
+   ]
+  },
+  "est_m19": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M1.9 · ÓPTICA E ISOMERÍA. (UD1 · misión 9 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M1.9",
+      "si": "!mision:M1.9"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M1.9",
+      "si": "mision:M1.9"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M1.9",
+      "si": "mision:M1.9"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m19": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M1.8: «Líquidos»."
+    }
+   ]
+  },
+  "est_p1": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PRE-AUDITORÍA P1. 15 preguntas de la UD1: con un 70 % ganas el sello 1."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_p1": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. La pre-auditoría se abre al terminar las 9 misiones de la sala."
+    }
+   ]
+  },
+  "est_m21": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M2.1 · DENSIDAD DE LÍQUIDOS Y SÓLIDOS. (UD2 · misión 1 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.1",
+      "si": "!mision:M2.1"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M2.1",
+      "si": "mision:M2.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.1",
+      "si": "mision:M2.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m22": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M2.2 · TEMPERATURA Y DENSIDAD. (UD2 · misión 2 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.2",
+      "si": "!mision:M2.2"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M2.2",
+      "si": "mision:M2.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.2",
+      "si": "mision:M2.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m22": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M2.1: «Densidad de líquidos y sólidos»."
+    }
+   ]
+  },
+  "est_m23": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M2.3 · DENSIDAD DE GASES. (UD2 · misión 3 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.3",
+      "si": "!mision:M2.3"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M2.3",
+      "si": "mision:M2.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.3",
+      "si": "mision:M2.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m23": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M2.2: «Temperatura y densidad»."
+    }
+   ]
+  },
+  "est_m24": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M2.4 · PROPIEDADES TÉRMICAS. (UD2 · misión 4 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.4",
+      "si": "!mision:M2.4"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M2.4",
+      "si": "mision:M2.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.4",
+      "si": "mision:M2.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m24": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M2.3: «Densidad de gases»."
+    }
+   ]
+  },
+  "est_m25": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M2.5 · ELECTRICIDAD BÁSICA. (UD2 · misión 5 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.5",
+      "si": "!mision:M2.5"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M2.5",
+      "si": "mision:M2.5"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.5",
+      "si": "mision:M2.5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m25": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M2.4: «Propiedades térmicas»."
+    }
+   ]
+  },
+  "est_m26": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M2.6 · MEDIR CONDUCTIVIDAD. (UD2 · misión 6 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.6",
+      "si": "!mision:M2.6"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M2.6",
+      "si": "mision:M2.6"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.6",
+      "si": "mision:M2.6"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m26": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M2.5: «Electricidad básica»."
+    }
+   ]
+  },
+  "est_m27": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M2.7 · MAGNETISMO. (UD2 · misión 7 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.7",
+      "si": "!mision:M2.7"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M2.7",
+      "si": "mision:M2.7"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.7",
+      "si": "mision:M2.7"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m27": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M2.6: «Medir conductividad»."
+    }
+   ]
+  },
+  "est_m28": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M2.8 · ENSAYOS MAGNÉTICOS. (UD2 · misión 8 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.8",
+      "si": "!mision:M2.8"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M2.8",
+      "si": "mision:M2.8"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.8",
+      "si": "mision:M2.8"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m28": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M2.7: «Magnetismo»."
+    }
+   ]
+  },
+  "est_m29": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M2.9 · EQUIPOS Y SEGURIDAD. (UD2 · misión 9 de 9)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M2.9",
+      "si": "!mision:M2.9"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M2.9",
+      "si": "mision:M2.9"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M2.9",
+      "si": "mision:M2.9"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m29": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M2.8: «Ensayos magnéticos»."
+    }
+   ]
+  },
+  "est_cerrado_intro_b2": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Habla antes con Óscar."
+    }
+   ]
+  },
+  "est_p2": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PRE-AUDITORÍA P2. 15 preguntas de la UD2: con un 70 % ganas el sello 2."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_p2": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. La pre-auditoría se abre al terminar las 9 misiones de la sala."
+    }
+   ]
+  },
+  "est_m31": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M3.1 · EQUILIBRIOS L-V, S-L Y S-V. (UD3 · misión 1 de 4)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.1",
+      "si": "!mision:M3.1"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M3.1",
+      "si": "mision:M3.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.1",
+      "si": "mision:M3.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m32": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M3.2 · DIAGRAMA DEL AGUA. (UD3 · misión 2 de 4)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.2",
+      "si": "!mision:M3.2"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M3.2",
+      "si": "mision:M3.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.2",
+      "si": "mision:M3.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m32": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M3.1: «Equilibrios L-V, S-L y S-V»."
+    }
+   ]
+  },
+  "est_m33": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M3.3 · SUBLIMACIÓN. (UD3 · misión 3 de 4)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.3",
+      "si": "!mision:M3.3"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M3.3",
+      "si": "mision:M3.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.3",
+      "si": "mision:M3.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m33": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M3.2: «Diagrama del agua»."
+    }
+   ]
+  },
+  "est_m34": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M3.4 · EQUIPOS DE TEMPERATURA Y PRESIÓN. (UD3 · misión 4 de 4)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M3.4",
+      "si": "!mision:M3.4"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M3.4",
+      "si": "mision:M3.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M3.4",
+      "si": "mision:M3.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m34": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M3.3: «Sublimación»."
+    }
+   ]
+  },
+  "est_cerrado_intro_b3": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Habla antes con Ramón."
+    }
+   ]
+  },
+  "est_p3": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PRE-AUDITORÍA P3. 15 preguntas de la UD3: con un 70 % ganas el sello 3."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_p3": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. La pre-auditoría se abre al terminar las 4 misiones de la sala."
+    }
+   ]
+  },
+  "est_m41": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M4.1 · CONCEPTOS DE COLIGATIVAS. (UD4 · misión 1 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M4.1",
+      "si": "!mision:M4.1"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M4.1",
+      "si": "mision:M4.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M4.1",
+      "si": "mision:M4.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m42": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M4.2 · PESO MOLECULAR. (UD4 · misión 2 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M4.2",
+      "si": "!mision:M4.2"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M4.2",
+      "si": "mision:M4.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M4.2",
+      "si": "mision:M4.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m42": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M4.1: «Conceptos de coligativas»."
+    }
+   ]
+  },
+  "est_m43": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M4.3 · DISOLUCIONES CONCENTRADAS. (UD4 · misión 3 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M4.3",
+      "si": "!mision:M4.3"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M4.3",
+      "si": "mision:M4.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M4.3",
+      "si": "mision:M4.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m43": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M4.2: «Peso molecular»."
+    }
+   ]
+  },
+  "est_m44": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M4.4 · OSMOMETRÍA. (UD4 · misión 4 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M4.4",
+      "si": "!mision:M4.4"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M4.4",
+      "si": "mision:M4.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M4.4",
+      "si": "mision:M4.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m44": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M4.3: «Disoluciones concentradas»."
+    }
+   ]
+  },
+  "est_m45": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M4.5 · EQUIPOS Y SEGURIDAD. (UD4 · misión 5 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M4.5",
+      "si": "!mision:M4.5"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M4.5",
+      "si": "mision:M4.5"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M4.5",
+      "si": "mision:M4.5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m45": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M4.4: «Osmometría»."
+    }
+   ]
+  },
+  "est_cerrado_intro_b4": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Habla antes con Bea."
+    }
+   ]
+  },
+  "est_p4": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PRE-AUDITORÍA P4. 15 preguntas de la UD4: con un 70 % ganas el sello 4."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_p4": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. La pre-auditoría se abre al terminar las 5 misiones de la sala."
+    }
+   ]
+  },
+  "est_m51": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M5.1 · DEFINICIONES. (UD5 · misión 1 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M5.1",
+      "si": "!mision:M5.1"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M5.1",
+      "si": "mision:M5.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M5.1",
+      "si": "mision:M5.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m52": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M5.2 · LEYES DE LA VISCOSIDAD. (UD5 · misión 2 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M5.2",
+      "si": "!mision:M5.2"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M5.2",
+      "si": "mision:M5.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M5.2",
+      "si": "mision:M5.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m52": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M5.1: «Definiciones»."
+    }
+   ]
+  },
+  "est_m53": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M5.3 · VISCOSÍMETROS. (UD5 · misión 3 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M5.3",
+      "si": "!mision:M5.3"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M5.3",
+      "si": "mision:M5.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M5.3",
+      "si": "mision:M5.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m53": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M5.2: «Leyes de la viscosidad»."
+    }
+   ]
+  },
+  "est_m54": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M5.4 · TENSIÓN SUPERFICIAL. (UD5 · misión 4 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M5.4",
+      "si": "!mision:M5.4"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M5.4",
+      "si": "mision:M5.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M5.4",
+      "si": "mision:M5.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m54": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M5.3: «Viscosímetros»."
+    }
+   ]
+  },
+  "est_m55": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M5.5 · EQUIPOS Y SEGURIDAD. (UD5 · misión 5 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M5.5",
+      "si": "!mision:M5.5"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M5.5",
+      "si": "mision:M5.5"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M5.5",
+      "si": "mision:M5.5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m55": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M5.4: «Tensión superficial»."
+    }
+   ]
+  },
+  "est_cerrado_intro_b5": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Habla antes con Víctor."
+    }
+   ]
+  },
+  "est_p5": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PRE-AUDITORÍA P5. 15 preguntas de la UD5: con un 70 % ganas el sello 5."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_p5": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. La pre-auditoría se abre al terminar las 5 misiones de la sala."
+    }
+   ]
+  },
+  "est_m61": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M6.1 · LA LUZ. (UD6 · misión 1 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M6.1",
+      "si": "!mision:M6.1"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M6.1",
+      "si": "mision:M6.1"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M6.1",
+      "si": "mision:M6.1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_m62": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M6.2 · REFRACTÓMETROS. (UD6 · misión 2 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M6.2",
+      "si": "!mision:M6.2"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M6.2",
+      "si": "mision:M6.2"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M6.2",
+      "si": "mision:M6.2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m62": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M6.1: «La luz»."
+    }
+   ]
+  },
+  "est_m63": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M6.3 · POLARIMETRÍA. (UD6 · misión 3 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M6.3",
+      "si": "!mision:M6.3"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M6.3",
+      "si": "mision:M6.3"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M6.3",
+      "si": "mision:M6.3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m63": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M6.2: «Refractómetros»."
+    }
+   ]
+  },
+  "est_m64": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M6.4 · OPACIDAD Y TURBIDEZ. (UD6 · misión 4 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M6.4",
+      "si": "!mision:M6.4"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M6.4",
+      "si": "mision:M6.4"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M6.4",
+      "si": "mision:M6.4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m64": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M6.3: «Polarimetría»."
+    }
+   ]
+  },
+  "est_m65": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PUESTO M6.5 · EQUIPOS Y SEGURIDAD. (UD6 · misión 5 de 5)"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la misión",
+      "accion": "mision:M6.5",
+      "si": "!mision:M6.5"
+     },
+     {
+      "texto": "Repetir la misión",
+      "accion": "mision:M6.5",
+      "si": "mision:M6.5"
+     },
+     {
+      "texto": "Repasar desde la práctica",
+      "accion": "practica:M6.5",
+      "si": "mision:M6.5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_m65": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero termina el puesto M6.4: «Opacidad y turbidez»."
+    }
+   ]
+  },
+  "est_cerrado_intro_b6": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Habla antes con Nuria."
+    }
+   ]
+  },
+  "est_p6": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PRE-AUDITORÍA P6. 15 preguntas de la UD6: con un 70 % ganas el sello 6."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la pre-auditoría",
+      "accion": "mision:P6"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_cerrado_p6": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. La pre-auditoría se abre al terminar las 5 misiones de la sala."
+    }
+   ]
+  },
+  "tubi_rec": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "¡Bienvenid{o/a} a Nexo QC! Arriba, las salas de los Bancos 1, 2 y 3. Abajo, las de los Bancos 4, 5 y 6."
+    },
+    {
+     "quien": "tubi",
+     "texto": "Dentro de cada sala, cada misión tiene su puesto. Se abren en orden. La inspectora Montero está a la derecha."
+    }
+   ]
+  },
+  "ferrer_rec": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Te espero en mi sala: la puerta azul de arriba a la izquierda, la del Banco 1."
+    }
+   ]
+  },
+  "qc_vitrina": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "VITRINA DE SELLOS. Un hueco por banco. Con los seis sellos, Montero hará la auditoría ENAC."
+    }
+   ]
+  },
+  "tubi_caso": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "¡Tienes las seis pistas! Mira la pizarra del caso, junto a la puerta del Banco 3."
+    },
+    {
+     "quien": "tubi",
+     "texto": "Spoiler de tubo de ensayo: el jarabe era inocente."
+    }
+   ]
+  },
+  "montero_caso": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "He leído su pizarra. Seis fallos del laboratorio, no del lote. Bien encontrados."
+    },
+    {
+     "quien": "montero",
+     "texto": "En la auditoría comprobaré que están corregidos: calibraciones, correcciones, mantenimiento y registros."
+    },
+    {
+     "quien": "montero",
+     "texto": "Si lo están, el L-1501 se libera. Pero antes necesito los seis sellos."
+    }
+   ],
+   "accion": "flag:montero_caso"
+  },
+  "ferrer_pista": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "Después de la M1.2 lo he visto claro. El °Brix que retuvo el L-1501 salió de nuestro refractómetro."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Su última calibración fue hace siete meses. Hoy, con agua destilada a 20 °C, marca 1,3345 en vez de 1,3330."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Con el índice inflado, el °Brix sale alto. Calibrado, el jarabe entra en especificación."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Primera pista: el lote no estaba mal; el instrumento, sí. Lo apunto en la pizarra del caso, en recepción."
+    }
+   ],
+   "accion": "flag:pista_1"
+  },
+  "caso_p1": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PISTA 1 · °BRIX ALTO."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Después de la M1.2 lo he visto claro. El °Brix que retuvo el L-1501 salió de nuestro refractómetro."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Su última calibración fue hace siete meses. Hoy, con agua destilada a 20 °C, marca 1,3345 en vez de 1,3330."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Con el índice inflado, el °Brix sale alto. Calibrado, el jarabe entra en especificación."
+    }
+   ]
+  },
+  "carpeta_b1": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · °BRIX ALTO. Dentro, la nota de la pista 1:"
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Después de la M1.2 lo he visto claro. El °Brix que retuvo el L-1501 salió de nuestro refractómetro."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Su última calibración fue hace siete meses. Hoy, con agua destilada a 20 °C, marca 1,3345 en vez de 1,3330."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Con el índice inflado, el °Brix sale alto. Calibrado, el jarabe entra en especificación."
+    }
+   ],
+   "accion": "flag:pista_1"
+  },
+  "carpeta_b1_cerrada": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · °BRIX ALTO. Una nota: «Revisar tras el puesto M1.2»."
+    }
+   ]
+  },
+  "oscar_pista": {
+   "lineas": [
+    {
+     "quien": "oscar",
+     "texto": "He mirado la densidad del L-1501. Se midió un día de calor, con la muestra a 30 °C."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Y se comparó con la especificación, que está a 20 °C, sin corregir. Más caliente, el jarabe se dilata y es menos denso."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Corregida a 20 °C con su coeficiente de dilatación, la densidad entra en rango."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Segunda pista: una medida sin corregir la temperatura. Va a la pizarra del caso."
+    }
+   ],
+   "accion": "flag:pista_2"
+  },
+  "caso_p2": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PISTA 2 · DENSIDAD BAJA."
+    },
+    {
+     "quien": "oscar",
+     "texto": "He mirado la densidad del L-1501. Se midió un día de calor, con la muestra a 30 °C."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Y se comparó con la especificación, que está a 20 °C, sin corregir. Más caliente, el jarabe se dilata y es menos denso."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Corregida a 20 °C con su coeficiente de dilatación, la densidad entra en rango."
+    }
+   ]
+  },
+  "carpeta_b2": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · DENSIDAD BAJA. Dentro, la nota de la pista 2:"
+    },
+    {
+     "quien": "oscar",
+     "texto": "He mirado la densidad del L-1501. Se midió un día de calor, con la muestra a 30 °C."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Y se comparó con la especificación, que está a 20 °C, sin corregir. Más caliente, el jarabe se dilata y es menos denso."
+    },
+    {
+     "quien": "oscar",
+     "texto": "Corregida a 20 °C con su coeficiente de dilatación, la densidad entra en rango."
+    }
+   ],
+   "accion": "flag:pista_2"
+  },
+  "carpeta_b2_cerrada": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · DENSIDAD BAJA. Una nota: «Revisar tras el puesto M2.2»."
+    }
+   ]
+  },
+  "ramon_pista": {
+   "lineas": [
+    {
+     "quien": "ramon",
+     "texto": "La humedad del L-1501 se midió en nuestra estufa de vacío. Pero la bomba rotatoria se había quedado sin aceite."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Sin vacío, el agua no salía a 70 °C, así que alguien subió la estufa a 105 °C. Y los azúcares se descomponen con ese calor."
+    },
+    {
+     "quien": "ramon",
+     "texto": "El jarabe perdió más masa que el agua que tenía: la humedad salió alta. Con vacío y a 70 °C, sale bien."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Tercera pista: un equipo sin mantenimiento preventivo. Es justo lo que hemos visto en el calendario de la M3.4."
+    }
+   ],
+   "accion": "flag:pista_3"
+  },
+  "caso_p3": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PISTA 3 · HUMEDAD ALTA."
+    },
+    {
+     "quien": "ramon",
+     "texto": "La humedad del L-1501 se midió en nuestra estufa de vacío. Pero la bomba rotatoria se había quedado sin aceite."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Sin vacío, el agua no salía a 70 °C, así que alguien subió la estufa a 105 °C. Y los azúcares se descomponen con ese calor."
+    },
+    {
+     "quien": "ramon",
+     "texto": "El jarabe perdió más masa que el agua que tenía: la humedad salió alta. Con vacío y a 70 °C, sale bien."
+    }
+   ]
+  },
+  "carpeta_b3": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · HUMEDAD ALTA. Dentro, la nota de la pista 3:"
+    },
+    {
+     "quien": "ramon",
+     "texto": "La humedad del L-1501 se midió en nuestra estufa de vacío. Pero la bomba rotatoria se había quedado sin aceite."
+    },
+    {
+     "quien": "ramon",
+     "texto": "Sin vacío, el agua no salía a 70 °C, así que alguien subió la estufa a 105 °C. Y los azúcares se descomponen con ese calor."
+    },
+    {
+     "quien": "ramon",
+     "texto": "El jarabe perdió más masa que el agua que tenía: la humedad salió alta. Con vacío y a 70 °C, sale bien."
+    }
+   ],
+   "accion": "flag:pista_3"
+  },
+  "carpeta_b3_cerrada": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · HUMEDAD ALTA. Una nota: «Revisar tras el puesto M3.4»."
+    }
+   ]
+  },
+  "bea_pista": {
+   "lineas": [
+    {
+     "quien": "bea",
+     "texto": "El crioscopio dio un peso molecular de unos 171 g/mol para el soluto del L-1501. La sacarosa tiene 342."
+    },
+    {
+     "quien": "bea",
+     "texto": "Parecía que la sacarosa se había roto en glucosa y fructosa. Pero mira la hoja de cálculo."
+    },
+    {
+     "quien": "bea",
+     "texto": "La muestra era mitad azúcar y mitad agua, y se usaron los gramos de disolución, no los de disolvente. El doble de gramos, la mitad de peso molecular."
+    },
+    {
+     "quien": "bea",
+     "texto": "Con los gramos de agua, sale 342 g/mol: sacarosa entera. Cuarta pista: la molalidad mal calculada."
+    }
+   ],
+   "accion": "flag:pista_4"
+  },
+  "caso_p4": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PISTA 4 · PESO MOLECULAR DE 171."
+    },
+    {
+     "quien": "bea",
+     "texto": "El crioscopio dio un peso molecular de unos 171 g/mol para el soluto del L-1501. La sacarosa tiene 342."
+    },
+    {
+     "quien": "bea",
+     "texto": "Parecía que la sacarosa se había roto en glucosa y fructosa. Pero mira la hoja de cálculo."
+    },
+    {
+     "quien": "bea",
+     "texto": "La muestra era mitad azúcar y mitad agua, y se usaron los gramos de disolución, no los de disolvente. El doble de gramos, la mitad de peso molecular."
+    }
+   ]
+  },
+  "carpeta_b4": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · PESO MOLECULAR DE 171. Dentro, la nota de la pista 4:"
+    },
+    {
+     "quien": "bea",
+     "texto": "El crioscopio dio un peso molecular de unos 171 g/mol para el soluto del L-1501. La sacarosa tiene 342."
+    },
+    {
+     "quien": "bea",
+     "texto": "Parecía que la sacarosa se había roto en glucosa y fructosa. Pero mira la hoja de cálculo."
+    },
+    {
+     "quien": "bea",
+     "texto": "La muestra era mitad azúcar y mitad agua, y se usaron los gramos de disolución, no los de disolvente. El doble de gramos, la mitad de peso molecular."
+    }
+   ],
+   "accion": "flag:pista_4"
+  },
+  "carpeta_b4_cerrada": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · PESO MOLECULAR DE 171. Una nota: «Revisar tras el puesto M4.2»."
+    }
+   ]
+  },
+  "victor_pista": {
+   "lineas": [
+    {
+     "quien": "victor",
+     "texto": "Ferrer me pidió revisar la viscosidad del L-1501. Salió baja, y ahora sé por qué."
+    },
+    {
+     "quien": "victor",
+     "texto": "Se midió con el capilar n.º 1, pero en la hoja se puso la constante del capilar n.º 2, que es menor."
+    },
+    {
+     "quien": "victor",
+     "texto": "ν = C · t: con la C equivocada, la viscosidad sale baja aunque el tiempo esté bien. Con su constante, entra en rango."
+    },
+    {
+     "quien": "victor",
+     "texto": "Quinta pista: cada viscosímetro tiene su constante, y va en su certificado de calibración."
+    }
+   ],
+   "accion": "flag:pista_5"
+  },
+  "caso_p5": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PISTA 5 · VISCOSIDAD BAJA."
+    },
+    {
+     "quien": "victor",
+     "texto": "Ferrer me pidió revisar la viscosidad del L-1501. Salió baja, y ahora sé por qué."
+    },
+    {
+     "quien": "victor",
+     "texto": "Se midió con el capilar n.º 1, pero en la hoja se puso la constante del capilar n.º 2, que es menor."
+    },
+    {
+     "quien": "victor",
+     "texto": "ν = C · t: con la C equivocada, la viscosidad sale baja aunque el tiempo esté bien. Con su constante, entra en rango."
+    }
+   ]
+  },
+  "carpeta_b5": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · VISCOSIDAD BAJA. Dentro, la nota de la pista 5:"
+    },
+    {
+     "quien": "victor",
+     "texto": "Ferrer me pidió revisar la viscosidad del L-1501. Salió baja, y ahora sé por qué."
+    },
+    {
+     "quien": "victor",
+     "texto": "Se midió con el capilar n.º 1, pero en la hoja se puso la constante del capilar n.º 2, que es menor."
+    },
+    {
+     "quien": "victor",
+     "texto": "ν = C · t: con la C equivocada, la viscosidad sale baja aunque el tiempo esté bien. Con su constante, entra en rango."
+    }
+   ],
+   "accion": "flag:pista_5"
+  },
+  "carpeta_b5_cerrada": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · VISCOSIDAD BAJA. Una nota: «Revisar tras el puesto M5.3»."
+    }
+   ]
+  },
+  "nuria_pista": {
+   "lineas": [
+    {
+     "quien": "nuria",
+     "texto": "Ya sé de dónde salía la turbidez del L-1501. El turbidímetro no se había calibrado con formazina."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Y la cubeta tenía huellas y una raya: la luz dispersada era de la cubeta, no del jarabe. Limpia y calibrado, queda por debajo del límite."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Además, el polarímetro da +66,5°, el giro de la sacarosa. Si se hubiera invertido en glucosa y fructosa, el giro bajaría."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Sexta pista: cubeta sucia y sin patrón. Y confirma lo de Bea: la sacarosa está entera."
+    }
+   ],
+   "accion": "flag:pista_6"
+  },
+  "caso_p6": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PISTA 6 · TURBIDEZ ALTA."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Ya sé de dónde salía la turbidez del L-1501. El turbidímetro no se había calibrado con formazina."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Y la cubeta tenía huellas y una raya: la luz dispersada era de la cubeta, no del jarabe. Limpia y calibrado, queda por debajo del límite."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Además, el polarímetro da +66,5°, el giro de la sacarosa. Si se hubiera invertido en glucosa y fructosa, el giro bajaría."
+    }
+   ]
+  },
+  "carpeta_b6": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · TURBIDEZ ALTA. Dentro, la nota de la pista 6:"
+    },
+    {
+     "quien": "nuria",
+     "texto": "Ya sé de dónde salía la turbidez del L-1501. El turbidímetro no se había calibrado con formazina."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Y la cubeta tenía huellas y una raya: la luz dispersada era de la cubeta, no del jarabe. Limpia y calibrado, queda por debajo del límite."
+    },
+    {
+     "quien": "nuria",
+     "texto": "Además, el polarímetro da +66,5°, el giro de la sacarosa. Si se hubiera invertido en glucosa y fructosa, el giro bajaría."
+    }
+   ],
+   "accion": "flag:pista_6"
+  },
+  "carpeta_b6_cerrada": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CARPETA DEL L-1501 · TURBIDEZ ALTA. Una nota: «Revisar tras el puesto M6.4»."
+    }
+   ]
+  },
+  "qc_caso": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "PIZARRA DEL CASO L-1501. Seis resultados fuera de especificación. ¿Falla el lote o falla el laboratorio?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "°Brix: refractómetro",
+      "accion": "dialogo:caso_p1",
+      "si": "flag:pista_1"
+     },
+     {
+      "texto": "Densidad: temperatura",
+      "accion": "dialogo:caso_p2",
+      "si": "flag:pista_2"
+     },
+     {
+      "texto": "Humedad: estufa sin vacío",
+      "accion": "dialogo:caso_p3",
+      "si": "flag:pista_3"
+     },
+     {
+      "texto": "Peso molecular: molalidad",
+      "accion": "dialogo:caso_p4",
+      "si": "flag:pista_4"
+     },
+     {
+      "texto": "Viscosidad: constante",
+      "accion": "dialogo:caso_p5",
+      "si": "flag:pista_5"
+     },
+     {
+      "texto": "Turbidez: cubeta sucia",
+      "accion": "dialogo:caso_p6",
+      "si": "flag:pista_6"
+     },
+     {
+      "texto": "Conclusión",
+      "accion": "dialogo:caso_fin",
+      "si": "flag:pista_1&flag:pista_2&flag:pista_3&flag:pista_4&flag:pista_5&flag:pista_6"
+     },
+     {
+      "texto": "Cerrar"
+     }
+    ]
+   }
+  },
+  "caso_fin": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CONCLUSIÓN. El L-1501 siempre estuvo bien. Fallaba el laboratorio."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Un refractómetro sin calibrar, una densidad sin corregir, una bomba sin aceite, una molalidad mal hecha, una constante cambiada y una cubeta sucia."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Es justo lo que mira la ISO/IEC 17025: equipos calibrados, métodos bien aplicados y registros fiables."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "Si la auditoría de ENAC confirma que todo está corregido, el lote se libera. Consigue los seis sellos."
+    }
+   ],
+   "accion": "flag:caso_resuelto"
+  },
+  "est_j1": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "FASE 1 · BANCO 1. Montero revisa el refractómetro, ya calibrado."
+    },
+    {
+     "quien": "narrador",
+     "texto": "6 preguntas de la UD1, sin pistas. Si la desviación llega al 100 %, se repite la fase."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la fase",
+      "accion": "mision:J1",
+      "si": "!mision:J1"
+     },
+     {
+      "texto": "Repetir la fase",
+      "accion": "mision:J1",
+      "si": "mision:J1"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_j2": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "FASE 2 · BANCO 2. Montero revisa la densidad, corregida a 20 °C."
+    },
+    {
+     "quien": "narrador",
+     "texto": "6 preguntas de la UD2, sin pistas. Si la desviación llega al 100 %, se repite la fase."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la fase",
+      "accion": "mision:J2",
+      "si": "!mision:J2"
+     },
+     {
+      "texto": "Repetir la fase",
+      "accion": "mision:J2",
+      "si": "mision:J2"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_j2_cerrado": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero supera la fase 1."
+    }
+   ]
+  },
+  "est_j3": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "FASE 3 · BANCO 3. Montero revisa la estufa de vacío, ya con aceite."
+    },
+    {
+     "quien": "narrador",
+     "texto": "6 preguntas de la UD3, sin pistas. Si la desviación llega al 100 %, se repite la fase."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la fase",
+      "accion": "mision:J3",
+      "si": "!mision:J3"
+     },
+     {
+      "texto": "Repetir la fase",
+      "accion": "mision:J3",
+      "si": "mision:J3"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_j3_cerrado": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero supera la fase 2."
+    }
+   ]
+  },
+  "est_j4": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "FASE 4 · BANCO 4. Montero revisa la molalidad, bien calculada."
+    },
+    {
+     "quien": "narrador",
+     "texto": "6 preguntas de la UD4, sin pistas. Si la desviación llega al 100 %, se repite la fase."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la fase",
+      "accion": "mision:J4",
+      "si": "!mision:J4"
+     },
+     {
+      "texto": "Repetir la fase",
+      "accion": "mision:J4",
+      "si": "mision:J4"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_j4_cerrado": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero supera la fase 3."
+    }
+   ]
+  },
+  "est_j5": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "FASE 5 · BANCO 5. Montero revisa cada capilar, con su constante."
+    },
+    {
+     "quien": "narrador",
+     "texto": "6 preguntas de la UD5, sin pistas. Si la desviación llega al 100 %, se repite la fase."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la fase",
+      "accion": "mision:J5",
+      "si": "!mision:J5"
+     },
+     {
+      "texto": "Repetir la fase",
+      "accion": "mision:J5",
+      "si": "mision:J5"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_j5_cerrado": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero supera la fase 4."
+    }
+   ]
+  },
+  "est_j6": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "FASE 6 · BANCO 6. Montero revisa la cubeta, limpia, y el patrón."
+    },
+    {
+     "quien": "narrador",
+     "texto": "6 preguntas de la UD6, sin pistas. Si la desviación llega al 100 %, se repite la fase."
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la fase",
+      "accion": "mision:J6",
+      "si": "!mision:J6"
+     },
+     {
+      "texto": "Repetir la fase",
+      "accion": "mision:J6",
+      "si": "mision:J6"
+     },
+     {
+      "texto": "Ahora no"
+     }
+    ]
+   }
+  },
+  "est_j6_cerrado": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Primero supera la fase 5."
+    }
+   ]
+  },
+  "est_j_intro": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Cerrado. Antes, habla con la inspectora Montero."
+    }
+   ]
+  },
+  "enac_iso": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "ISO/IEC 17025: requisitos para la competencia de los laboratorios de ensayo y calibración."
+    }
+   ]
+  },
+  "enac_cuadro": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "ENAC: Entidad Nacional de Acreditación. Aquí irá el certificado de Nexo QC."
+    }
+   ]
+  },
+  "enac_cuadro_fin": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CERTIFICADO DE ACREDITACIÓN. Nexo QC · ISO/IEC 17025. Firmado: inspectora Montero."
+    }
+   ]
+  },
+  "qc_vitrina_fin": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "VITRINA DE SELLOS. Los seis sellos y, en el centro, la acreditación de ENAC."
+    }
+   ]
+  },
+  "montero_enac_intro": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Bienvenid{o/a} a la sala de auditoría. Comprobaré que los seis fallos del L-1501 están corregidos."
+    },
+    {
+     "quien": "montero",
+     "texto": "Seis atriles, uno por banco: 6 preguntas cada uno y sin pistas. Vigila la barra de desviación."
+    },
+    {
+     "quien": "montero",
+     "texto": "Empieza en el 40 %. Un acierto la baja 10 y un fallo la sube 20. Si llega al 100 %, acreditación suspendida."
+    },
+    {
+     "quien": "montero",
+     "texto": "Y se repite la fase. Empieza por el atril del Banco 1, arriba a la izquierda."
+    }
+   ],
+   "accion": "flag:enac_intro"
+  },
+  "montero_j1": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Empieza por el atril del Banco 1, arriba a la izquierda. Sin pistas: confío en tu criterio."
+    }
+   ]
+  },
+  "montero_j2": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "No conformidad 1 cerrada. Sigue con el atril del Banco 2."
+    }
+   ]
+  },
+  "montero_j3": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "No conformidad 2 cerrada. Sigue con el atril del Banco 3."
+    }
+   ]
+  },
+  "montero_j4": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "No conformidad 3 cerrada. Sigue con el atril del Banco 4."
+    }
+   ]
+  },
+  "montero_j5": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "No conformidad 4 cerrada. Sigue con el atril del Banco 5."
+    }
+   ]
+  },
+  "montero_j6": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "No conformidad 5 cerrada. Sigue con el atril del Banco 6."
+    }
+   ]
+  },
+  "montero_j7": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Seis no conformidades cerradas. Solo falta mi inspección final."
+    },
+    {
+     "quien": "montero",
+     "texto": "Inspección final: 40 preguntas, 60 minutos, sin pistas. Necesito un 70 %. ¿Empezamos?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Empezar la inspección",
+      "accion": "mision:J7"
+     },
+     {
+      "texto": "Todavía no"
+     }
+    ]
+   }
+  },
+  "montero_fin": {
+   "lineas": [
+    {
+     "quien": "montero",
+     "texto": "Inspección superada. Nexo QC queda acreditado según la ISO/IEC 17025."
+    },
+    {
+     "quien": "montero",
+     "texto": "Y el lote L-1501 queda liberado: el jarabe siempre estuvo bien. ¿Qué quieres hacer?"
+    }
+   ],
+   "eleccion": {
+    "opciones": [
+     {
+      "texto": "Ver los créditos",
+      "accion": "creditos"
+     },
+     {
+      "texto": "Auditoría final",
+      "accion": "mision:AUD"
+     },
+     {
+      "texto": "Auditoría infinita",
+      "accion": "mision:AUDI"
+     },
+     {
+      "texto": "Nada ahora"
+     }
+    ]
+   }
+  },
+  "enac_cerrado": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "SALA DE AUDITORÍA ENAC. Se abre con los seis sellos de banco."
+    }
+   ]
+  },
+  "qc_archivo_liberado": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "CÁMARA DE RETENIDOS. Lote L-1501 · jarabe de sacarosa · estado: LIBERADO."
+    }
+   ]
+  },
+  "qc_salida_fin": {
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "El L-1501 ya ha salido hacia el cliente. Tú aún tienes un examen: el 15 de enero."
+    }
+   ]
+  },
+  "tubi_fin": {
+   "lineas": [
+    {
+     "quien": "tubi",
+     "texto": "¡Lote liberado y laboratorio acreditado! Ya lo decía yo: el jarabe era inocente."
+    },
+    {
+     "quien": "tubi",
+     "texto": "Sigue con el Turno de noche y la Auditoría final del menú. El examen es el 15 de enero."
+    }
+   ]
+  },
+  "ferrer_liberado": {
+   "lineas": [
+    {
+     "quien": "ferrer",
+     "texto": "¡El L-1501 ha salido hacia el cliente! Y ENAC nos ha acreditado. Gracias, {nombre}."
+    },
+    {
+     "quien": "ferrer",
+     "texto": "El refractómetro ya tiene su plan de calibración. Repasa cuando quieras."
+    }
+   ]
+  }
+ }
+}

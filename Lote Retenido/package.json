@@ -1,0 +1,25 @@
+{
+  "name": "lote-retenido",
+  "private": true,
+  "version": "0.1.0",
+  "description": "VIZKA · Lote Retenido — RPG retro para estudiar Pruebas Fisicoquímicas 1251 (Cartucho 03)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview --open",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "validar": "node scripts/validar.ts",
+    "marca": "node scripts/generar-marca.ts"
+  },
+  "dependencies": {
+    "phaser": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "~5.9",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

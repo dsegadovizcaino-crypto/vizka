@@ -1,0 +1,209 @@
+{
+ "id": "lab_organica",
+ "nombre": "Laboratorio de Orgánica",
+ "musica": "fluido",
+ "leyenda": {
+  ".": "suelo_org",
+  "M": "muro",
+  "E": "estanteria",
+  "C": "campana",
+  "Z": "pizarra",
+  "I": "espectrometro",
+  "O": "modelo_bolas",
+  "g": "gradilla",
+  "b": "mesa",
+  "r": "arena",
+  "R": "cartel_arena",
+  "T": "cartel_org",
+  "x": "extintor",
+  "l": "lavaojos",
+  "S": "salida"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMM",
+  "MEE...ZZ...C.C..II..EEEM",
+  "M......................M",
+  "M......................M",
+  "M..O...............gg..M",
+  "M..................bb..M",
+  "M......................M",
+  "M......................M",
+  "M.......T..............M",
+  "M...............rrrrr..M",
+  "M.bOb...........rrRrr..M",
+  "M...............rrrrr..M",
+  "M...............rrrrr..M",
+  "M......................M",
+  "Mx....................lM",
+  "MMMMMMMMMMMSSMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 11,
+  "y": 14,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "oscar",
+   "personaje": "oscar",
+   "x": 10,
+   "y": 12,
+   "dir": "abajo",
+   "dialogos": [
+    {
+     "si": "!flag:z2_intro",
+     "id": "oscar_z2_intro"
+    },
+    {
+     "si": "flag:sello_2",
+     "id": "oscar_z2_fin"
+    },
+    {
+     "si": "mision:M2.5",
+     "id": "oscar_z2_montero"
+    },
+    {
+     "si": "mision:M2.4",
+     "id": "oscar_z2_m25"
+    },
+    {
+     "si": "mision:M2.3",
+     "id": "oscar_z2_m24"
+    },
+    {
+     "si": "mision:M2.2",
+     "id": "oscar_z2_m23"
+    },
+    {
+     "si": "mision:M2.1",
+     "id": "oscar_z2_m22"
+    },
+    {
+     "id": "oscar_z2_m21"
+    }
+   ]
+  },
+  {
+   "id": "montero",
+   "personaje": "montero",
+   "x": 14,
+   "y": 13,
+   "dir": "izquierda",
+   "si": "mision:M2.5",
+   "dialogos": [
+    {
+     "si": "mision:P2",
+     "id": "montero_p2_ok"
+    },
+    {
+     "id": "montero_p2"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 3,
+   "y": 10,
+   "dialogo": "est_m21",
+   "marca": true,
+   "alternativa": {
+    "si": "!flag:z2_intro",
+    "dialogo": "est_cerrado_m21"
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "dialogo": "est_m22",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.1",
+    "dialogo": "est_cerrado_m22"
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "dialogo": "est_m23",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.2",
+    "dialogo": "est_cerrado_m23"
+   }
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "dialogo": "est_m24",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.3",
+    "dialogo": "est_cerrado_m24"
+   }
+  },
+  {
+   "x": 18,
+   "y": 10,
+   "dialogo": "est_m25",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.4",
+    "dialogo": "est_cerrado_m25"
+   }
+  },
+  {
+   "x": 8,
+   "y": 8,
+   "dialogo": "z2_lote"
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "dialogo": "z2_espectro"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "dialogo": "z1_campana"
+  },
+  {
+   "x": 22,
+   "y": 14,
+   "dialogo": "z1_lavaojos"
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 5,
+    "y": 6,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 15,
+   "destino": {
+    "mapa": "explanada",
+    "x": 5,
+    "y": 6,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.3,
+  "misiones": [
+   "M2.1",
+   "M2.2",
+   "M2.3",
+   "M2.4",
+   "M2.5"
+  ]
+ }
+}

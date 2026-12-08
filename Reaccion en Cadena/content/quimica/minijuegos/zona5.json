@@ -1,0 +1,403 @@
+{
+ "minijuegos": [
+  {
+   "id": "z5-cifras",
+   "tipo": "memoria",
+   "titulo": "Cifras de la industria",
+   "quien": "ramon",
+   "intro": "Empareja cada producto con su producción anual.",
+   "fin": "¡Cifras al día!",
+   "parejas": [
+    {
+     "a": "H₂SO₄",
+     "b": "> 250 Mt"
+    },
+    {
+     "a": "NH₃",
+     "b": "~185 Mt"
+    },
+    {
+     "a": "Cl₂",
+     "b": "> 70 Mt"
+    },
+    {
+     "a": "Propileno",
+     "b": "~130 Mt"
+    },
+    {
+     "a": "China",
+     "b": "44 %"
+    }
+   ]
+  },
+  {
+   "id": "z5-normas-mj",
+   "tipo": "elegir",
+   "titulo": "¿Qué norma es?",
+   "quien": "ramon",
+   "intro": "Une cada requisito con su norma.",
+   "fin": "¡Normas claras!",
+   "opciones": [
+    "Seveso III",
+    "REACH",
+    "ISO",
+    "Riesgos"
+   ],
+   "casos": [
+    {
+     "texto": "Informe de seguridad",
+     "icono": "libro",
+     "correcta": "Seveso III",
+     "porque": "Lo pide el nivel superior de Seveso."
+    },
+    {
+     "texto": "Registro en ECHA",
+     "icono": "libro",
+     "correcta": "REACH",
+     "porque": "REACH registra las sustancias."
+    },
+    {
+     "texto": "ISO 45001",
+     "icono": "obligacion",
+     "correcta": "ISO",
+     "porque": "Seguridad y salud laboral."
+    },
+    {
+     "texto": "HAZOP",
+     "icono": "lupa",
+     "correcta": "Riesgos",
+     "porque": "Es una técnica de análisis de riesgos."
+    },
+    {
+     "texto": "Planes de emergencia",
+     "icono": "senal",
+     "correcta": "Seveso III",
+     "porque": "Interior y exterior, en nivel superior."
+    },
+    {
+     "texto": "Sustancias CMR",
+     "icono": "frasco",
+     "correcta": "REACH",
+     "porque": "REACH controla las más peligrosas."
+    }
+   ]
+  },
+  {
+   "id": "z5-contacto-mj",
+   "tipo": "ordenar",
+   "titulo": "Ruta del ácido sulfúrico",
+   "quien": "ramon",
+   "intro": "Ordena las etapas del proceso de contacto.",
+   "fin": "¡Proceso en orden!",
+   "pasos": [
+    {
+     "texto": "Obtener SO₂ (azufre o piritas)",
+     "porque": "El punto de partida."
+    },
+    {
+     "texto": "Limpiar y secar el gas",
+     "porque": "El catalizador no tolera impurezas."
+    },
+    {
+     "texto": "Calentar el gas a unos 420 °C",
+     "porque": "Para que el V₂O₅ arranque."
+    },
+    {
+     "texto": "Oxidar el SO₂ a SO₃ con V₂O₅",
+     "porque": "En el reactor de contacto."
+    },
+    {
+     "texto": "Absorber el SO₃ en H₂SO₄ al 98 %",
+     "porque": "Nunca directamente en agua."
+    },
+    {
+     "texto": "Ajustar con agua: ácido sobre agua",
+     "porque": "Siempre el ácido sobre el agua."
+    }
+   ]
+  },
+  {
+   "id": "z5-temperaturas",
+   "tipo": "memoria",
+   "titulo": "Temperaturas de proceso",
+   "quien": "ramon",
+   "intro": "Empareja cada proceso con su temperatura.",
+   "fin": "¡Temperaturas dominadas!",
+   "parejas": [
+    {
+     "a": "Contacto",
+     "b": "450–550 °C"
+    },
+    {
+     "a": "Haber",
+     "b": "400–500 °C"
+    },
+    {
+     "a": "Steam cracking",
+     "b": "750–900 °C"
+    },
+    {
+     "a": "FCC",
+     "b": "500–550 °C"
+    },
+    {
+     "a": "Reformado",
+     "b": "480–530 °C"
+    }
+   ]
+  },
+  {
+   "id": "z5-usos",
+   "tipo": "elegir",
+   "titulo": "¿Para qué sirve?",
+   "quien": "ramon",
+   "intro": "Une cada producto con su uso.",
+   "fin": "¡Usos claros!",
+   "opciones": [
+    "PVC",
+    "Papel kraft",
+    "PET",
+    "Estireno"
+   ],
+   "casos": [
+    {
+     "texto": "35 % del Cl₂",
+     "icono": "gas",
+     "correcta": "PVC",
+     "porque": "El cloro va sobre todo a VCM y PVC."
+    },
+    {
+     "texto": "NaOH en la lejía",
+     "icono": "frasco",
+     "correcta": "Papel kraft",
+     "porque": "La sosa se usa en el papel kraft."
+    },
+    {
+     "texto": "p-xileno",
+     "icono": "tubo",
+     "correcta": "PET",
+     "porque": "Da ácido tereftálico y PET."
+    },
+    {
+     "texto": "Benceno",
+     "icono": "tubo",
+     "correcta": "Estireno",
+     "porque": "El benceno da estireno."
+    },
+    {
+     "texto": "VCM",
+     "icono": "gas",
+     "correcta": "PVC",
+     "porque": "El monómero del PVC."
+    },
+    {
+     "texto": "Ácido tereftálico",
+     "icono": "tubo",
+     "correcta": "PET",
+     "porque": "Se une al glicol para dar PET."
+    }
+   ]
+  },
+  {
+   "id": "z5-isa-mj",
+   "tipo": "memoria",
+   "titulo": "Letras ISA",
+   "quien": "ramon",
+   "intro": "Empareja cada letra con su significado.",
+   "fin": "¡Letras aprendidas!",
+   "parejas": [
+    {
+     "a": "F",
+     "b": "Caudal"
+    },
+    {
+     "a": "L",
+     "b": "Nivel"
+    },
+    {
+     "a": "I",
+     "b": "Indicador"
+    },
+    {
+     "a": "C",
+     "b": "Controlador"
+    },
+    {
+     "a": "R",
+     "b": "Registrador"
+    },
+    {
+     "a": "S",
+     "b": "Interruptor"
+    }
+   ]
+  },
+  {
+   "id": "z5-leer-mj",
+   "tipo": "ordenar",
+   "titulo": "Leer un PFD",
+   "quien": "ramon",
+   "intro": "Ordena los pasos de la lectura.",
+   "fin": "¡Lectura ordenada!",
+   "pasos": [
+    {
+     "texto": "Visión global del diagrama",
+     "porque": "Primero, qué hace el proceso."
+    },
+    {
+     "texto": "Entradas y salidas",
+     "porque": "Qué entra y qué sale."
+    },
+    {
+     "texto": "Recorrido de cada corriente",
+     "porque": "De origen a destino."
+    },
+    {
+     "texto": "Equipos y su función",
+     "porque": "Qué hace cada uno."
+    },
+    {
+     "texto": "Condiciones de operación",
+     "porque": "T, P y caudal."
+    },
+    {
+     "texto": "Recirculaciones, purgas, servicios",
+     "porque": "Lo último que se revisa."
+    }
+   ]
+  },
+  {
+   "id": "z5-simbolos-mj",
+   "tipo": "elegir",
+   "titulo": "¿Qué símbolo es?",
+   "quien": "ramon",
+   "intro": "Reconoce el equipo por su dibujo.",
+   "fin": "¡Símbolos reconocidos!",
+   "opciones": [
+    "Bomba",
+    "Intercambiador",
+    "Reactor",
+    "Válvula"
+   ],
+   "casos": [
+    {
+     "texto": "Círculo con triángulo",
+     "icono": "frasco",
+     "correcta": "Bomba",
+     "porque": "Es la bomba."
+    },
+    {
+     "texto": "Círculo con dos líneas",
+     "icono": "tubo",
+     "correcta": "Intercambiador",
+     "porque": "Es el intercambiador."
+    },
+    {
+     "texto": "Cilindro con agitador",
+     "icono": "frasco",
+     "correcta": "Reactor",
+     "porque": "Es un CSTR."
+    },
+    {
+     "texto": "Dos triángulos enfrentados",
+     "icono": "senal",
+     "correcta": "Válvula",
+     "porque": "Válvula manual."
+    },
+    {
+     "texto": "Cilindro con relleno",
+     "icono": "frasco",
+     "correcta": "Reactor",
+     "porque": "Es un lecho fijo."
+    },
+    {
+     "texto": "Flecha en el cuerpo",
+     "icono": "senal",
+     "correcta": "Válvula",
+     "porque": "Válvula antirretorno."
+    }
+   ]
+  },
+  {
+   "id": "z5-cavitar",
+   "tipo": "elegir",
+   "titulo": "¿Cavita la bomba?",
+   "quien": "ramon",
+   "intro": "¿Qué cambio aumenta el riesgo?",
+   "fin": "¡Bomba a salvo!",
+   "opciones": [
+    "Más riesgo",
+    "Menos riesgo",
+    "Sin efecto"
+   ],
+   "casos": [
+    {
+     "texto": "Subes la T del líquido",
+     "icono": "termometro",
+     "correcta": "Más riesgo",
+     "porque": "Sube la presión de vapor: baja el NPSH."
+    },
+    {
+     "texto": "Bajas el nivel del depósito",
+     "icono": "deposito",
+     "correcta": "Más riesgo",
+     "porque": "Hay menos presión en la succión."
+    },
+    {
+     "texto": "Subes el nivel del depósito",
+     "icono": "deposito",
+     "correcta": "Menos riesgo",
+     "porque": "Hay más presión en la succión."
+    },
+    {
+     "texto": "Enfrías el líquido",
+     "icono": "termometro",
+     "correcta": "Menos riesgo",
+     "porque": "Baja la presión de vapor."
+    },
+    {
+     "texto": "Acercas la bomba al depósito",
+     "icono": "tubo",
+     "correcta": "Menos riesgo",
+     "porque": "Hay menos pérdidas en la succión."
+    },
+    {
+     "texto": "Pintas la bomba",
+     "icono": "caja",
+     "correcta": "Sin efecto",
+     "porque": "No cambia ninguna presión."
+    }
+   ]
+  },
+  {
+   "id": "z5-eficiencia-mj",
+   "tipo": "memoria",
+   "titulo": "Números de equipos",
+   "quien": "ramon",
+   "intro": "Empareja cada dato con su valor.",
+   "fin": "¡Datos aprendidos!",
+   "parejas": [
+    {
+     "a": "Placas",
+     "b": "< 25 bar"
+    },
+    {
+     "a": "Separación",
+     "b": "40–70 %"
+    },
+    {
+     "a": "Integración",
+     "b": "20–40 %"
+    },
+    {
+     "a": "Industria q.",
+     "b": "~10 %"
+    },
+    {
+     "a": "Haber hoy",
+     "b": "28–32 GJ/t"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "sala_b3",
+ "nombre": "Banco 3 · sublimar sin quemar",
+ "musica": "sublimar",
+ "leyenda": {
+  ".": "suelo_b3",
+  "M": "muro",
+  "S": "salida",
+  "e": "estanteria_muro",
+  "x": "extintor_muro",
+  "l": "lavaojos_muro",
+  "b": "banco",
+  "A": "botella_gas",
+  "B": "dewar",
+  "C": "bomba_vacio",
+  "D": "banco_bano",
+  "E": "banco_ordenador",
+  "F": "banco_sublimador",
+  "G": "banco_manual",
+  "H": "banco_balanza",
+  "I": "banco_crioscopo",
+  "J": "banco_matraces",
+  "K": "atril_auditoria",
+  "Z": "carpeta_lote"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMM",
+  "MMeeMMxMMMMMMMMMMlMMeeMM",
+  "MAAB................CCBM",
+  "M......................M",
+  "M..bDb..bEb..bFb..bGb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..bHb..bIb..bFb..bJb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..bbb.......bZb..bKb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "MMMMMMMMMMMSSMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 11,
+  "y": 15,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "ramon",
+   "personaje": "ramon",
+   "x": 14,
+   "y": 14,
+   "dir": "izquierda",
+   "dialogos": [
+    {
+     "si": "!mision:M1.1",
+     "id": "ramon_cerrado"
+    },
+    {
+     "si": "mision:M3.4&!flag:pista_3",
+     "id": "ramon_pista"
+    },
+    {
+     "si": "flag:sello_3",
+     "id": "ramon_fin"
+    },
+    {
+     "si": "!flag:b3_intro",
+     "id": "ramon_intro"
+    },
+    {
+     "si": "mision:M3.4",
+     "id": "ramon_p3"
+    },
+    {
+     "si": "mision:M3.3",
+     "id": "ramon_m34"
+    },
+    {
+     "si": "mision:M3.2",
+     "id": "ramon_m33"
+    },
+    {
+     "si": "mision:M3.1",
+     "id": "ramon_m32"
+    },
+    {
+     "id": "ramon_m31"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 4,
+   "y": 4,
+   "dialogo": "est_m31",
+   "marca": true,
+   "alternativa": {
+    "si": "!flag:b3_intro",
+    "dialogo": "est_cerrado_intro_b3"
+   }
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "dialogo": "est_m32",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.1",
+    "dialogo": "est_cerrado_m32"
+   }
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "dialogo": "est_m33",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.2",
+    "dialogo": "est_cerrado_m33"
+   }
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "dialogo": "est_m34",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.3",
+    "dialogo": "est_cerrado_m34"
+   }
+  },
+  {
+   "x": 19,
+   "y": 12,
+   "dialogo": "est_p3",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M3.4",
+    "dialogo": "est_cerrado_p3"
+   }
+  },
+  {
+   "x": 14,
+   "y": 12,
+   "dialogo": "carpeta_b3",
+   "alternativa": {
+    "si": "!mision:M3.4",
+    "dialogo": "carpeta_b3_cerrada"
+   }
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 16,
+   "destino": {
+    "mapa": "lab_qc",
+    "x": 22,
+    "y": 3,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 16,
+   "destino": {
+    "mapa": "lab_qc",
+    "x": 22,
+    "y": 3,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.3,
+  "misiones": [
+   "M3.1",
+   "M3.2",
+   "M3.3",
+   "M3.4"
+  ]
+ }
+}

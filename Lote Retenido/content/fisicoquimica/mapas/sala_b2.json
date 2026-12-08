@@ -1,0 +1,265 @@
+{
+ "id": "sala_b2",
+ "nombre": "Banco 2 · materiales para el satélite",
+ "musica": "satelite",
+ "leyenda": {
+  ".": "suelo_b2",
+  "M": "muro",
+  "S": "salida",
+  "e": "estanteria_muro",
+  "x": "extintor_muro",
+  "l": "lavaojos_muro",
+  "b": "banco",
+  "A": "maqueta_satelite",
+  "B": "cuadro_electrico",
+  "C": "banco_picnometro",
+  "D": "banco_aerometro",
+  "E": "banco_balon",
+  "F": "banco_placa",
+  "G": "banco_multimetro",
+  "H": "banco_conductimetro",
+  "I": "banco_iman",
+  "J": "banco_gouy",
+  "K": "banco_manual",
+  "L": "atril_auditoria",
+  "Z": "carpeta_lote"
+ },
+ "tiles": [
+  "MMMMMMMMMMMMMMMMMMMMMMMM",
+  "MMeeMMxMMMMMMMMMMlMMeeMM",
+  "MA....................BM",
+  "M......................M",
+  "M..bCb..bDb..bEb..bFb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..bGb..bHb..bIb..bJb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "M..bKb.......bZb..bLb..M",
+  "M......................M",
+  "M......................M",
+  "M......................M",
+  "MMMMMMMMMMMSSMMMMMMMMMMM"
+ ],
+ "inicio": {
+  "x": 11,
+  "y": 15,
+  "dir": "arriba"
+ },
+ "npcs": [
+  {
+   "id": "oscar",
+   "personaje": "oscar",
+   "x": 14,
+   "y": 14,
+   "dir": "izquierda",
+   "dialogos": [
+    {
+     "si": "!mision:M1.1",
+     "id": "oscar_cerrado"
+    },
+    {
+     "si": "mision:M2.2&!flag:pista_2",
+     "id": "oscar_pista"
+    },
+    {
+     "si": "flag:sello_2",
+     "id": "oscar_fin"
+    },
+    {
+     "si": "!flag:b2_intro",
+     "id": "oscar_intro"
+    },
+    {
+     "si": "mision:M2.9",
+     "id": "oscar_p2"
+    },
+    {
+     "si": "mision:M2.8",
+     "id": "oscar_m29"
+    },
+    {
+     "si": "mision:M2.7",
+     "id": "oscar_m28"
+    },
+    {
+     "si": "mision:M2.6",
+     "id": "oscar_m27"
+    },
+    {
+     "si": "mision:M2.5",
+     "id": "oscar_m26"
+    },
+    {
+     "si": "mision:M2.4",
+     "id": "oscar_m25"
+    },
+    {
+     "si": "mision:M2.3",
+     "id": "oscar_m24"
+    },
+    {
+     "si": "mision:M2.2",
+     "id": "oscar_m23"
+    },
+    {
+     "si": "mision:M2.1",
+     "id": "oscar_m22"
+    },
+    {
+     "id": "oscar_m21"
+    }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "x": 4,
+   "y": 4,
+   "dialogo": "est_m21",
+   "marca": true,
+   "alternativa": {
+    "si": "!flag:b2_intro",
+    "dialogo": "est_cerrado_intro_b2"
+   }
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "dialogo": "est_m22",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.1",
+    "dialogo": "est_cerrado_m22"
+   }
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "dialogo": "est_m23",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.2",
+    "dialogo": "est_cerrado_m23"
+   }
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "dialogo": "est_m24",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.3",
+    "dialogo": "est_cerrado_m24"
+   }
+  },
+  {
+   "x": 4,
+   "y": 8,
+   "dialogo": "est_m25",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.4",
+    "dialogo": "est_cerrado_m25"
+   }
+  },
+  {
+   "x": 9,
+   "y": 8,
+   "dialogo": "est_m26",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.5",
+    "dialogo": "est_cerrado_m26"
+   }
+  },
+  {
+   "x": 14,
+   "y": 8,
+   "dialogo": "est_m27",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.6",
+    "dialogo": "est_cerrado_m27"
+   }
+  },
+  {
+   "x": 19,
+   "y": 8,
+   "dialogo": "est_m28",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.7",
+    "dialogo": "est_cerrado_m28"
+   }
+  },
+  {
+   "x": 4,
+   "y": 12,
+   "dialogo": "est_m29",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.8",
+    "dialogo": "est_cerrado_m29"
+   }
+  },
+  {
+   "x": 19,
+   "y": 12,
+   "dialogo": "est_p2",
+   "marca": true,
+   "alternativa": {
+    "si": "!mision:M2.9",
+    "dialogo": "est_cerrado_p2"
+   }
+  },
+  {
+   "x": 14,
+   "y": 12,
+   "dialogo": "carpeta_b2",
+   "alternativa": {
+    "si": "!mision:M2.2",
+    "dialogo": "carpeta_b2_cerrada"
+   }
+  }
+ ],
+ "puertas": [
+  {
+   "x": 11,
+   "y": 16,
+   "destino": {
+    "mapa": "lab_qc",
+    "x": 13,
+    "y": 3,
+    "dir": "abajo"
+   }
+  },
+  {
+   "x": 12,
+   "y": 16,
+   "destino": {
+    "mapa": "lab_qc",
+    "x": 13,
+    "y": 3,
+    "dir": "abajo"
+   }
+  }
+ ],
+ "etiquetas": [],
+ "oscuridad": {
+  "maximo": 0.3,
+  "misiones": [
+   "M2.1",
+   "M2.2",
+   "M2.3",
+   "M2.4",
+   "M2.5",
+   "M2.6",
+   "M2.7",
+   "M2.8",
+   "M2.9"
+  ]
+ }
+}

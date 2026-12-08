@@ -1,0 +1,511 @@
+{
+  "id": "almacenamiento",
+  "asignatura": "Almacenamiento y Distribución en el Laboratorio (1257)",
+  "titulo": "Almacén en Crisis",
+  "presenta": "VIZKA presenta",
+  "examen": {
+    "fecha": "2027-01-15",
+    "hora": "19:00",
+    "numPreguntas": 40,
+    "duracionMin": 60
+  },
+  "srs": {
+    "intervalos": [
+      1,
+      2,
+      4,
+      7,
+      14
+    ],
+    "acortarDesde": "2027-01-08",
+    "factorAcortado": 0.5
+  },
+  "turnoNoche": {
+    "nuevasPorDia": 5
+  },
+  "misiones": {
+    "vidas": 5
+  },
+  "monedas": {
+    "porAcierto": 1,
+    "costePista": 1,
+    "inicial": 3
+  },
+  "umbrales": {
+    "rojo": 50,
+    "naranja": 70,
+    "amarillo": 85
+  },
+  "aspectosJugador": [
+    {
+      "nombre": "Técnico",
+      "femenino": false,
+      "apariencia": {
+        "piel": "#f2c6a0",
+        "pelo": "#5a3a22",
+        "ropa": "#f4f4f4",
+        "pantalon": "#3a4a6a"
+      }
+    },
+    {
+      "nombre": "Técnica",
+      "femenino": true,
+      "apariencia": {
+        "piel": "#f2c6a0",
+        "pelo": "#3a2418",
+        "peloLargo": true,
+        "ropa": "#f4f4f4",
+        "pantalon": "#3a4a6a"
+      }
+    },
+    {
+      "nombre": "Técnico",
+      "femenino": false,
+      "apariencia": {
+        "piel": "#a8714a",
+        "pelo": "#1e1612",
+        "ropa": "#f4f4f4",
+        "pantalon": "#2f5a4a"
+      }
+    },
+    {
+      "nombre": "Técnica",
+      "femenino": true,
+      "apariencia": {
+        "piel": "#c98e64",
+        "pelo": "#b8462e",
+        "peloLargo": true,
+        "ropa": "#f4f4f4",
+        "pantalon": "#5a3a6a"
+      }
+    }
+  ],
+  "textos": {
+    "gameOver": "GAME OVER",
+    "gameOverSub": "Incendio en el almacén",
+    "vidas": "Matraces",
+    "monedas": "Presupuesto",
+    "turnoNoche": "Turno de noche",
+    "ficha": "Ficha del técnico",
+    "pista": "Tubi te ayuda: quita dos opciones incorrectas.",
+    "ayudante": "tubi",
+    "manual": "Manual del técnico"
+  },
+  "unidades": [
+    {
+      "num": 1,
+      "nombre": "Instalaciones de almacenamiento",
+      "peso": 42,
+      "objetivo": 160,
+      "apartados": [
+        {
+          "id": "1",
+          "titulo": "Normativa aplicable a instalaciones de almacenamiento"
+        },
+        {
+          "id": "1.1",
+          "titulo": "Marco legal nacional e internacional"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Normativa de seguridad y PRL (ITC del APQ)"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Normativa de seguridad y PRL (LPRL)"
+        },
+        {
+          "id": "2",
+          "titulo": "Medidas de seguridad en los almacenes"
+        },
+        {
+          "id": "2.1",
+          "titulo": "Identificación y control de riesgos"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Condiciones técnicas del entorno"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Emergencias y mantenimiento preventivo"
+        },
+        {
+          "id": "3",
+          "titulo": "Tipología de salas de almacenamiento"
+        },
+        {
+          "id": "3.1",
+          "titulo": "Tipos de salas según su ubicación"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Tipología de salas según peligrosidad"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Otras denominaciones"
+        },
+        {
+          "id": "4",
+          "titulo": "Almacenes químicos y microbiológicos"
+        },
+        {
+          "id": "4.1",
+          "titulo": "Estructura, materiales, señalización, ventilación y accesos"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Resistencia al fuego, iluminación y otras condiciones"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Temperatura, humedad y compatibilidad química"
+        },
+        {
+          "id": "5",
+          "titulo": "Distribución interna. Áreas funcionales"
+        },
+        {
+          "id": "5.1",
+          "titulo": "Área de recepción y cuarentena"
+        },
+        {
+          "id": "5.2",
+          "titulo": "Área de preparación y mezcla"
+        },
+        {
+          "id": "5.3",
+          "titulo": "Área de almacenamiento temporal"
+        },
+        {
+          "id": "5.4",
+          "titulo": "Conservación de muestras, residuos y productos terminados"
+        },
+        {
+          "id": "5.5",
+          "titulo": "Área de archivo y trazabilidad"
+        },
+        {
+          "id": "6",
+          "titulo": "Organización y seguridad en el almacén"
+        },
+        {
+          "id": "6.1",
+          "titulo": "Almacenamiento seguro de productos químicos"
+        },
+        {
+          "id": "6.2",
+          "titulo": "Organización, control y buenas prácticas"
+        },
+        {
+          "id": "6.3",
+          "titulo": "Protección y actuación ante emergencias"
+        },
+        {
+          "id": "7",
+          "titulo": "Medios y sistemas de almacenamiento"
+        },
+        {
+          "id": "7.1",
+          "titulo": "Tipos de sistemas de almacenamiento"
+        },
+        {
+          "id": "7.2",
+          "titulo": "Requisitos, ubicación, mantenimiento y accesos"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "nombre": "Clasificación de productos",
+      "peso": 13,
+      "objetivo": 55,
+      "apartados": [
+        {
+          "id": "1",
+          "titulo": "Clasificación de los agentes químicos"
+        },
+        {
+          "id": "1.1",
+          "titulo": "Modos de clasificación en laboratorio"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Código de colores para reactivos"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Sistemas de identificación general"
+        },
+        {
+          "id": "2",
+          "titulo": "Clasificación según su peligrosidad"
+        },
+        {
+          "id": "2.1",
+          "titulo": "Grados de riesgo y peligrosidad"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Cantidades máximas de almacenamiento"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Normas de seguridad específicas"
+        },
+        {
+          "id": "3",
+          "titulo": "Incompatibilidades entre productos"
+        },
+        {
+          "id": "3.1",
+          "titulo": "Incompatibilidades químicas"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Criterios para agentes biológicos"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Clasificación de muestras"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "nombre": "Recepción y expedición",
+      "peso": 16,
+      "objetivo": 65,
+      "apartados": [
+        {
+          "id": "1",
+          "titulo": "Operaciones y comprobaciones generales"
+        },
+        {
+          "id": "1.1",
+          "titulo": "Protocolo de recepción"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Verificación de productos"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Normas de seguridad en operaciones"
+        },
+        {
+          "id": "2",
+          "titulo": "Documentación de entrada"
+        },
+        {
+          "id": "2.1",
+          "titulo": "Documentación asociada al producto"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Fichas de seguridad"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Registro de entrada"
+        },
+        {
+          "id": "3",
+          "titulo": "Documentación de salida"
+        },
+        {
+          "id": "3.1",
+          "titulo": "Cumplimentación de documentos"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Sistemas de protección"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Verificación final"
+        },
+        {
+          "id": "4",
+          "titulo": "Sistemas de codificación"
+        },
+        {
+          "id": "4.1",
+          "titulo": "Códigos alfanuméricos"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Sistemas de códigos de barras"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Sistemas de codificación avanzados"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "nombre": "Almacenamiento de productos",
+      "peso": 16,
+      "objetivo": 65,
+      "apartados": [
+        {
+          "id": "1",
+          "titulo": "Código de colores para almacenamiento"
+        },
+        {
+          "id": "1.1",
+          "titulo": "Sistema cromático internacional"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Aplicación práctica del código"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Criterios básicos de almacenamiento"
+        },
+        {
+          "id": "2",
+          "titulo": "Condiciones de almacenamiento"
+        },
+        {
+          "id": "2.1",
+          "titulo": "Control de condiciones ambientales"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Ubicación según características"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Seguimiento de conservación"
+        },
+        {
+          "id": "3",
+          "titulo": "Señalización"
+        },
+        {
+          "id": "3.1",
+          "titulo": "Señalización de seguridad"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Identificación de áreas y productos"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Detección de productos obsoletos"
+        },
+        {
+          "id": "4",
+          "titulo": "Inventario"
+        },
+        {
+          "id": "4.1",
+          "titulo": "Métodos de inventario"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Registro de movimientos"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Control de existencias"
+        },
+        {
+          "id": "5",
+          "titulo": "Aplicaciones informáticas"
+        },
+        {
+          "id": "5.1",
+          "titulo": "Hojas de cálculo para inventario"
+        },
+        {
+          "id": "5.2",
+          "titulo": "Software especializado"
+        },
+        {
+          "id": "5.3",
+          "titulo": "Medidas de seguridad informática"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "nombre": "Envasado y etiquetado",
+      "peso": 13,
+      "objetivo": 55,
+      "apartados": [
+        {
+          "id": "1",
+          "titulo": "Materiales de embalaje"
+        },
+        {
+          "id": "1.1",
+          "titulo": "Propiedades de materiales"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Selección de materiales"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Comportamiento con productos químicos"
+        },
+        {
+          "id": "2",
+          "titulo": "Tipos de envases"
+        },
+        {
+          "id": "2.1",
+          "titulo": "Clasificación de envases"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Sistemas de cierre"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Adhesivos y materiales auxiliares"
+        },
+        {
+          "id": "3",
+          "titulo": "Limpieza y reutilización"
+        },
+        {
+          "id": "3.1",
+          "titulo": "Protocolos de limpieza"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Esterilización de envases"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Control de variables"
+        },
+        {
+          "id": "4",
+          "titulo": "Sistemas de etiquetado"
+        },
+        {
+          "id": "4.1",
+          "titulo": "Etiquetado según peligrosidad"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Información de almacenamiento y caducidad"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Normas de seguridad"
+        }
+      ]
+    }
+  ],
+  "practica": {
+    "aciertosSeguidos": 3
+  }
+}

@@ -1,0 +1,634 @@
+{
+ "cifras": [
+  {
+   "id": "c1-instrumental",
+   "unidad": 1,
+   "cifra": "20–25 °C",
+   "texto": "Análisis instrumental",
+   "preguntas": [
+    "UD1-1.1-001"
+   ]
+  },
+  {
+   "id": "c1-hr",
+   "unidad": 1,
+   "cifra": "45–60 %",
+   "texto": "HR del análisis instr.",
+   "preguntas": [
+    "UD1-1.1-002"
+   ]
+  },
+  {
+   "id": "c1-analitica",
+   "unidad": 1,
+   "cifra": "0,1 mg",
+   "texto": "Balanza analítica",
+   "preguntas": [
+    "UD1-1.2-001"
+   ]
+  },
+  {
+   "id": "c1-ducha",
+   "unidad": 1,
+   "cifra": "15 m",
+   "texto": "Duchas y lavaojos",
+   "preguntas": [
+    "UD1-1.1-003"
+   ]
+  },
+  {
+   "id": "c1-cer",
+   "unidad": 1,
+   "cifra": "16 05",
+   "texto": "CER de residuos de lab.",
+   "preguntas": [
+    "UD1-3.3-001"
+   ]
+  },
+  {
+   "id": "c1-sp3",
+   "unidad": 1,
+   "cifra": "109,5°",
+   "texto": "Carbono sp³",
+   "preguntas": [
+    "UD1-4.1-001"
+   ]
+  },
+  {
+   "id": "c1-kc",
+   "unidad": 1,
+   "cifra": "1,86",
+   "texto": "Kc del agua",
+   "preguntas": [
+    "UD1-7.2-001"
+   ]
+  },
+  {
+   "id": "c1-nagua",
+   "unidad": 1,
+   "cifra": "1,3330",
+   "texto": "nD²⁰ del agua",
+   "preguntas": [
+    "UD1-9.1-002"
+   ]
+  },
+  {
+   "id": "c2-pic",
+   "unidad": 2,
+   "cifra": "±0,0001",
+   "texto": "Precisión picnómetro",
+   "preguntas": [
+    "UD2-1.2-001"
+   ]
+  },
+  {
+   "id": "c2-aero",
+   "unidad": 2,
+   "cifra": ">250 mL",
+   "texto": "Muestra del aerómetro",
+   "preguntas": [
+    "UD2-1.2-002"
+   ]
+  },
+  {
+   "id": "c2-30min",
+   "unidad": 2,
+   "cifra": "30 min",
+   "texto": "Equilibrio térmico",
+   "preguntas": [
+    "UD2-2.1-003"
+   ]
+  },
+  {
+   "id": "c2-ref",
+   "unidad": 2,
+   "cifra": "20 °C",
+   "texto": "Referencia de densidad",
+   "preguntas": [
+    "UD2-2.3-001"
+   ]
+  },
+  {
+   "id": "c2-cntp",
+   "unidad": 2,
+   "cifra": "273,15 K",
+   "texto": "CNTP del temario ⚠",
+   "preguntas": [
+    "UD2-3.3-001"
+   ]
+  },
+  {
+   "id": "c2-kcl",
+   "unidad": 2,
+   "cifra": "1413",
+   "texto": "KCl patrón, µS/cm",
+   "preguntas": [
+    "UD2-6.2-001"
+   ]
+  },
+  {
+   "id": "c2-curie",
+   "unidad": 2,
+   "cifra": "770 °C",
+   "texto": "Curie del hierro",
+   "preguntas": [
+    "UD2-7.2-002"
+   ]
+  },
+  {
+   "id": "c2-gouy",
+   "unidad": 2,
+   "cifra": "0,5–2,0 g",
+   "texto": "Masa en la de Gouy",
+   "preguntas": [
+    "UD2-8.2-002"
+   ]
+  },
+  {
+   "id": "c2-dif",
+   "unidad": 2,
+   "cifra": "30 mA",
+   "texto": "Interruptor diferencial",
+   "preguntas": [
+    "UD2-9.3-002"
+   ]
+  },
+  {
+   "id": "c2-ducha",
+   "unidad": 2,
+   "cifra": "15 m",
+   "texto": "Duchas, UD2 ⚠",
+   "preguntas": [
+    "UD2-9.3-001"
+   ]
+  },
+  {
+   "id": "c2-rho",
+   "unidad": 2,
+   "cifra": "ρ = m / V",
+   "texto": "Densidad",
+   "preguntas": [
+    "UD2-1.2-004"
+   ]
+  },
+  {
+   "id": "c2-gas",
+   "unidad": 2,
+   "cifra": "ρ = PM/RT",
+   "texto": "Densidad de un gas",
+   "preguntas": [
+    "UD2-3.1-001"
+   ]
+  },
+  {
+   "id": "c2-q",
+   "unidad": 2,
+   "cifra": "Q=m·c·ΔT",
+   "texto": "Calor intercambiado",
+   "preguntas": [
+    "UD2-4.1-003"
+   ]
+  },
+  {
+   "id": "c2-ohm",
+   "unidad": 2,
+   "cifra": "V = I · R",
+   "texto": "Ley de Ohm",
+   "preguntas": [
+    "UD2-5.1-002"
+   ]
+  },
+  {
+   "id": "c3-calent",
+   "unidad": 3,
+   "cifra": "1–2 °C/min",
+   "texto": "Calentar al fundir",
+   "preguntas": [
+    "UD3-1.2-001"
+   ]
+  },
+  {
+   "id": "c3-hsub",
+   "unidad": 3,
+   "cifra": "> ΔHvap",
+   "texto": "ΔHsub siempre mayor",
+   "preguntas": [
+    "UD3-1.3-002"
+   ]
+  },
+  {
+   "id": "c3-triple",
+   "unidad": 3,
+   "cifra": "611,657 Pa",
+   "texto": "P del punto triple",
+   "preguntas": [
+    "UD3-2.3-001"
+   ]
+  },
+  {
+   "id": "c3-50",
+   "unidad": 3,
+   "cifra": "81 °C",
+   "texto": "Agua a 50 kPa",
+   "preguntas": [
+    "UD3-2.1-004"
+   ]
+  },
+  {
+   "id": "c3-seco",
+   "unidad": 3,
+   "cifra": "−78,5 °C",
+   "texto": "Hielo seco a 1 atm",
+   "preguntas": [
+    "UD3-3.1-001"
+   ]
+  },
+  {
+   "id": "c3-rango",
+   "unidad": 3,
+   "cifra": "< 1 °C",
+   "texto": "Rango de fusión puro",
+   "preguntas": [
+    "UD3-3.3-001"
+   ]
+  },
+  {
+   "id": "c3-turbo",
+   "unidad": 3,
+   "cifra": "10⁻⁸ mbar",
+   "texto": "Bomba turbomolecular",
+   "preguntas": [
+    "UD3-4.2-002"
+   ]
+  },
+  {
+   "id": "c3-hidro",
+   "unidad": 3,
+   "cifra": "1,3 × P",
+   "texto": "Ensayo hidrostático",
+   "preguntas": [
+    "UD3-4.3-001"
+   ]
+  },
+  {
+   "id": "c3-pend",
+   "unidad": 3,
+   "cifra": "−ΔHvap/R",
+   "texto": "Pendiente de ln P",
+   "preguntas": [
+    "UD3-1.1-004"
+   ]
+  },
+  {
+   "id": "c3-dtf",
+   "unidad": 3,
+   "cifra": "ΔTf=Kf·m·i",
+   "texto": "Depresión de fusión",
+   "preguntas": [
+    "UD3-1.2-003"
+   ]
+  },
+  {
+   "id": "c4-ke",
+   "unidad": 4,
+   "cifra": "0,512",
+   "texto": "Ke del agua",
+   "preguntas": [
+    "UD4-1.2-002"
+   ]
+  },
+  {
+   "id": "c4-kcb",
+   "unidad": 4,
+   "cifra": "5,1",
+   "texto": "Kc del benceno",
+   "preguntas": [
+    "UD4-1.2-004"
+   ]
+  },
+  {
+   "id": "c4-ebu",
+   "unidad": 4,
+   "cifra": "±0,001 °C",
+   "texto": "Ebullímetro",
+   "preguntas": [
+    "UD4-2.1-002"
+   ]
+  },
+  {
+   "id": "c4-10x",
+   "unidad": 4,
+   "cifra": "10 × u",
+   "texto": "ΔT mínimo fiable",
+   "preguntas": [
+    "UD4-1.4-004"
+   ]
+  },
+  {
+   "id": "c4-pureza",
+   "unidad": 4,
+   "cifra": "> 99,5 %",
+   "texto": "Disolvente puro",
+   "preguntas": [
+    "UD4-1.4-003"
+   ]
+  },
+  {
+   "id": "c4-dh",
+   "unidad": 4,
+   "cifra": "< 0,01 M",
+   "texto": "D-H limitante",
+   "preguntas": [
+    "UD4-3.2-001"
+   ]
+  },
+  {
+   "id": "c4-24h",
+   "unidad": 4,
+   "cifra": "≥ 24 h",
+   "texto": "Hidratar membrana",
+   "preguntas": [
+    "UD4-4.1-001"
+   ]
+  },
+  {
+   "id": "c4-corte",
+   "unidad": 4,
+   "cifra": "PM / 10",
+   "texto": "Corte de membrana",
+   "preguntas": [
+    "UD4-4.1-004"
+   ]
+  },
+  {
+   "id": "c4-celo",
+   "unidad": 4,
+   "cifra": ">10000 Da",
+   "texto": "Celofán ⚠",
+   "preguntas": [
+    "UD4-5.2-004"
+   ]
+  },
+  {
+   "id": "c4-alarma",
+   "unidad": 4,
+   "cifra": "10 %",
+   "texto": "Alarma de vapores",
+   "preguntas": [
+    "UD4-5.3-003"
+   ]
+  },
+  {
+   "id": "c4-pi",
+   "unidad": 4,
+   "cifra": "π = C·R·T",
+   "texto": "Van't Hoff",
+   "preguntas": [
+    "UD4-1.3-004"
+   ]
+  },
+  {
+   "id": "c5-cst",
+   "unidad": 5,
+   "cifra": "1 mm²/s",
+   "texto": "Un centistokes",
+   "preguntas": [
+    "UD5-1.1-001"
+   ]
+  },
+  {
+   "id": "c5-agua",
+   "unidad": 5,
+   "cifra": "72,8 mN/m",
+   "texto": "γ del agua a 20 °C",
+   "preguntas": [
+    "UD5-1.3-001"
+   ]
+  },
+  {
+   "id": "c5-visc",
+   "unidad": 5,
+   "cifra": "1,79 mPa·s",
+   "texto": "µ del agua a 0 °C",
+   "preguntas": [
+    "UD5-1.2-002"
+   ]
+  },
+  {
+   "id": "c5-re",
+   "unidad": 5,
+   "cifra": "< 2100",
+   "texto": "Re laminar",
+   "preguntas": [
+    "UD5-2.3-001"
+   ]
+  },
+  {
+   "id": "c5-rep",
+   "unidad": 5,
+   "cifra": "0,2–0,5 %",
+   "texto": "Repetir en el capilar",
+   "preguntas": [
+    "UD5-3.1-005"
+   ]
+  },
+  {
+   "id": "c5-hop",
+   "unidad": 5,
+   "cifra": "10–15 mL",
+   "texto": "Muestra del Höppler",
+   "preguntas": [
+    "UD5-3.2-002"
+   ]
+  },
+  {
+   "id": "c5-anillo",
+   "unidad": 5,
+   "cifra": "3–5 mm",
+   "texto": "Sumergir el anillo",
+   "preguntas": [
+    "UD5-4.3-001"
+   ]
+  },
+  {
+   "id": "c5-filtro",
+   "unidad": 5,
+   "cifra": "0,45 µm",
+   "texto": "Filtro de la muestra",
+   "preguntas": [
+    "UD5-4.3-002"
+   ]
+  },
+  {
+   "id": "c5-patron",
+   "unidad": 5,
+   "cifra": "72,75",
+   "texto": "Patrón agua, mN/m",
+   "preguntas": [
+    "UD5-4.2-001"
+   ]
+  },
+  {
+   "id": "c5-015",
+   "unidad": 5,
+   "cifra": "−0,15/°C",
+   "texto": "γ del agua y T",
+   "preguntas": [
+    "UD5-1.4-004"
+   ]
+  },
+  {
+   "id": "c5-ducha",
+   "unidad": 5,
+   "cifra": "< 10 s",
+   "texto": "Duchas, UD5 ⚠",
+   "preguntas": [
+    "UD5-5.4-003"
+   ]
+  },
+  {
+   "id": "c5-nu",
+   "unidad": 5,
+   "cifra": "ν = µ / ρ",
+   "texto": "Viscosidad cinemática",
+   "preguntas": [
+    "UD5-1.1-003"
+   ]
+  },
+  {
+   "id": "c5-q",
+   "unidad": 5,
+   "cifra": "r/2 → Q/16",
+   "texto": "Poiseuille: r⁴",
+   "preguntas": [
+    "UD5-2.3-003"
+   ]
+  },
+  {
+   "id": "c6-d",
+   "unidad": 6,
+   "cifra": "589,3 nm",
+   "texto": "Línea D del sodio",
+   "preguntas": [
+    "UD6-1.1-002"
+   ]
+  },
+  {
+   "id": "c6-vis",
+   "unidad": 6,
+   "cifra": "380–780 nm",
+   "texto": "Luz visible",
+   "preguntas": [
+    "UD6-1.1-001"
+   ]
+  },
+  {
+   "id": "c6-agua",
+   "unidad": 6,
+   "cifra": "1,3330",
+   "texto": "nD²⁰ del agua",
+   "preguntas": [
+    "UD6-2.2-001"
+   ]
+  },
+  {
+   "id": "c6-abbe",
+   "unidad": 6,
+   "cifra": "±0,0001",
+   "texto": "Precisión del Abbe",
+   "preguntas": [
+    "UD6-2.1-002"
+   ]
+  },
+  {
+   "id": "c6-rango",
+   "unidad": 6,
+   "cifra": "1,30–1,70",
+   "texto": "Rango del Abbe",
+   "preguntas": [
+    "UD6-2.1-001"
+   ]
+  },
+  {
+   "id": "c6-n",
+   "unidad": 6,
+   "cifra": "n = c / v",
+   "texto": "Índice de refracción",
+   "preguntas": [
+    "UD6-1.4-003"
+   ]
+  },
+  {
+   "id": "c6-biot",
+   "unidad": 6,
+   "cifra": "α=[α]·l·c",
+   "texto": "Ley de Biot",
+   "preguntas": [
+    "UD6-3.2-003"
+   ]
+  },
+  {
+   "id": "c6-gluc",
+   "unidad": 6,
+   "cifra": "+52,7°",
+   "texto": "Glucosa en equilibrio",
+   "preguntas": [
+    "UD6-3.2-001"
+   ]
+  },
+  {
+   "id": "c6-fruc",
+   "unidad": 6,
+   "cifra": "−92,4°",
+   "texto": "Fructosa, UD6 ⚠ E3",
+   "preguntas": [
+    "UD6-3.1-003"
+   ]
+  },
+  {
+   "id": "c6-sac",
+   "unidad": 6,
+   "cifra": "100 °S",
+   "texto": "26 g sacarosa en 100 mL",
+   "preguntas": [
+    "UD6-3.3-003"
+   ]
+  },
+  {
+   "id": "c6-860",
+   "unidad": 6,
+   "cifra": "860 nm",
+   "texto": "Nefelometría ISO 7027",
+   "preguntas": [
+    "UD6-4.3-003"
+   ]
+  },
+  {
+   "id": "c6-grifo",
+   "unidad": 6,
+   "cifra": "1 NTU",
+   "texto": "Turbidez en el grifo",
+   "preguntas": [
+    "UD6-4.4-002"
+   ]
+  },
+  {
+   "id": "c6-form",
+   "unidad": 6,
+   "cifra": "400 NTU",
+   "texto": "Formazina 100 % ⚠ E12",
+   "preguntas": [
+    "UD6-4.4-003"
+   ]
+  },
+  {
+   "id": "c6-ducha",
+   "unidad": 6,
+   "cifra": "10 m",
+   "texto": "Duchas, radio UD6 ⚠",
+   "preguntas": [
+    "UD6-5.4-004"
+   ]
+  }
+ ]
+}
